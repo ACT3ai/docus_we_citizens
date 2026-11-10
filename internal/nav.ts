@@ -201,6 +201,7 @@ const SUB_LABELS: Record<string, string> = {
   repos: "Inspect it, fork it, run it",
   features: "Everything the software does",
   four_doors: "One app, one record, five doors",
+  videos: "Hear it in our own words",
 };
 
 /**
@@ -375,6 +376,7 @@ export const MENU_GROUPS: { title: string; keys: string[] }[] = [
       "how_it_works",
       "get_started",
       "four_doors",
+      "videos",
     ],
   },
   {
