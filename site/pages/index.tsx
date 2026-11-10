@@ -660,6 +660,11 @@ function WelcomeVideoSection() {
 
       <div className={styles.wrap}>
         <WelcomeVideo video={second} className={styles.videoContained} />
+        <p className={styles.videoMore}>
+          <Link className={clsx(styles.btn, styles.btnGhost)} to="/videos/overview">
+            All our videos <span className="arw">&rarr;</span>
+          </Link>
+        </p>
       </div>
     </section>
   );

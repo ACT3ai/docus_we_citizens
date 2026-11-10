@@ -1,0 +1,9 @@
+{
+  "label": "Videos",
+  "position": 51,
+  "link": {
+    "type": "doc",
+    "id": "overview"
+  },
+  "description": "Every We The Citizens video, each on its own page, hosted on IPFS."
+}

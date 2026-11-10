@@ -836,6 +836,12 @@
   color: rgba(243,237,223,.8);
 }
 
+/* "All our videos" — the homepage plays two; the videos page plays them all. */
+.videoMore {
+  margin: clamp(1.6rem, 3vw, 2.4rem) 0 0;
+  text-align: center;
+}
+
 /* ============================================================
    ABOUT US
    ============================================================ */
