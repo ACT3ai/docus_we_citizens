@@ -92,13 +92,18 @@ const config: Config = {
 
   // IPFS video embeds: move a <video> to its next gateway <source> when the
   // current one stalls instead of erroring (a hung gateway never fires error).
-  clientModules: ['./src/clientModules/ipfsVideoFallback.js'],
+  // Ad click carry (pm/ad_click_carry.mdx): keep ?wtc_clid / ?wtc_ref from a tracked landing and
+  // add them to every link to the We The Citizens app.
+  clientModules: ['./src/clientModules/ipfsVideoFallback.js', './src/clientModules/adClickCarry.js'],
 
   // Node-side nav data the browser needs (the footer's clickable column titles).
   // Read with useDocusaurusContext().siteConfig.customFields.
   customFields: {
     ...clientNavData(),
     githubUrl: GITHUB_URL,
+    // Test tracks only (pm/ad_click_carry.mdx §4): WTC_APP_BASE_URL=http://app.io.localhost:4444
+    // rewrites links to https://app.WeTheCitizens.io onto that base. Unset in production: ''.
+    wtcAppBaseUrl: process.env.WTC_APP_BASE_URL || '',
   },
 
   markdown: {
