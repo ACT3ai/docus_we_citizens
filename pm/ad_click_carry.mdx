@@ -1,0 +1,102 @@
+---
+title: Ad click carry — keep wtc_clid / wtc_ref and carry them to the app
+---
+
+# Ad click carry (sign_up_cpa_io test 2026-12-08)
+
+A podcaster's (or any ad network) tracked link lands a visitor on WeTheCitizens.io with
+`?wtc_clid=t2_…` (a signed click id) and optionally `?wtc_ref=<provider code>`. The sign-up happens
+on the app (app.WeTheCitizens.io), which captures `?wtc_clid` at boot
+(~/BGit/act3/we_citizens/code/packages/frontend/src/lib/adClick.ts, pm/ad_conversions.mdx). This site
+only has to KEEP the ids while the visitor reads, and CARRY them onto every link to the app.
+Hop H4 of ~/BGit/all/tv/test/unit_test/sign_up_cpa/wecitizens_cpa_signup/p_run.md.
+
+## 1. What is kept, where, for how long
+
+* Accepted formats: `wtc_clid` must match `/^[A-Za-z0-9_-]{16,64}$/`; `wtc_ref` must match
+  `/^[A-Za-z0-9_-]{2,64}$/`. A malformed value is dropped (never stored, never carried) but still
+  removed from the address bar.
+* Where (first-party, on the docs host only):
+  * cookies `wtc_clid` and `wtc_ref` — `path=/`, `SameSite=Lax`, `Secure` only on https,
+    `max-age` 30 days (2592000 s);
+  * a localStorage mirror, key `wtc_ad_click`, value JSON `{"clid","ref","at"}` (`at` = epoch ms;
+    a record older than 30 days is ignored and removed).
+* Last click wins: any landing URL that carries a valid id starts a NEW record (`clid` and `ref`
+  both from that URL; a missing one is empty), replacing the older one.
+* The ids are removed from the address bar with `history.replaceState` (path, other query
+  parameters and hash kept), so a shared or bookmarked URL never re-sends someone else's click.
+* They survive client-side navigation, reloads and the party-door sections `/r` `/d` `/l` `/s`
+  (all one host, one cookie path `/`).
+
+  Implemented in:
+  src/clientModules/adClickCarry/core.mjs → parseLanding(), pickStore(), readRecord(), writeRecord()
+
+## 2. Global Privacy Control
+
+* When `navigator.globalPrivacyControl === true`, the ids are kept for the browser session only:
+  sessionStorage key `wtc_ad_click`, no cookie, no localStorage. Any persistent copy written
+  earlier (before the visitor turned GPC on) is deleted on that visitor's next page load.
+* Links are still decorated during that session (the visitor clicked an ad and is choosing to
+  continue to the app; the app applies its own GPC rule, session-only, on arrival).
+
+  Implemented in:
+  src/clientModules/adClickCarry/core.mjs → pickStore(), readRecord(), writeRecord()
+
+## 3. How links are decorated
+
+* An app link is an `<a>` whose host (any case, `www.` ignored) is one of:
+  `app.wethecitizens.io`; the party-door editions of the same app `wecitizensr.com`,
+  `wecitizensd.com`, `wecitizensl.com`, `wecitizenssocialism.com` and their `app.` hosts (the app
+  resolves its edition from the host: we_citizens frontend src/lib/edition.ts); and the host of the
+  configured test app base (section 4).
+* Decoration sets `wtc_clid` (and `wtc_ref` when kept) on that link's query, keeping every other
+  query parameter and the hash, never adding a second copy (an existing value is replaced).
+  Non-app links (this site, other sites, mailto:, relative links) are never touched.
+* Two triggers, one code path:
+  1. ONE delegated capture listener on `document` for `click`, `auxclick`, `contextmenu` and
+     `keydown` Enter that rewrites the anchor's href just before the browser navigates (covers
+     links rendered after the last pass: dropdowns, the mobile menu);
+  2. a pass over every existing `<a href>` after each route render, so middle-click, open in new
+     tab and copy-link address work too.
+* That covers React pages (site/pages/index.tsx, home2, game.tsx), the CTA component
+  (src/components/CTA/index.tsx), MDX links in every doc, navbar and footer items (internal/nav.ts,
+  docusaurus.config.ts) with no per-file edits.
+* Static HTML (site/pages/home3/home.html): it is NOT a standalone page. site/pages/home3/index.tsx
+  imports it as a string and renders it inside the site Layout with dangerouslySetInnerHTML, so the
+  Docusaurus client module, its route pass and its document listener already run on it. No second
+  script and no build copy step is needed: one source file, one code path. If a page is ever served
+  as raw HTML from site/static/, include the same logic by importing core.mjs as a module script
+  (it has no dependencies and no Docusaurus imports for exactly that reason).
+* site/static/llms.txt is plain text for crawlers and is left alone.
+
+  Implemented in:
+  src/clientModules/adClickCarry/core.mjs → isAppHost(), decorateHref()
+  src/clientModules/adClickCarry.js → onCapture(), decorateAll(), onRouteDidUpdate()
+
+## 4. The test-track app base URL
+
+* Env setting `WTC_APP_BASE_URL`, read when `npm start` / `npm run build` loads
+  docusaurus.config.ts, published to the browser as `siteConfig.customFields.wtcAppBaseUrl`.
+* When set (e.g. `WTC_APP_BASE_URL=http://app.io.localhost:4444 npm start`), every link to the
+  production app origin `https://app.WeTheCitizens.io` is rewritten to that base, path, query and
+  hash kept (a path prefix in the base is prepended). Party-door hosts are not rewritten.
+* Unset (production, the GitHub Pages deploy): the empty string, and links keep
+  `https://app.WeTheCitizens.io` exactly.
+* Must be an absolute http(s) URL; anything else is ignored.
+
+  Implemented in:
+  docusaurus.config.ts → customFields.wtcAppBaseUrl
+  src/clientModules/adClickCarry/core.mjs → normalizeBase(), decorateHref()
+
+## 5. Inert guarantee
+
+* A visitor who arrives with no `wtc_*` parameter and has nothing stored: no cookie and no storage
+  entry is written, the address bar is not touched, and every link keeps its exact href string
+  (decorateHref returns the input string itself, so the DOM pass never assigns an href).
+* Every browser call (cookies, storage, history, URL parsing) is wrapped: a blocked or broken one is
+  ignored and the page keeps working. The module never throws.
+
+  Implemented in:
+  src/clientModules/adClickCarry/core.mjs → decorateHref() (returns the same string when there is
+  nothing to add), carryOnLoad()
+  Tests: tests/unit/adClickCarry.test.mjs (`npm run test:unit`)
