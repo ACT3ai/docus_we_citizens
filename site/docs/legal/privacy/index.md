@@ -50,19 +50,22 @@ application source — and a scan of all 559 packages it depends on — found **
 no advertising pixel, no crash-reporting service, no session replay, no update check, and no
 telemetry of any kind.**
 
-**The software contacts exactly two places, and you choose both.** Your own machine, always. And
-**Google, when you sign in** — because you asked it to sign you in. That is the whole list. §3.5.
+**The software contacts outside services.** Google, when you sign in with Google. And **ipapi.co**, a
+lookup service that receives an IP address and answers with an approximate place. §3.5a, §3.5c.
 
-**We keep no access log.** There is no record of your network address, your browser, the pages you
-requested, or when. Not kept briefly, not kept anonymised — **not written down at all.** §9.2a.
+**If you have an account on our hosted service, we keep a list of the IP addresses it connects from.**
+With each address we keep the approximate place, the browser, the first and last time, and how many
+requests came from it. We keep it to find accounts that take part in a US ballot from outside the
+United States. We delete an entry 400 days after its last use. We keep no list of the pages you
+open. **Earlier versions of this policy said that we never store IP addresses. That was wrong.** §9.2a.
 
 **AI is off unless you turn it on.** The reasoning feature runs a local, offline, deterministic
 engine by default. Reaching an outside AI provider takes two deliberate acts by whoever installed
 the application, and out of the box neither has happened. §11.
 
 **When you ask what a government can get, here is the answer.** Almost nothing — see §9. What we
-hold about a hosted account is an email address, a display name, a profile picture, and a session
-record. Your positions are not in that list, and no legal process can make them appear in it.
+hold about a hosted account is an email address, a display name, a profile picture, a session
+record, and the IP addresses it connected from (§9.2a). Your positions are not in that list, and no legal process can make them appear in it.
 
 **What you publish, you cannot fully un-publish.** Publishing to a federated network sends copies to
 computers we do not run. We can delete our copy and ask others to delete theirs. **We cannot promise
@@ -193,14 +196,14 @@ the one in §3.1 and §3.2, and it is bounded by §3.4.
 | 5 | **You join a community** *(§21)* | your membership and what you contribute to it | our hosted service and the community steward |
 | 6 | **You pay us** *(not yet built — §12)* | billing details | the payment processor |
 
-**If you do none of these six things, nothing about you reaches us at all.** That is not a marketing
-sentence; it is a description of the architecture, and §3.5 is the evidence for it.
+**If you run the application on your own computer and do none of these six things, nothing about you
+reaches us.** If you use our hosted service, we also receive your connection (§3.5c, §9.2a).
 
-**3.5 THE APPLICATION DOES NOT PHONE HOME. Audited 2026-08-19, and here is exactly what was
-audited.** We examined every one of the **137 source files in the application** and extracted every
-outbound address and every network call. **The complete set of non-local addresses in the
-application source is one, and it is a comment in a code-generation file.** Every network call the
-application itself makes goes to `/api` — the backend running on **your own computer**.
+**3.5 WHAT OUR AUDIT OF 2026-08-19 FOUND.** *(It describes the application on that date. It missed the
+place lookup in §3.5c.)* We examined every one of the **137 source files in the application** and extracted every
+outbound address and every network call. **The part that runs in your browser made
+its network calls to `/api`**, which is our server, or the backend on **your own computer** if you run the
+application yourself.
 
 Specifically, and each of these is a thing many applications do and this one does not:
 
@@ -209,7 +212,7 @@ Specifically, and each of these is a thing many applications do and this one doe
   application fails. *(§3.6)*
 * **No update check, no version ping, no feature-flag service, no licence check.**
 * **No advertising or social pixel, no session replay, no keystroke or mouse-movement recording.*
-* **No access log.** *(§9.2a — this one is worth its own section.)*
+* **No log of the pages you open.** *(We do keep the IP addresses an account connects from — §9.2a.)*
 
 **3.5a THE ONE EXCEPTION, AND IT IS SIGNING IN. We are naming it rather than letting §3.5 cover
 it.** Sign-in is handled by a separate authentication component, and **that component is not one of
@@ -223,8 +226,7 @@ the 137 files above.** It does contact the internet, and here is every address i
 
 **None of these is telemetry, none carries anything you wrote, and all three happen only because you
 asked to sign in with Google** — which is crossover moment #1 in the table above. We are separating
-this out because "the only address it contacts is your own machine" is a true sentence about the
-application, and a **misleading** one if you carry it across the sign-in boundary. We would rather
+this out because signing in reaches Google even when you run the application on your own computer. We would rather
 give you the bounded version and the endpoint list.
 
 **3.5b WHAT THE AUDIT COVERED, AND WHAT IT DID NOT.** We also scanned every one of the **559
@@ -236,6 +238,14 @@ not a recording of a running system.** Both of those are on our own list to clos
 we would rather tell you the shape of the evidence than let a strong sentence stand on more than it
 holds. **This claim is dated and scoped to a version.** We re-verify it at each release and we will
 say so if it ever changes — in advance, under §23.2, not in a quietly revised policy.
+
+**3.5c THE SECOND EXCEPTION: LOOKING UP A PLACE FROM AN IP ADDRESS.** *(Added in version 0.5. The audit
+in §3.5 did not list it.)* To suggest your area, and to see which country an account connects from, our
+server sends an IP address to **ipapi.co** and receives an approximate country, region, city, and ZIP
+code. **It sends the IP address only: not your name, your email, or anything you wrote.** This can happen
+whether or not you are signed in. If you run the application on your own computer, it asks the same
+service about your own connection. We keep the answer in memory for up to six hours. ipapi.co handles
+the IP address under its own privacy policy.
 
 **3.6 The one thing that looks like telemetry, and what it actually is.** When the application hits
 an unexpected error in your browser, it sends the error message, the stack trace, and a short context
@@ -252,9 +262,8 @@ It is a limitation and a protection at once, and you should understand both halv
 **3.8 THE LAYER BENEATH US SEES THINGS WE DO NOT LOG.** If you use a hosted service of ours, your
 connection passes through your internet service provider, our hosting provider, and any content
 delivery network or firewall in between. **Those parties can see that a connection happened, from
-what network address, and to which hostname — including which front door you used — even where our
-own application never records it.** We cannot prevent that; it is how the internet works. A
-no-logging claim that ignores the layer beneath it would be false, so we are not making one. See
+what network address, and to which hostname — including which front door you used.** We cannot
+prevent that; it is how the internet works. What our own application keeps is in §9.2a. See
 §7.4 and §9.2a.
 
 **3.9 If the boundary ever moves, you hear about it first.** If we ever change what stays local and
@@ -277,9 +286,12 @@ the row says which.*
 | **Session record** | one file per session: session id, user id, email, name, roles, permissions, organisation, and four timestamps | **LOCAL / HOSTED — a file, permissions 0600** | so you stay signed in across restarts, and so a session can be revoked | contract, Art. 6(1)(b) | **retained as revoked after you sign out, not deleted — §4.4, §17.6** | nobody |
 | **Session cookie** | a short-lived signed token | LOCAL / **HOSTED** | to keep you signed in | contract, Art. 6(1)(b) | until it expires and is refreshed | nobody |
 | **Application logs** | timestamps, log level, component, error messages and stack traces | **LOCAL — files on your disk** | so the application can be fixed when it breaks | legitimate interests, Art. 6(1)(f) | **5 MB per file, 5 rotations** — then overwritten (§17.6) | **nobody** |
-| **Network address (IP)** | your IP address | **transient — never written down** | to check a request came from your own machine, and to rate-limit error reports | legitimate interests, Art. 6(1)(f) | **not stored at all** | nobody |
+| **Where an account connects from** | IP address, approximate country, region and city, browser and device text, first and last time, number of requests | **HOSTED**, for signed-in accounts only | to find accounts that take part in a US ballot from outside the United States, and to count active accounts | legitimate interests, Art. 6(1)(f) | **deleted 400 days after the address was last used** | our administrators; **ipapi.co** receives the IP address to look up the place (§3.5c) |
+| **IP address, if you are not signed in** | your IP address | **transient — not written down** | to suggest your area, to check a request came from your own machine, and to limit abuse | legitimate interests, Art. 6(1)(f) | **not stored** | **ipapi.co**, to look up the place (§3.5c) |
+| **Sign-up from an advertisement** | a scrambled code made from part of your IP address, and one made from your browser type | **HOSTED**, only if you come to us from an ad | to find fake sign-ups that an advertiser would pay for | legitimate interests, Art. 6(1)(f) | **not yet established** | our own ad network, which receives the codes and not the IP address |
+| **Your agreement to the Terms** | the version you agreed to, the date, and how you agreed | **HOSTED** | to prove which Terms apply | legitimate interests, Art. 6(1)(f) | **not yet established** | nobody |
 | **Hostname / front door** | the `Host` header | **transient — never written down** *(and no front-door feature exists yet — §7.4)* | to check a request is local | legitimate interests, Art. 6(1)(f) | **not stored at all** | nobody |
-| **Access log** | *nothing* | **DOES NOT EXIST — §9.2a** | — | — | **no record is created** | **nobody** |
+| **Log of the pages you open** | *nothing* | **DOES NOT EXIST — §9.2a** | — | — | **no record is created** | **nobody** |
 | **AI request and response** | the position or reasoning text you asked to be checked, and the model's answer | **PROCESSOR — the AI provider**, and only where the AI feature has been switched on | to check your reasoning when you ask it to | **explicit consent, Art. 9(2)(a)** — consent 1 | we retain only the model name in your own record; the provider's own periods are in §11.5 | the AI provider |
 | **AI TRAINING DATA — our own models** | published content only — see §11.6(c) | **HOSTED**, then inside a trained model | to develop, train, fine-tune and improve **our own** AI models | **explicit consent, Art. 9(2)(a)** — **consent 2**, separate | **irreversible once trained — §11.7.** Withdrawal stops future training only | us |
 | **AI TRAINING DATA — outside our company** | published content only — see §11.6(c) | **HOSTED → THIRD PARTIES** | so parties **outside our company** can train **their** AI | **explicit consent, Art. 9(2)(a)** — **consent 3**, separate again | **irreversible once trained, and beyond our reach — §11.7** | **No one yet - no party outside our company has received any of it, and none is named** |
@@ -295,7 +307,7 @@ the row says which.*
 * **No date of birth.** * **No biometrics** of any kind, including facial geometry — we do not
   collect, receive, possess, or have access to it. * **No precise location.** * **No advertising
   identifiers.** * **No behavioural profile.** * **No session replay, and no recording of scrolling,
-  clicks, mouse movement, or keystrokes.** * **No stored IP addresses.** * **No access log at all.**
+  clicks, mouse movement, or keystrokes.** * **No log of the pages you open.**
   * **No purchased or enriched data about you from any third party, ever.** * **No political data
   broker file on you** — see §8.4.
 
@@ -476,8 +488,7 @@ to pretend it is not there.
 **What is true today, as audited on 2026-08-19: this feature does not exist.** There is no edition
 concept, no host-based routing, and no party page in the application. The `Host` header is read in
 exactly one way — to check whether a request came from your own machine — and **the value is compared
-and discarded, never written to any log or record.** There is no access log for it to be written to
-(§9.2a).
+and discarded, never written to any log or record.** The connection record in §9.2a does not include it.
 
 **What we commit to, rather than what we hope.** We will not promise never to build it. We commit
 that **if host-based editions ship, this policy is updated and notice is given before they go live**,
@@ -601,22 +612,33 @@ product is built (§3.2).
 
 **9.2 The short list of what we could actually produce.** Under valid legal process, for a hosted
 account, the complete set is: **your email address, your display name, your profile picture, the
-identifier your login provider gave us, your session records, and any support correspondence you sent
-us.** When billing exists it adds subscription records (§12). **That is the whole list, and its
+identifier your login provider gave us, your session records, the record of where your account connected
+from (§9.2a), the record of your agreement to the Terms, the ad sign-up codes in §4.1 if you came from an
+ad, and any support correspondence you sent us.** When billing exists it adds subscription records (§12). **That is the whole list, and its
 shortness is the point.**
 
-**9.2a AND THERE IS NO ACCESS LOG — WE DO NOT HOLD ONE AT ALL.** Most services can be asked for a
-history of when an account connected, from which network address, with which browser, and which pages
-it requested. **We cannot, because we do not create that record in the first place.** Audited
-2026-08-19: the application has **no request-logging component of any kind** — no IP address, no
-browser or device string, no requested path, no referring page, no hostname, no timestamp is written
-per request. The only thing a request can produce in a log is a **failure**, recorded as the error
-and the status code, on your own machine.
+**9.2a WHERE YOUR ACCOUNT CONNECTS FROM. This section corrects versions 0.4 and earlier.** Those versions
+said that we never store IP addresses and could not produce them. **That was wrong, and we are correcting
+it openly.**
 
-This is not a retention promise that could be quietly shortened, and it is not anonymisation. **The
-record does not exist**, so there is nothing to hand over, nothing to subpoena, and nothing to breach.
-Read it together with §3.8: **the layer beneath us — your internet provider, our host, any CDN — does
-see connections, and they are not bound by this policy.**
+**What we keep.** For each signed-in account on our hosted service, and each IP address it connects from,
+one entry: the IP address, an approximate country, region and city, the text your browser sends to
+describe itself, the first and last time, and the number of requests.
+
+**Why.** We The Citizens is a US ballot. An account that takes part while always connecting from another
+country is something we need to be able to find. A VPN, a trip abroad, or a foreign phone network looks
+the same, so an entry is not proof of anything about you.
+
+**What we do not do with it.** We do not record which pages you open. We do not use it to change your scores
+or your votes. We do not show it to other citizens. Only our administrators can see it.
+
+**How long.** We delete an entry 400 days after that address was last used.
+
+**It can be demanded from us.** Because this record exists, valid legal process can reach it (§9.2). You can
+ask us for a copy, ask us to delete it, or object to it (§18).
+
+**If you are not signed in, we make no such entry.** Read this together with §3.8: **your internet
+provider, our host, and any CDN also see connections, and they are not bound by this policy.**
 
 **9.3 What we require.** Valid legal process, properly served, from an authority with jurisdiction.
 **We object to overbroad, vague, or improperly issued requests, and we narrow them where we can.** We
@@ -939,8 +961,8 @@ need it. Application input that reaches a log is sanitised against injection, le
 rate-limited.
 
 **15.2 The strongest security control in this product is that we do not hold your data.** Data we never
-receive cannot be breached at our end. **The second strongest is that we keep no access log** (§9.2a):
-a record that does not exist cannot leak. Local-first is a privacy design, but it is a security one too.
+receive cannot be breached at our end. **We also keep no log of the pages you open.** We do keep the IP
+addresses an account connects from (§9.2a). Local-first is a privacy design, but it is a security one too.
 
 **15.3 We claim no certification.** **We do not hold SOC 2, ISO 27001, or any other security
 certification**, and we will not imply one. If we ever obtain one we will name the auditor and the scope.
@@ -1019,7 +1041,8 @@ matters most.
 | **Your machine** | application and error logs | **5 MB per file, 5 rotations kept**, then overwritten automatically. Delete them yourself at any time. §17.6. |
 | **Your machine / hosted** | **session records** | **Retained after sign-out, marked revoked — not deleted.** No automatic cleanup exists. §4.4, §17.6. |
 | **Hosted** | account identity | life of the account, then §17.3 |
-| **Hosted** | *access log* | **none is created** — §9.2a |
+| **Hosted** | where an account connects from: IP address, approximate place, browser, times | **400 days after the address was last used** — §9.2a |
+| **Hosted** | *log of the pages you open* | **none is created** — §9.2a |
 | **Hosted** | support correspondence | **not yet established** |
 | **Hosted** | moderation and abuse records *(not built)* | **not yet established** |
 | **Hosted** | billing and tax records *(not built)* | **7 years** — overrides deletion (§12.4) |
@@ -1281,8 +1304,7 @@ special-category data, and access is reviewed.
 **22.4 Privacy by design — and the strongest evidence for it is the architecture itself.** The best proof that
 a product minimises data is that it never receives it. **Local-first is our Article 25 answer**, and it is a
 stronger one than any process document. The second-best proof is that the parts which could have collected
-data — an access log, an analytics package, a crash-reporting service — **are simply not there** (§9.2a,
-§13.2).
+data — an analytics package, a crash-reporting service — **are simply not there** (§13.2).
 
 **22.5 Data Protection Officer.** Not applicable - we have not appointed a Data Protection Officer, because we do not offer the Service in the EEA or the UK and Article 37 therefore does not require one. **We record the reasoning and not only the conclusion, because the
 reasoning is the part that changes:** our core activity **is** large-scale processing of special-category
@@ -1326,8 +1348,9 @@ it is the one that matters most here.
 
 **23.4 Version history.** Every version is published with its date and a summary of what changed, and previous
 versions stay available. **Where a later version corrects an earlier one, we say so rather than editing
-quietly** — §4.4 and §18.2 in this version are corrections of statements in version 0.3, and they are marked as
-such.
+quietly** — §4.4 and §18.2 corrected statements in version 0.3. **Version 0.5** corrects version 0.4: we do store the
+IP addresses an account connects from (§9.2a), and we send IP addresses to ipapi.co (§3.5c). It also adds
+the record of your agreement to the Terms and the codes for sign-ups from an advertisement (§4.1).
 
 **23.5 No retroactive application.** A new basis or purpose applies to data collected **after** it takes
 effect. Data collected under a narrower basis stays under that basis.
@@ -1360,4 +1383,4 @@ do with personal data) · the **Cookie Policy** · the **DMCA policy** · the **
 
 ---
 
-**Last modified:** 2026-08-19 · **Version:** 0.4 · **Change log and previous versions:** [Version history](#23-changes-to-this-policy)
+**Last modified:** 2026-12-23 · **Version:** 0.5 · **Change log and previous versions:** [Version history](#23-changes-to-this-policy)
