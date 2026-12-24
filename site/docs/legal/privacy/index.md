@@ -37,7 +37,7 @@ General contact: **ContactUs@ACT3ai.com**. Privacy and data-rights contact: **Co
 
 **A government can demand what we hold.** For an account on our website, that includes your positions and votes. §9.
 
-**You can ask for a copy of your data, or ask us to delete it.** Write to **ContactUs@ACT3ai.com (subject line: "privacy request")**. There is no button for it yet. §17, §18.
+**You can ask for a copy of your data, or ask us to delete it.** Write to **ContactUs@ACT3ai.com (subject line: "privacy request")**. You can also do both on the website. §17, §18.
 
 ---
 
@@ -84,8 +84,8 @@ run under their own privacy policy (§2.1a) and their own Terms of Service (Term
 
 * **Publishing to a federated network** (§10).
 * **AI training** on your content (§11.6).
-* **Some of your controls**: the separate consents (§6.1), a "Do Not Sell or Share" button (§18.2), and
-  buttons to export or delete all of your data (§18.6, §18.8). Until they exist, write to us and we do it by hand.
+* **Some of your controls**: the separate consents (§6.1), and a "Do Not Sell or Share" button (§18.2).
+  Until they exist, write to us and we do it by hand.
 * **Some things we owe you**: the full list of our service providers with locations (§8.5), and the
   transparency report (§9.9).
 
@@ -864,7 +864,7 @@ and is retained on that basis — **separately from viewing behaviour**, which i
 
 | Where | Data | How long |
 | --- | --- | --- |
-| **Our servers** | what you save: positions, values, evidence, votes, profile | **until you delete it or ask us to.** We have no automatic deletion yet. |
+| **Our servers** | what you save: positions, values, evidence, votes, profile | **until you delete it, or delete your account** (§17.3). |
 | **Our servers** | sign-in sessions | up to 30 days, then deleted about 7 days after they end |
 | **Our servers** | IP addresses that an account connects from | **400 days after the last use** (§9.2a) |
 | **Our servers** | pages you spent time on | the last 200 |
@@ -879,14 +879,16 @@ and is retained on that basis — **separately from viewing behaviour**, which i
 **17.2 The outer bound.** No purpose described in this policy requires us to keep personal information
 about you for longer than you have an account, **except** the specific survivals listed at §17.3.
 
-**17.3 Deleting your account.** The website has a **Deactivate** button. It hides your profile and can be undone. **It does not
-delete your data, and there is no button that deletes everything yet.** To have your account and data deleted, write to
-**ContactUs@ACT3ai.com (subject line: "privacy request")** and we will do it by hand. **After deletion, these can remain:**
+**17.3 Deleting your account.** You can delete your account on the website, or write to **ContactUs@ACT3ai.com (subject line:
+"privacy request")**. **If you have a paid membership, cancel it first. Deletion waits until you are no longer being charged.** After
+you ask, there is a 30-day wait, and you can change your mind during it. Then we delete your data, and it cannot be undone. The
+**Deactivate** button is different: it hides your profile, can be undone, and does not delete your data. **After deletion, these can remain:**
 
-* payment and tax records (§12.4);
+* payment and tax records, with your email address (§12.4);
 * records we need to stop abuse, such as the scrambled code of an ID document;
-* the record that you agreed to the Terms;
-* totals that no longer identify you;
+* the record that you agreed to the Terms, with your email address. Because we keep it, you cannot sign up again with the same address;
+* the IP addresses that your account connected from, until 400 days after each was last used (§9.2a);
+* the votes you cast, without your name or anything else that links them to you, so that public totals stay correct;
 * backups, until they are replaced;
 * copies that other people made of what was public, including in our public data repository;
 * what BytePlus still holds (§11.5);
@@ -958,10 +960,8 @@ extendable once by a further 45 days. **These are the statutory deadlines and we
 the day the Service accepts a request.** We would rather tell you plainly that the queue and the named
 owner behind them are still being put in place than let you assume a rota exists that does not.
 
-**18.6 How to make a request.** *(There are no request buttons in the application yet — see §2.3.)* Today a
-rights request is made by writing to ContactUs@ACT3ai.com (subject line: "privacy request"), and that route works now and will keep working.
-Request buttons will be added **in the application**, so that no right ever depends on knowing an email
-address. We verify that a
+**18.6 How to make a request.** You can export your data (§18.8) and delete your account (§17.3) on the website. For
+any other request, write to ContactUs@ACT3ai.com (subject line: "privacy request"). That address works for exports and deletion too. We verify that a
 request is really yours proportionately to its sensitivity, and we accept **authorised agent** requests with
 proof of authority.
 
@@ -972,8 +972,8 @@ decision-maker review their own refusal.)* Virginia, Colorado, Connecticut, Minn
 Tennessee and Texas require this route; **to use it, send us your full name and a copy of the denial.** If we deny the
 appeal, **you may contact your state Attorney General**, and we will tell you how.
 
-**18.8 Export, and what it contains.** On our website there is no export button yet. Ask at ContactUs@ACT3ai.com (subject line:
-"privacy request") and we will send you a copy of your data, made by hand. If you run the application yourself, your data is
+**18.8 Export, and what it contains.** On our website, open Settings and use the export under "Your data" to download a
+copy of your data. You can also ask at ContactUs@ACT3ai.com (subject line: "privacy request"). If you run the application yourself, your data is
 already in readable files on your own disk.
 
 **18.9 If you are not a user but you appear in someone's evidence.** Public figures, officials, and anyone
@@ -1150,7 +1150,8 @@ an earlier one, we say so.** **Version 0.5** corrects versions 0.4 and earlier, 
 your own computer and not our website. The main corrections: what you save on our website is stored on our servers (§3), and
 legal process can reach it (§9); some of it is public (§21.1); the AI chat is on and uses BytePlus (§11); payments are live (§12);
 the party front doors exist (§7.4); there is more than one cookie, and we keep a record of the pages you spend time on (§13); and we
-store the IP addresses an account connects from (§9.2a).
+store the IP addresses an account connects from (§9.2a). **Version 0.6** adds the export and delete buttons, and says what we
+keep after you delete your account (§17.3).
 
 **23.5 No retroactive application.** A new basis or purpose applies to data collected **after** it takes
 effect. Data collected under a narrower basis stays under that basis.
@@ -1183,4 +1184,4 @@ do with personal data) · cookies (§13) · the **DMCA policy** · the **sub-pro
 
 ---
 
-**Last modified:** 2026-12-23 · **Version:** 0.5 · **Change log and previous versions:** [Version history](#23-changes-to-this-policy)
+**Last modified:** 2026-12-23 · **Version:** 0.6 · **Change log and previous versions:** [Version history](#23-changes-to-this-policy)
