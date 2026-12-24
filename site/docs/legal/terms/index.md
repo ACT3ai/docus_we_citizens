@@ -355,6 +355,9 @@ person's conduct.
 > * **The transparency report and the enforcement counters (§13.6, §13.11) are not published yet.**
 > * **The public change log (§28.4) does not exist yet.** Until it does, the last-modified date at
 >   the bottom of this document is the only version marker.
+> * **The Content Moderation Policy, the Community Guidelines, the DMCA and Copyright Policy, and the Accuracy and
+>   Corrections Policy (§1.5) are not published as separate documents yet.** Until they are, only what these Terms say
+>   about those subjects applies.
 > * **The DMCA designated agent (§12.8) is not yet registered with the Copyright Office**, so the
 >   safe-harbor description at §14.4 states what we are putting in place rather than what is already
 >   in place. **We will not assert §512 protection we have not established.**
@@ -1138,9 +1141,9 @@ disclosure is necessary to prevent imminent physical harm.
 
 **13.6 Government and law-enforcement requests.** We require valid legal process. We will
 resist requests we consider overbroad or improper. Where we are lawfully permitted to do so, we
-will notify the affected Citizen. We publish a periodic transparency report. **Note what we
-cannot produce: we do not hold your local files and cannot hand them over, because we never
-received them** (§5.1).
+will notify the affected Citizen. We publish a periodic transparency report. **What you save on
+our website is stored on our servers (§5.1a), so valid legal process can reach it.** If you run the
+Local App on your own computer, we do not hold those files and cannot hand them over (§5.1).
 
 **13.7 No refund on termination for breach.** If we terminate an Account for breach of these
 Terms or under §9, **paid time is forfeited and is not refunded** (§15.10).
@@ -1827,6 +1830,7 @@ correspondence. Detail is in the Privacy Policy.
 
 **20.3 Local data is not ours.** We do not collect the Positions, values, Evidence, and notes on
 your machine, cannot disclose them, and cannot produce them under legal process (§5.1, §13.6).
+**This is only about the Local App.** What you save on our website is stored by us (§5.1a).
 Read that together with §5.3: it is a statement about **your content**, not a claim that the
 Local App never communicates with us at all.
 
@@ -1851,7 +1855,7 @@ compromised.**
 relevant authorities as and when the law requires.
 
 **20.8 Cookies and analytics.** Our use of cookies and analytics on the hosted properties is
-described in the Privacy Policy and the Cookie Policy.
+described in the Privacy Policy.
 
 ---
 
@@ -2735,4 +2739,4 @@ risk, so we state the carve-out rather than rely on it being implied (§22.6, §
 
 ---
 
-**Last modified:** 2026-12-23 · **Version:** 0.7 · **Change log:** see §28.4 · **Previous versions:** 0.6 · 0.5 · 0.4 · 0.3 · 0.2 (all 2026-08-19) · 0.1 (2026-08-18)
+**Last modified:** 2026-12-24 · **Version:** 0.7 · **Change log:** see §28.4 · **Previous versions:** 0.6 · 0.5 · 0.4 · 0.3 · 0.2 (all 2026-08-19) · 0.1 (2026-08-18)
