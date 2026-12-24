@@ -17,66 +17,34 @@ General contact: **ContactUs@ACT3ai.com**. Privacy and data-rights contact: **Co
 
 ## The Short Version
 
-*This is a summary. It is not the policy. Everything below it controls, and where the two differ
-the detail below wins. Nothing in this summary is true in a way the body contradicts — if you find
-a place where it is, that is a defect and we want to hear about it.*
+*This is a summary. Everything below it controls. If the summary and the detail do not match, tell us: that is a defect.*
 
-**Your political positions stay on your own computer.** We the Citizens is a [local-first](/get_started/run_it_on_your_computer/)
-application. Your positions, values, evidence, and reasoning are flat files on your machine. We do
-not receive them, we cannot read them, we cannot restore them, and **we cannot produce them to a
-government, because we never had them.**
+**If you use our website, what you save is stored on our servers.** That includes your positions, values, evidence, votes and ratings. **Earlier versions of this policy said that your positions stay on your own computer and that we never receive them. That is true only if you run the application yourself, on your own computer. It is not true for the website at app.wethecitizens.io, and we are correcting it.** §3.
 
-**Recording your political opinions is what this product is for.** That makes them *special
-category data* under Article 9 of the GDPR and the UK GDPR — the most protected class of personal
-data there is. We treat political opinion as sensitive **everywhere in the world, by our own
-choice**, and not because every jurisdiction makes us.
+**These are political opinions, and we treat them as sensitive everywhere.** §7.
 
-**WE USE YOUR DATA TO TRAIN AI — ours, and other companies'.** This is the most consequential thing
-on this page and we are not going to put it on page nine. Content that reaches us is used to
-**train our own AI models**, and it is **also used to train AI outside our company**. Training is
-**irreversible**: withdrawing consent stops future training, but nothing can be removed from a
-model already trained on it. **Data that stays on your own machine is never trained on by anyone,
-because we never receive it** — that is the one part of this product where training is impossible
-by construction, and it is the most important sentence in this policy. §11.
+**Some of what you do is public.** By default you have a public profile under an anonymous name. Your ratings, proposals and comments, and the titles of your evidence, can be seen by other people. §21.
 
-**We do not share anything with campaigns, parties, political committees, PACs, or political data
-brokers.** That promise is unaffected by the paragraph above and it is absolute. **We do not sell
-your data as a mailing list to anyone.** *(Whether providing data to an outside party for AI
-training is legally a "sale" or "share" under California law is a question we have put to counsel
-and have not yet answered — so we are not making a flat "we never sell" claim on this page. §8.1.)*
+**The AI chat sends data to an outside company.** When you use it, your messages and some facts about you go to **BytePlus**. §11.
 
-**We show no advertising and run no analytics.** As of **2026-08-19**, an audit of every file in the
-application source — and a scan of all 559 packages it depends on — found **no analytics service,
-no advertising pixel, no crash-reporting service, no session replay, no update check, and no
-telemetry of any kind.**
+**We plan to use published content to train AI, ours and other companies'.** We have not started. We will ask you first, and you can say no. Training cannot be undone. §11.6.
 
-**The software contacts exactly two places, and you choose both.** Your own machine, always. And
-**Google, when you sign in** — because you asked it to sign you in. That is the whole list. §3.5.
+**We share nothing with campaigns, parties, political committees, PACs or political data brokers.** We do not sell your data as a mailing list. *(Whether giving data to an outside party for AI training is legally a "sale" is an open question. §8.1.)*
 
-**We keep no access log.** There is no record of your network address, your browser, the pages you
-requested, or when. Not kept briefly, not kept anonymised — **not written down at all.** §9.2a.
+**We show no advertising and use no outside analytics company.** We do keep our own record of the last 200 pages you spent time on, and you can turn it off. §13.
 
-**AI is off unless you turn it on.** The reasoning feature runs a local, offline, deterministic
-engine by default. Reaching an outside AI provider takes two deliberate acts by whoever installed
-the application, and out of the box neither has happened. §11.
+**We keep the IP addresses that your account connects from**, for 400 days after the last use. §9.2a.
 
-**When you ask what a government can get, here is the answer.** Almost nothing — see §9. What we
-hold about a hosted account is an email address, a display name, a profile picture, and a session
-record. Your positions are not in that list, and no legal process can make them appear in it.
+**A government can demand what we hold.** For an account on our website, that includes your positions and votes. §9.
 
-**What you publish, you cannot fully un-publish.** Publishing to a federated network sends copies to
-computers we do not run. We can delete our copy and ask others to delete theirs. **We cannot promise
-it is gone.** §10.
-
-**Getting your data out is easy, because most of it was never in.** Your files are already on your
-disk, in a readable format, and you can delete them yourself without asking us. §17, §18.
+**You can ask for a copy of your data, or ask us to delete it.** Write to **ContactUs@ACT3ai.com (subject line: "privacy request")**. There is no button for it yet. §17, §18.
 
 ---
 
 ## Table of Contents
 
 1. [The Short Version](#the-short-version) · 2. [Who We Are and What This Policy Covers](#2-who-we-are-and-what-this-policy-covers) ·
-3. [The Local-First Split](#3-the-local-first-split--what-never-reaches-us) · 4. [The Data Map](#4-the-data-map) ·
+3. [Where Your Data Is Stored](#3-where-your-data-is-stored) · 4. [The Data Map](#4-the-data-map) ·
 5. [How We Use Data](#5-how-we-use-data) · 6. [Legal Bases](#6-legal-bases-for-processing) ·
 7. [Political Opinions as Sensitive Data](#7-political-opinions-as-sensitive-data) · 8. [Sharing and Disclosure](#8-sharing-and-disclosure) ·
 9. [Law Enforcement and Government Requests](#9-law-enforcement-government-requests-and-transparency) ·
@@ -87,8 +55,6 @@ disk, in a readable format, and you can delete them yourself without asking us. 
 19. [International Transfers](#19-international-transfers-and-regional-terms) · 20. [Communications](#20-communications-and-marketing) ·
 21. [Community Mode and Publishing](#21-community-mode-and-publishing) · 22. [Governance and Accountability](#22-governance-and-accountability) ·
 23. [Changes to This Policy](#23-changes-to-this-policy) · 24. [Contact](#24-contact)
-
-*Appendices A–E follow the policy and are **not part of it**.*
 
 ---
 
@@ -109,49 +75,35 @@ under JFK Social's own policy for that one. We say this because you are entitled
 person holds your data, and because a reader who worked it out later would be right to wonder why we
 did not say it here.
 
-**2.2 What this policy covers.** WeTheCitizens.io, the local application you run on your own
-computer, and — **when it exists** — WeTheCitizens.tv. **It does not cover our sibling social
-network**, which runs under its own privacy policy (§2.1a) and its own Terms of Service
-(Terms §3.1a).
+**2.2 What this policy covers.** WeTheCitizens.io, the web application at app.wethecitizens.io, the party
+front doors (§7.4), and the application if you run it on your own computer. In this policy, "**our website**"
+means the versions that we run. **It does not cover our sibling social network or WeTheCitizens.tv**, which
+run under their own privacy policy (§2.1a) and their own Terms of Service (Terms §3.1a).
 
-**2.3 WHAT EXISTS TODAY, STATED PLAINLY.** This policy describes a product that is still being
-built, and we would rather say so than describe surfaces we do not operate. As of the last-modified date of
-this document, **the following are not built and we operate none of them:**
+**2.3 WHAT DOES NOT EXIST YET.** As of the last-modified date of this document, these are not built:
 
-* **Surfaces** — payments and subscriptions (§12), WeTheCitizens.tv and any video service (§16),
-  publishing to a federated network (§10), and host-based party front doors (§7.4).
-* **AI training** — no training of any kind has taken place, ours or anyone else's (§11.6).
-* **Your controls** — the three Article 9 consents (§6.1), the switch that stops future training
-  (§11.7), "Do Not Sell or Share" (§18.2), Global Privacy Control handling (§13.5), in-product
-  rights-request buttons (§18.6), account deletion and retraction (§10.4), the publish-time
-  irreversibility warning (§10.5), and self-service export (§18.8).
-* **Things we owe you that need a person, not code** — the queue behind the response deadlines at
-  §18.5, the appeal reviewer at §18.7, the incident process behind §15.7, the sub-processor list at
-  §8.5, and the transparency report at §9.9.
+* **Publishing to a federated network** (§10).
+* **AI training** on your content (§11.6).
+* **Some of your controls**: the separate consents (§6.1), a "Do Not Sell or Share" button (§18.2), and
+  buttons to export or delete all of your data (§18.6, §18.8). Until they exist, write to us and we do it by hand.
+* **Some things we owe you**: the full list of our service providers with locations (§8.5), and the
+  transparency report (§9.9).
 
-Each of those sections describes how the thing will work, written now so that the disclosure exists
-*before* the feature does. **We will update this policy and give notice before any of them launches.**
-Where a section describes something not yet built, **it says so in its first line** — and if you find
-one that does not, that is a mistake in this document and we want to hear about it at
+A section about something that is not built says so. If you find one that does not, tell us at
 ContactUs@ACT3ai.com (subject line: "privacy request").
 
-**2.4 What this policy does NOT cover — other people's instances.** We the Citizens is [open source](/repos/overview/).
-**Anyone can run their own copy, and many people do.** If you are using an instance someone else
-runs, **they are the controller of your data, not us, and this policy does not apply to you.** Their
-practices are theirs. If you are not certain whose instance you are on, assume it is not ours and
-ask them.
+**2.4 What this policy does NOT cover: other people's copies.** Someone else may run a copy of this
+application. **If you use their copy, they control your data, not us, and this policy does not apply.** If you
+are not sure whose copy you are using, ask them.
 
 **2.5 Also not covered.** Third-party services you connect, relays and media servers operated by
 others, other federated instances, and your identity provider's own handling of your account.
 
-**2.6 One policy, all front doors.** If and when WeTheCitizens.io, WeCitizensR.com, WeCitizensD.com,
-WeCitizensL.com and WeCitizensSocialism.com operate as different front pages of one application,
-**they are one product under one policy with identical data handling**. A different door is a
-different page, never different treatment. See §7.4.
+**2.6 One policy, all front doors.** WeTheCitizens.io, WeCitizensR.com, WeCitizensD.com, WeCitizensL.com and
+WeCitizensSocialism.com are different front pages of one application, **under one policy**. See §7.4.
 
-**2.7 The local-client notice.** For the application on your own machine, the honest answer to most
-questions in this policy is *"this never reaches us."* §3 is that notice, and it is the section to
-read first if you never create an account.
+**2.7 If you run the application yourself.** Then what you save is stored on your own computer and not with us.
+§3 explains the difference.
 
 **2.8 Processing on our own behalf, and on someone else's.** Where we process data for our own
 purposes we are the controller and this policy governs. Where we process data **on behalf of** a
@@ -165,186 +117,143 @@ inside the statutory deadlines at §18.5, and we would rather say that than let 
 
 ---
 
-## 3. The Local-First Split — What Never Reaches Us
+## 3. Where Your Data Is Stored
 
-**3.1 Where your positions live.** Your positions, values, evidence, reasoning chains, drafts,
-generated laws, and private notes are **flat files in a directory on your own computer**. They are
-created there, edited there, and stay there. **There is no central server you must trust in order to
-use this product.** The application is complete without an account and without us.
+*This section replaces "The Local-First Split" in versions 0.4 and earlier.*
 
-**3.2 We do not have the technical means to read them.** This is not a policy choice we could
-quietly reverse in a revision. The application does not transmit those files, and **we operate no
-system that receives them.** We cannot read them, search them, back them up, restore them, analyse
-them, or produce them to anyone.
+**3.1 On our website, your data is on our servers.** When you sign in to our website and save something, we
+store it. That includes your positions, values, evidence, reasoning, drafts, votes and ratings. **We can read it,
+and we can be required to produce it** (§9).
 
-**3.3 What we will never say, and why we are saying that too.** We will not tell you "we never
-collect your data" or "we cannot see anything," because **both would be false** the moment you
-create an account, contact support, publish something, or use an AI feature. The precise claim is
-the one in §3.1 and §3.2, and it is bounded by §3.4.
+**3.2 On your own computer, it stays with you.** If you download the application and run it yourself, those same
+things are files on your own disk. We do not receive them. We cannot read, restore or produce them.
 
-**3.4 THE CROSSOVER MOMENTS — every point where data leaves your machine, named individually.**
+**3.3 We will not say "we cannot see anything".** For our website that would be false.
 
-| # | Moment | What leaves | Where it goes |
+**3.4 WHAT LEAVES YOUR DEVICE, AND WHERE IT GOES.** On our website:
+
+| # | When | What | Where it goes |
 | --- | --- | --- | --- |
-| 1 | **You sign in** | your email, name and profile picture from your identity provider | our hosted service, and your identity provider — **§3.5a names the exact addresses** |
-| 2 | **You use an AI feature** *(only if it has been switched on — §11.1)* | the text of the position or reasoning being checked | the AI provider |
-| 3 | **You contact support** | whatever you write to us | our hosted service |
-| 4 | **You publish** *(not yet built — §10)* | what you chose to publish | our hosted service, then the federated network |
-| 5 | **You join a community** *(§21)* | your membership and what you contribute to it | our hosted service and the community steward |
-| 6 | **You pay us** *(not yet built — §12)* | billing details | the payment processor |
+| 1 | **You sign in** | your email address, and your name and picture if you use Google or X | us, and Google or X if you use them (§3.5a) |
+| 2 | **You save, vote or rate** | what you saved | us |
+| 3 | **You use the AI chat or the AI reasoning check** | your text, and the facts in §11.2 | us, and BytePlus |
+| 4 | **You connect to our website** | your IP address | us, and ipapi.co (§3.5c) |
+| 5 | **You open a map or a video** | your IP address and browser details | the map or video company (§3.5) |
+| 6 | **You pay us** | your card details | the payment company, not us (§12) |
+| 7 | **You verify your identity** | your ID document a selfie, and in the US your Social Security number | Stripe, not us (§4.2) |
+| 8 | **You join a community** | your membership and what you add | us, and that community (§21) |
+| 9 | **You write to us** | what you wrote | us |
 
-**If you do none of these six things, nothing about you reaches us at all.** That is not a marketing
-sentence; it is a description of the architecture, and §3.5 is the evidence for it.
+If you run the application yourself, numbers 2, 8 and 9 stay with you unless you send them to us. Numbers 1, 4 and 5
+still contact those companies. Number 3 does so only if the person who installed it added an AI key.
 
-**3.5 THE APPLICATION DOES NOT PHONE HOME. Audited 2026-08-19, and here is exactly what was
-audited.** We examined every one of the **137 source files in the application** and extracted every
-outbound address and every network call. **The complete set of non-local addresses in the
-application source is one, and it is a comment in a code-generation file.** Every network call the
-application itself makes goes to `/api` — the backend running on **your own computer**.
+**3.5 OTHER COMPANIES THAT YOUR BROWSER CONTACTS.** Some pages load content directly from another company. That
+company sees your IP address, your browser details, and which of our websites you came from:
 
-Specifically, and each of these is a thing many applications do and this one does not:
+* **Maps:** OpenFreeMap.
+* **Videos and video pictures:** YouTube (Google).
+* **Some photos and videos:** IPFS gateways, which are public file servers.
+* **Profile pictures from Google sign-in:** Google.
 
-* **No analytics.** No analytics product of any kind is present. *(§13.2)*
-* **No crash-reporting or error-tracking service.** Nothing is sent to a third party when the
-  application fails. *(§3.6)*
-* **No update check, no version ping, no feature-flag service, no licence check.**
-* **No advertising or social pixel, no session replay, no keystroke or mouse-movement recording.*
-* **No access log.** *(§9.2a — this one is worth its own section.)*
+We use no outside analytics company, no crash-reporting company, no advertising pixel, no session replay, and no
+recording of keystrokes or mouse movement. *(Versions 0.4 and earlier said that your browser contacted only our own
+server. That was wrong.)*
 
-**3.5a THE ONE EXCEPTION, AND IT IS SIGNING IN. We are naming it rather than letting §3.5 cover
-it.** Sign-in is handled by a separate authentication component, and **that component is not one of
-the 137 files above.** It does contact the internet, and here is every address it uses:
+**3.5a SIGNING IN.** You can sign in with Google, with X where we offer it, or with a code sent to your email. If you use
+Google or X, that company knows that you signed in to our website. The email code is sent through SendGrid. If you
+set a password, we store only a scrambled form of it.
 
-| Address | Why | When |
-| --- | --- | --- |
-| `accounts.google.com/o/oauth2/v2/auth` | where your browser goes to sign you in | only when you choose to sign in |
-| `oauth2.googleapis.com/token` | exchanges the one-time code Google gives us for your identity | only when you choose to sign in |
-| `www.googleapis.com/oauth2/v3/certs` | fetches Google's public signing keys so we can **verify** that the identity really came from Google | only on the sign-in path |
+**3.5b HOW WE CHECKED.** We read the source code on 2026-12-23. That is a reading of the code and not a recording
+of the running system. The audit of 2026-08-19 described in earlier versions looked at the application as run on one
+person's own computer, and it is out of date.
 
-**None of these is telemetry, none carries anything you wrote, and all three happen only because you
-asked to sign in with Google** — which is crossover moment #1 in the table above. We are separating
-this out because "the only address it contacts is your own machine" is a true sentence about the
-application, and a **misleading** one if you carry it across the sign-in boundary. We would rather
-give you the bounded version and the endpoint list.
+**3.5c LOOKING UP A PLACE FROM AN IP ADDRESS.** To suggest your area, and to see which country an account
+connects from, our server sends an IP address to **ipapi.co** and receives an approximate country, region, city and ZIP
+code. **It sends the IP address only: not your name, your email, or anything you wrote.** This can happen whether or not
+you are signed in, and also if you run the application on your own computer. We keep the answer in memory for up to six
+hours. ipapi.co handles the IP address under its own privacy policy.
 
-**3.5b WHAT THE AUDIT COVERED, AND WHAT IT DID NOT.** We also scanned every one of the **559
-software packages the application depends on** and found **no analytics, telemetry, crash-reporting,
-or session-replay product among them**, and none among the components either half of the application
-declares directly. **That scan matched package names, not behaviour** — a component could in
-principle contact a server without a name that says so — and **the audit was a reading of the code,
-not a recording of a running system.** Both of those are on our own list to close, and
-we would rather tell you the shape of the evidence than let a strong sentence stand on more than it
-holds. **This claim is dated and scoped to a version.** We re-verify it at each release and we will
-say so if it ever changes — in advance, under §23.2, not in a quietly revised policy.
+**3.6 Error reports.** When the application hits an error in your browser, it sends us the error message, technical
+details, and a short label. These can contain fragments of what you were working on. On our website they go into our own
+server log (§17.6). If you run the application yourself, they go into a file on your own disk.
 
-**3.6 The one thing that looks like telemetry, and what it actually is.** When the application hits
-an unexpected error in your browser, it sends the error message, the stack trace, and a short context
-label **to the backend on your own machine**, which writes it to a log file in your own state
-directory. A stack trace can contain fragments of what you were working on, so we disclose it — but
-understand what it is: **the application writing a file to your own disk.** Nothing is transmitted
-anywhere. The file is yours; you can read it and delete it. Its size is capped (§17.6).
+**3.7 Keep your own copies.** If you run the application yourself, there is no backup of your files, and we cannot help you
+get them back.
 
-**3.7 What we cannot produce, and what that protects you from.** There is no backup of your local
-files, no recovery, and **no possibility of production under subpoena** (§9.1). If you lose those
-files, we cannot help you get them back. The same fact that makes that true is what makes §9 true.
-It is a limitation and a protection at once, and you should understand both halves.
+**3.8 THE COMPANIES BETWEEN YOU AND US.** Your connection passes through your internet provider and our hosting
+provider. **They can see that a connection happened, from what address, and to which website, including which front door
+you used.** Our own web server may keep normal connection records too.
 
-**3.8 THE LAYER BENEATH US SEES THINGS WE DO NOT LOG.** If you use a hosted service of ours, your
-connection passes through your internet service provider, our hosting provider, and any content
-delivery network or firewall in between. **Those parties can see that a connection happened, from
-what network address, and to which hostname — including which front door you used — even where our
-own application never records it.** We cannot prevent that; it is how the internet works. A
-no-logging claim that ignores the layer beneath it would be false, so we are not making one. See
-§7.4 and §9.2a.
-
-**3.9 If the boundary ever moves, you hear about it first.** If we ever change what stays local and
-what reaches us, **we will tell you in advance** and, where the change affects special-category
-data, we will ask for fresh consent rather than relying on notice (§23.3).
+**3.9 If this changes, you hear about it first.** If we change what we store or who receives it, **we will tell you in
+advance** (§23.2).
 
 ---
 
 ## 4. The Data Map
 
-**4.1 The table.** *Verified against the application source on 2026-08-19. Rows marked
-**UNVERIFIED** describe a surface that is not yet built or a fact we have not yet confirmed, and
-the row says which.*
+**4.1 The table.** *Checked against the source code on 2026-12-23. It describes our website. "Until you ask" means that
+we have no automatic deletion for it yet: we keep it until you delete it or ask us to (§18.6).*
 
-| Category | Example fields | Where it lives | Purpose | Legal basis | Retention | Recipients |
-| --- | --- | --- | --- | --- | --- | --- |
-| **Positions, values, evidence, reasoning, drafts, generated laws** | your own text and YAML files | **LOCAL — your machine only** | the product itself | *no basis needed — we are not the controller of data we never receive* | **never transmitted — stays on your device**; you delete it yourself | **nobody** |
-| **Your local ledger / block records** | ledger blocks, anchors | **LOCAL** | integrity of your own record | as above | **never transmitted** | **nobody** |
-| **Account identity** | email address, display name, profile picture, Google subject id, whether your email is verified, your Workspace domain if you have one, roles | LOCAL in individual mode; **HOSTED** if you sign in to a hosted service | to sign you in and know it is you | contract, Art. 6(1)(b) | for the life of the session record — see the next row | your identity provider (Google) |
-| **Session record** | one file per session: session id, user id, email, name, roles, permissions, organisation, and four timestamps | **LOCAL / HOSTED — a file, permissions 0600** | so you stay signed in across restarts, and so a session can be revoked | contract, Art. 6(1)(b) | **retained as revoked after you sign out, not deleted — §4.4, §17.6** | nobody |
-| **Session cookie** | a short-lived signed token | LOCAL / **HOSTED** | to keep you signed in | contract, Art. 6(1)(b) | until it expires and is refreshed | nobody |
-| **Application logs** | timestamps, log level, component, error messages and stack traces | **LOCAL — files on your disk** | so the application can be fixed when it breaks | legitimate interests, Art. 6(1)(f) | **5 MB per file, 5 rotations** — then overwritten (§17.6) | **nobody** |
-| **Network address (IP)** | your IP address | **transient — never written down** | to check a request came from your own machine, and to rate-limit error reports | legitimate interests, Art. 6(1)(f) | **not stored at all** | nobody |
-| **Hostname / front door** | the `Host` header | **transient — never written down** *(and no front-door feature exists yet — §7.4)* | to check a request is local | legitimate interests, Art. 6(1)(f) | **not stored at all** | nobody |
-| **Access log** | *nothing* | **DOES NOT EXIST — §9.2a** | — | — | **no record is created** | **nobody** |
-| **AI request and response** | the position or reasoning text you asked to be checked, and the model's answer | **PROCESSOR — the AI provider**, and only where the AI feature has been switched on | to check your reasoning when you ask it to | **explicit consent, Art. 9(2)(a)** — consent 1 | we retain only the model name in your own record; the provider's own periods are in §11.5 | the AI provider |
-| **AI TRAINING DATA — our own models** | published content only — see §11.6(c) | **HOSTED**, then inside a trained model | to develop, train, fine-tune and improve **our own** AI models | **explicit consent, Art. 9(2)(a)** — **consent 2**, separate | **irreversible once trained — §11.7.** Withdrawal stops future training only | us |
-| **AI TRAINING DATA — outside our company** | published content only — see §11.6(c) | **HOSTED → THIRD PARTIES** | so parties **outside our company** can train **their** AI | **explicit consent, Art. 9(2)(a)** — **consent 3**, separate again | **irreversible once trained, and beyond our reach — §11.7** | **No one yet - no party outside our company has received any of it, and none is named** |
-| **Community membership and contributions** | which communities you joined, what you contributed | LOCAL / **HOSTED** | to run community mode | contract, Art. 6(1)(b), and Art. 9(2)(a) for the opinion content | for the life of the membership | the community steward, other members per §21 |
-| **Support correspondence** | your email and what you wrote | **HOSTED** | to answer you | legitimate interests, Art. 6(1)(f) | **UNVERIFIED** | nobody |
-| **Published content** *(not yet built)* | whatever you publish | **HOSTED → FEDERATED** | to publish it as you asked | Art. 9(2)(e), manifestly made public | **irreversible once propagated — §10** | the network, permanently |
-| **Billing** *(not yet built)* | plan, status, amounts, last four digits, brand, expiry, billing address | **HOSTED / PROCESSOR** | to charge you | contract, Art. 6(1)(b); legal obligation for tax | tax period — **UNVERIFIED** | the payment processor |
-| **Viewing data** *(not yet built)* | what you watched | **UNBUILT — §16** | — | — | intended: **never transmitted** | intended: **nobody** |
-| **Moderation records** *(not yet built)* | reports, enforcement actions, appeals | **HOSTED** | abuse prevention | legitimate interests, Art. 6(1)(f) | **UNVERIFIED** | nobody |
+| Category | What it is | Why | How long | Who else can see it |
+| --- | --- | --- | --- | --- |
+| **Account** | email address, name, picture, sign-in identifier, roles, first and last visit | to sign you in | until you ask | our administrators |
+| **Profile** | name you chose, real name, bio, photo, pronouns, languages, location, citizenship statement, links and social accounts | to show who you are, as you choose | until you ask | **the public**, for the parts in §21.1 |
+| **Positions, values, evidence, reasoning, drafts, law drafts** | what you wrote | the product itself | until you delete it or ask | see §21.1 |
+| **Votes and ratings** | your choice on each subject, and some earlier choices that you replaced | to count them | until you ask | totals are public; **your individual ratings can be public** (§21.1) |
+| **Proposals and comments** | what you submitted | public discussion | until you ask | **the public** |
+| **Karma, level and trust** | points, and the actions that earned them | to recognise work | until you ask | **karma and its actions are public**; you can hide your level |
+| **Party and groups** | party you chose, past parties, groups, and answers about them | to compare your views, and to show the right front page | until you ask | nobody by default |
+| **Location** | city, state, ZIP and districts, and your street if you choose to give it | to show your representatives | until you change it or ask | BytePlus, without your street, if you use the AI chat (§11.2) |
+| **Pages you spend time on** | the last 200 pages where you stayed 15 seconds or more, and for how long | to make the AI chat more useful | the last 200; you can clear it and turn it off | see §11.2 |
+| **Chat profile** | topics you read about, searches, politicians you follow, counts of what you did | the same | until you clear it or ask | BytePlus, in part (§11.2) |
+| **Chat messages** | the conversation | to answer you | in our server's memory for up to 12 hours; also in your own browser until you clear it | BytePlus |
+| **AI reasoning check** | the question and evidence that we sent, and the answer | to show you the reasoning | until you ask | BytePlus |
+| **Identity check** | the result, document type, issuing country and state, and a scrambled code of the document number | to confirm that one person has one account | until you ask, except the scrambled code, which we keep to stop duplicates | Stripe |
+| **Phone** *(not offered yet)* | a scrambled code of the number, and its last four digits | the same | until you ask | nobody |
+| **Imported X posts** | posts you chose to import, and your permission | to read your views from them, as you asked | until you delete them; the permission record stays | X |
+| **Payments** | see §12.1 | to charge you | see §12.4 | the payment company |
+| **Sign-in session** | session identifier, account, roles, times | to keep you signed in | up to 30 days, then deleted about 7 days after it ends (§4.4) | nobody |
+| **Where an account connects from** | IP address, approximate country, region and city, browser, first and last time, number of requests | to find accounts that take part in a US ballot from outside the United States | **400 days after the address was last used** | our administrators; ipapi.co receives the IP address |
+| **Arrival from an advertisement** | a click number, the page and time, a link to your account, and scrambled codes of your network, browser and email | to credit the ad, and to find fake sign-ups | until you ask | our own ad network, which can receive the click number, what happened (such as a sign-up or payment amount), and codes, but not your name or email address |
+| **Your agreement to the Terms** | the version, the date, and how you agreed | to prove which Terms apply | for as long as we may need that proof | nobody |
+| **Record of actions on your account** | for example, changes to roles | security | not automatically deleted | our administrators |
+| **Server logs** | errors, and steps taken on voting pages, with your email address | to find and fix faults | overwritten when full (§17.6) | our administrators |
+| **Letters to us** | what you wrote | to answer you | until you ask | nobody |
 
-**4.2 What we deliberately do NOT collect.** Verified against the source on 2026-08-19:
+**4.1a Legal basis.** Where the law requires a legal basis: your account, what you save, and payments rest on our
+contract with you. Security, abuse prevention and faults rest on our legitimate interests. §6 has the detail, and §6.1
+covers political opinions.
 
-* **No date of birth.** * **No biometrics** of any kind, including facial geometry — we do not
-  collect, receive, possess, or have access to it. * **No precise location.** * **No advertising
-  identifiers.** * **No behavioural profile.** * **No session replay, and no recording of scrolling,
-  clicks, mouse movement, or keystrokes.** * **No stored IP addresses.** * **No access log at all.**
-  * **No purchased or enriched data about you from any third party, ever.** * **No political data
-  broker file on you** — see §8.4.
+**4.2 What we do NOT collect.** Checked against the source code on 2026-12-23:
 
-Every "no" in that list was checked against what the code actually does before it was written here,
-and each is re-checked before each release. **None of it is a statement about training** — see
-§11.6, which says plainly that we do train on data that reaches us.
+* **No date of birth** from you directly.
+* **No images of your face or ID from the identity check.** If you choose to verify your identity, **Stripe** collects
+  your ID document and a selfie, compares them, and in the US checks your Social Security number. Stripe tells us the
+  result. We ask Stripe to erase the documents after the check, but we cannot promise how long Stripe keeps them. We do
+  not receive the images, your document number or your Social Security number.
+* **No location from your device's GPS.**
+* **No session replay**, and no recording of scrolling, clicks, mouse movement or keystrokes.
+* **No data bought about you**, and no voter or political data broker file on you (§8.4).
 
-**4.3 What your identity provider actually sends us, and what it does not.** When you sign in with
-Google we ask Google for exactly three things — **`openid`, `email`, and `profile`** — and nothing
-else. **No access to your contacts, your calendar, your files, your mail, or anything else in your
-Google account is requested, and none could be granted by that scope.** You can read the same three
-words on Google's own consent screen before you approve it, which is the point: it is a claim you
-can check against us rather than take from us. What comes back is your Google subject identifier,
-your email address and whether Google has verified it, your name and given/family name, your profile
-picture, and — if you sign in with a Google Workspace account — your organisation's domain.
+**4.3 What Google sends us.** We ask Google only for your basic identity: your email address, name and picture. We
+do not ask for your contacts, calendar, files or mail. We also receive an identifier for your Google account.
 
-**4.4 YOUR SESSION RECORD IS A FILE, AND SIGNING OUT DOES NOT DELETE IT.** Signing in writes one
-small file recording that session: its identifier, a user id derived from your Google subject, your
-email, your name, your roles and permissions, and the times the session was created, last used, last
-verified, and will expire. It is stored with permissions that allow only your own operating-system
-account to read it.
+**4.4 SIGNING OUT.** On our website, a session lasts up to 30 days. When you sign out, we mark it as ended, so that an old
+cookie cannot open it again. We delete it about 7 days later. If you run the application yourself, sessions are files on
+your own disk, and you can delete them. *(Earlier versions said that sessions are never deleted. For our website that was
+wrong.)*
 
-**When you sign out, that file is not removed. It is rewritten with a "revoked" marker and kept.**
-That is deliberate — a revoked session must not be re-creatable by a browser that still holds an old
-cookie — but it means the honest word is **retained**, not deleted. We have found no routine that
-removes expired or revoked session files, so they may accumulate. **In the local application they are
-files on your own disk and you can delete them yourself** (§17.6, §17.7). *(An earlier version of this
-policy said session records were kept "until the session ends." That was wrong, and this is the
-correction.)*
+**4.5 Content and facts about content.** We hold both what you save on our website and facts about it, such as when you
+saved it.
 
-**4.5 Metadata versus content, for anything we ever hold on your behalf.** Where a hosted service
-holds an item for you, it may know **that the item exists, when it was created and modified, and how
-large it is**. That is different from being able to **read** it, and we state both halves rather than
-only the flattering one.
+**4.6 Data about people who never signed up.** Your evidence will name real people, such as officials and public
+figures. **That is personal data about them**, and they have rights in it. See §11.4 and §18.9.
 
-**4.6 Data about people who never signed up.** Your evidence and your reasoning will name real
-people — officials, politicians, public figures. **That is personal data about them**, and they have
-rights in it even though they never used this product. §11.4 and §18.9 say what those rights are and
-how they are exercised.
+**4.7 Combination and re-identification.** If information that is not personal data on its own is combined so that it
+identifies someone, **we treat the combination as personal data.** We do not try to identify anyone from data that
+we have de-identified, and we do not allow anyone who receives it from us to do so (§8.7).
 
-**4.7 Combination and re-identification.** If information that is not personal data on its own is
-combined so that it identifies someone, **we treat the combination as personal data.** We do not
-attempt to re-identify anything we have de-identified, and we do not permit anyone we share
-de-identified data with to do so either (§8.7).
-
-**4.8 A public/private list, itemised.** When publishing exists (§10), this section will carry a
-binary, itemised list of exactly what publishing exposes and exactly what is never shown. **It is not
-written yet because the feature is not built**, and we will not describe the behaviour of something
-we have not implemented.
+**4.8 What is public and what is private.** See §21.1.
 
 ---
 
@@ -353,85 +262,60 @@ we have not implemented.
 **5.1** To run your account and let you sign in.
 **5.2** To run the hosted service where you use one.
 **5.3** To publish what you asked us to publish, when publishing exists (§10).
-**5.4** To run the AI reasoning feature over the text you submit to it, when it is enabled (§11).
+**5.4** To run the AI chat and the AI reasoning check, when you use them (§11), and to make them more useful from the
+pages and topics you read, unless you turn that off.
 **5.5** To keep the service secure and prevent abuse — including detecting inauthentic accounts and
 coordinated attempts to control a narrative, which the Terms of Service address at its §9.
 **5.6** To answer you when you contact us.
 **5.7** To meet legal obligations, including tax records and any mandatory reporting.
-**5.8** To fix the product when it breaks, using the local log files described at §3.6.
-**5.9** To train AI — ours, and other companies'. **§11.6, and it is not buried in this list.**
+**5.8** To fix the product when it breaks, using the logs described at §3.6.
+**5.9** To train AI, ours and other companies'. This has not started. **§11.6.**
+**5.9a** To know which advertisement brought someone to us (§13.4).
 
-**5.10 WHAT WE NEVER USE YOUR DATA FOR.** Each of these was verified against the product before it
-was written:
+**5.10 WHAT WE NEVER USE YOUR DATA FOR.**
 
-* **We never sell it as a mailing list, a contact list, or a voter file**, to anyone. §8.1 states
-  the one open question about the legal meaning of "sale" and does not paper over it.
-* **We never target advertising at you** — we run no advertising at all. §13.4.
-* **We never target anything on your political opinion**, and there is no profiling engine in this
-  product.
-* **We never share it with a campaign, a party, a political committee, a PAC, or a political data
-  broker.** §8.4.
-* **We never run behavioural analytics or session replay over your positions.** There is no
-  analytics of any kind. §13.
-* *(**Training is NOT on this list**, and §5.9 above is where it is instead. We do train on data
-  that reaches us, and it is also used to train AI outside our company. See §11.6 — we are not going
-  to hide that inside a list of things we never do.)*
+* **We never sell it as a mailing list, a contact list, or a voter file.** §8.1 has the open question about the
+  legal meaning of "sale".
+* **We never show you advertising in this product**, and we never use your political opinions to target
+  advertising. §13.4.
+* **We never share it with a campaign, a party, a political committee, a PAC, or a political data broker.** §8.4.
+* **AI training is NOT on this list.** See §11.6.
 
-**5.11 Product improvement.** We improve the product from the local error logs at §3.6 and from what
-you tell us directly. **We run no A/B testing, no experiments, and no usage measurement**, so there
-is no anonymous-analytics section here to read. If that ever changes, §23.2 applies and the product
-used will be named in §13.2.
+**5.11 Product improvement.** We improve the product from our logs and from what you tell us. We keep a record of the
+pages you spend time on (§4.1) and, for 90 days, a record of AI chat use without your name or your words. We use no outside
+analytics company.
 
 ---
 
 ## 6. Legal Bases for Processing
 
-**6.1 EXPLICIT CONSENT FOR YOUR POLITICAL OPINIONS — Article 9(2)(a).** *(**The consent mechanism
-described in this section is not built yet** — see §2.3. Nothing you write reaches a hosted service
-or an outside AI provider today: your positions are files on your own computer (§3.1–§3.2), and the
-live AI engine is off unless someone supplies an API key **and** installs a component we do not ship
-(§11.1). This section states the basis we will rely on, and the controls you will have, **before**
-either of those changes — not after.)*
+**6.1 YOUR POLITICAL OPINIONS.** When you save a position, a value or a vote on our website, you are asking us to store
+it, and we do. **Today we do not ask for a separate consent for that, and earlier versions of this policy were wrong to say
+that no political opinion reaches us until we do.** We do not offer the Service to people in the European Economic Area or
+the United Kingdom (§19.5), where the law requires explicit consent.
 
-Where we process your political opinions — which is what happens the moment any of it reaches a
-hosted service or an AI feature — we will rely on **your explicit consent**.
-
-**That consent will be separate from accepting the Terms of Service. It will not be bundled with
-signup, it will not be a pre-ticked box, and accepting the Terms will not give it.** It will be asked
-for on its own, in its own words, at the moment it is needed, and it will name what it covers. **You
-will be able to withdraw it at any time, and withdrawing it will be as easy as giving it** — one
-control, in the same place. If you withdraw it we stop the processing it covered; §6.7 says honestly
-what withdrawal cannot undo. The Terms say
-the same thing from their side, at their §7.2C: the licence you grant is *not* the consent, and
-**this policy controls on that question.**
-
-**AND THERE WILL BE THREE OF THESE CONSENTS, NOT ONE.** Recording your political opinions, **training
-AI on them**, and **sending them outside our company so other parties can train on them** are three
-genuinely different things, so we will ask you three separate times:
+**We will build three separate consents.** Accepting the Terms of Service will not give them. The boxes will not be
+ticked for you, and you will be able to take each one back:
 
 | Consent | Covers |
 | --- | --- |
-| **1. To record** | holding your political positions on a hosted service at all |
-| **2. To train** | using them to train **our own** AI models (§11.6) |
-| **3. To train outside** | providing them to parties **outside our company** for **their** AI training (§11.6) |
+| **1. To record** | holding your political positions on our servers |
+| **2. To train** | using published content to train **our own** AI models (§11.6) |
+| **3. To train outside** | giving published content to parties **outside our company** for **their** AI training (§11.6) |
 
-**Consent to record is not consent to train, and consent to train is not consent to train outside
-our company.** Each will be asked separately, each will be refusable on its own, and each will be
-withdrawable on its own without affecting the others. **None of the three exists today, and no
-political opinion of yours reaches us until they do.**
+**No training under 2 or 3 starts before that consent exists and you have given it.** The Terms say the same at their
+§7.2C: the licence that you grant is *not* the consent, and **this policy controls on that question.**
 
 **6.2 Manifestly made public — Article 9(2)(e).** For content you **deliberately publish**, we also
 rely on the condition for data a person has manifestly made public. **This covers only what you chose
-to publish.** It does not cover a position sitting in a file on your own machine, it does not cover
+to publish.** It does not cover a position that you did not make public, it does not cover
 anything you drafted and did not publish, and **it does not cover an inference about your leaning.**
 §7.10 explains where the line falls and when you cross it.
 
-**6.3 Contract — Article 6(1)(b).** Your account, your session, and (when built) your subscription
-and billing.
+**6.3 Contract — Article 6(1)(b).** Your account, your session, what you save, your subscription and billing.
 
-**6.4 Legitimate interests — Article 6(1)(f).** Security, abuse prevention, service integrity, and
-fixing faults. We carry out and record a balancing test for each of these rather than asserting the
-basis; you may ask us for the assessment (§18.1).
+**6.4 Legitimate interests — Article 6(1)(f).** Security, abuse prevention, service integrity, and fixing faults. You may
+object, and you may ask us for our reasons (§18.1).
 
 **6.5 Legal obligation — Article 6(1)(c).** Tax and accounting records, mandatory reporting where it
 applies, and responding to valid legal process.
@@ -466,25 +350,16 @@ would let us infer a political leaning, **that inference is special-category dat
 position you typed**, and it gets identical treatment. We do not treat "we only inferred it" as a
 lesser category.
 
-**7.4 THE FRONT DOOR IS ITSELF A POLITICAL DISCLOSURE — and here is exactly where we stand today.**
-The plan for this product includes four party front doors — WeCitizensR.com, WeCitizensD.com,
-WeCitizensL.com and WeCitizensSocialism.com — as different front pages of one application. **A
-citizen who arrives at one rather than another has disclosed a political affiliation by hostname
-alone, before doing anything at all.** No comparable platform has this problem, and we are not going
-to pretend it is not there.
+**7.4 THE FRONT DOOR IS ITSELF A POLITICAL DISCLOSURE.** WeCitizensR.com, WeCitizensD.com, WeCitizensL.com and
+WeCitizensSocialism.com are front pages of the same application. **A person who arrives at one rather than another has
+said something about their politics.** *(Versions 0.4 and earlier said that this feature did not exist. It does now.)*
 
-**What is true today, as audited on 2026-08-19: this feature does not exist.** There is no edition
-concept, no host-based routing, and no party page in the application. The `Host` header is read in
-exactly one way — to check whether a request came from your own machine — and **the value is compared
-and discarded, never written to any log or record.** There is no access log for it to be written to
-(§9.2a).
+**What we store.** We do not store a record of which door you signed up through. But some things you do there can show it:
+if you choose a party side, we save it in your account when you are signed in, or in your browser when you are not. Votes
+at a party conference are stored under that conference. We treat all of it as political opinion.
 
-**What we commit to, rather than what we hope.** We will not promise never to build it. We commit
-that **if host-based editions ship, this policy is updated and notice is given before they go live**,
-because that is the moment we would begin processing inferred special-category data at first request.
-And §3.8 already applies regardless: **our host and any CDN see the hostname you connected to even
-where our application never records it**, and no policy of ours changes that.
-
+**What others see.** Our hosting provider, and the map and video companies in §3.5, can see which website you came from
+(§3.8).
 
 **7.5 Extra safeguards for this category.** Access is restricted to the people who need it for a
 named purpose (§15.6). It is **never used for advertising** (we have none), **never enriched from a
@@ -500,18 +375,15 @@ exactly that sentence while collecting reading history and selling inferences. *
 false on the first screen of the product**, and we would rather tell you what we do with sensitive
 data than deny holding any.
 
-**7.8 The narrower claim we do make.** We do not **use or disclose** your political opinions for any
-purpose other than those in §5 — which is a purpose-limited statement we can stand behind, rather
-than a denial that we hold them.
+**7.8 The narrower claim we do make.** We do not **use or disclose** your political opinions for any purpose other than
+those in §5.
 
 **7.9 Never filed under a friendlier heading.** We do not classify political opinion as "demographic
 data" or any similar marketing category, **and we do not process it on legitimate interests.** It is
 named for what it is and it runs on Article 9.
 
-**7.10 Crossing from private to published.** The moment you publish, the basis changes from your
-explicit consent (§6.1) to data you have manifestly made public (§6.2), **and the consequences become
-irreversible** (§10). We surface that **at the moment you publish**, in the product — not afterwards,
-and not only in this document.
+**7.10 Crossing from private to public.** When you make something public, others can read and copy it, and we cannot take
+back their copies. §21.1 lists what is public.
 
 **7.11 The DPIA.** None has been carried out yet, and one is in preparation — §22.6.
 
@@ -541,14 +413,26 @@ non-discrimination rule. If counsel concludes it is a sale, this section is rewr
 becomes a formal legal right rather than a voluntary one. If counsel concludes it is not, the opt-out
 stays anyway.
 
-**8.2 Service providers, by category.** Where we use one, it is: hosting, payments, email,
-media/CDN, and the AI provider. **We list no vendor we do not use**, which is why this list is short
-— most of those categories are empty today because the surfaces that would need them are not built
-(§2.3).
+**8.2 Service providers, by category.** Hosting and storage, email, payments, identity checks, place lookup, and AI.
+§8.3 names them.
 
-**8.3 Who we actually share with today.** As of the last-modified date: **your identity provider** (Google,
-if you sign in — §3.5a, §4.3) and **the AI provider** (only where the AI feature has been switched
-on — §11). That is the complete list.
+**8.3 Who receives data today.** Some are used only when you use that feature, or only when we have switched it on:
+
+| Company | What for |
+| --- | --- |
+| **Amazon Web Services** | hosting, storage, and delivery of photos |
+| **Google** | sign-in, if you choose it; YouTube videos |
+| **X** | sign-in, and import of posts, if you choose them |
+| **SendGrid** | sending our emails |
+| **Stripe** | payments and identity checks |
+| **Airwallex** | payments, if we use it in place of Stripe |
+| **BytePlus** | AI (§11) |
+| **ipapi.co** | an approximate place from an IP address (§3.5c) |
+| **OpenFreeMap and IPFS gateways** | maps, and some photos and videos (§3.5) |
+| **Jina** | reading your public X page, if you ask us to confirm that the account is yours |
+| **WeTheCitizens Ads** | our own ad network, if you came from an ad (§13.4) |
+
+*(Versions 0.4 and earlier named only Google and an AI provider. That list was not complete.)*
 
 **8.4 NO SHARING WITH CAMPAIGNS, PARTIES, COMMITTEES, PACs, OR POLITICAL DATA BROKERS. Ever.** There
 is an industry — NationBuilder, NGP VAN, i360, Aristotle, L2, Catalist and others — whose business is
@@ -557,15 +441,12 @@ business, we do not buy from it, we do not sell into it, and we do not enrich an
 it.** For this product that promise is worth more than any feature, and it is written as an absolute
 rather than as a default with exceptions.
 
-**8.5 The sub-processor list.** *(Not published yet — see §2.3.)* We will publish the sub-processors
-we use, with **purpose, processing location, and transfer safeguard** for each, and keep it current.
-**No list exists today**, and until one does the only processor we rely on is the AI provider named
-at §11.2. **Where our AI provider is
-listed, note that it has sub-processors of its own** — the chain runs two levels deep, and we say so
-rather than stopping at a vendor name (§11.9).
+**8.5 The sub-processor list.** *(Not published yet.)* §8.3 names the companies. We will also publish the processing
+location and the transfer safeguard for each.
 
-**8.6 Publication at your direction.** When publishing exists, what you publish goes where you told
-it to go, and §10 governs.
+**8.6 Publication at your direction.** What you make public can be seen by anyone (§21.1). If you make a public statement
+that you vouch for a public figure, we may also publish it in our public data repository, under the name you chose. You can
+withdraw it, but older copies may remain there.
 
 **8.7 Aggregated and de-identified data.** Where we ever aggregate or de-identify, we say so, we do
 not attempt re-identification, and we contractually bind anyone we give it to not to attempt it
@@ -592,31 +473,38 @@ and a denial with its exceptions reads as a commitment.
 *This section will be read closely by exactly the people we most want to trust us. It is written for
 them.*
 
-**9.1 START HERE: WHAT WE CANNOT HAND OVER, BECAUSE WE NEVER HAD IT.** **It is not possible for us to
-produce your positions, your values, your evidence, your reasoning chains, or your drafts in response
-to any legal request, because we do not have them.** They are files on your computer. No warrant,
-subpoena, court order, national security process, or foreign request can compel us to produce data we
-never received. This is not a policy we could be persuaded to change; it is a consequence of how the
-product is built (§3.2).
+**9.1 START HERE: WHAT WE CAN AND CANNOT HAND OVER.** **If you use our website, we hold your positions, values, evidence,
+votes and ratings, and valid legal process can reach them. Earlier versions of this policy said that this was not
+possible. That was wrong, and we are correcting it openly.** If you run the application on your own computer, we do not have
+those files and cannot produce them.
 
-**9.2 The short list of what we could actually produce.** Under valid legal process, for a hosted
-account, the complete set is: **your email address, your display name, your profile picture, the
-identifier your login provider gave us, your session records, and any support correspondence you sent
-us.** When billing exists it adds subscription records (§12). **That is the whole list, and its
-shortness is the point.**
+**9.2 What we could produce.** Under valid legal process, for an account on our website: **everything in the table at
+§4.1 that we still hold about that account.** That includes your email address, what you saved, your votes, your
+location, the pages in your page record, where your account connected from (§9.2a), and your payment records (§12). We do not
+hold your full card number, or the images from an identity check.
 
-**9.2a AND THERE IS NO ACCESS LOG — WE DO NOT HOLD ONE AT ALL.** Most services can be asked for a
-history of when an account connected, from which network address, with which browser, and which pages
-it requested. **We cannot, because we do not create that record in the first place.** Audited
-2026-08-19: the application has **no request-logging component of any kind** — no IP address, no
-browser or device string, no requested path, no referring page, no hostname, no timestamp is written
-per request. The only thing a request can produce in a log is a **failure**, recorded as the error
-and the status code, on your own machine.
+**9.2a WHERE YOUR ACCOUNT CONNECTS FROM. This section corrects versions 0.4 and earlier.** Those versions
+said that we never store IP addresses and could not produce them. **That was wrong, and we are correcting
+it openly.**
 
-This is not a retention promise that could be quietly shortened, and it is not anonymisation. **The
-record does not exist**, so there is nothing to hand over, nothing to subpoena, and nothing to breach.
-Read it together with §3.8: **the layer beneath us — your internet provider, our host, any CDN — does
-see connections, and they are not bound by this policy.**
+**What we keep.** For each signed-in account on our hosted service, and each IP address it connects from,
+one entry: the IP address, an approximate country, region and city, the text your browser sends to
+describe itself, the first and last time, and the number of requests.
+
+**Why.** We The Citizens is a US ballot. An account that takes part while always connecting from another
+country is something we need to be able to find. A VPN, a trip abroad, or a foreign phone network looks
+the same, so an entry is not proof of anything about you.
+
+**What we do not do with it.** We do not use it to change your scores
+or your votes. We do not show it to other citizens. Only our administrators can see it.
+
+**How long.** We delete an entry 400 days after that address was last used.
+
+**It can be demanded from us.** Because this record exists, valid legal process can reach it (§9.2). You can
+ask us for a copy, ask us to delete it, or object to it (§18).
+
+**If you are not signed in, we make no such entry.** Read this together with §3.8: **your internet
+provider, our host, and any CDN also see connections, and they are not bound by this policy.**
 
 **9.3 What we require.** Valid legal process, properly served, from an authority with jurisdiction.
 **We object to overbroad, vague, or improperly issued requests, and we narrow them where we can.** We
@@ -650,10 +538,9 @@ yet.**
 
 ## 10. Federation and Irreversibility
 
-**10.0 Not yet built.** Publishing to a federated network is not implemented as of the last-modified date.
-Today, "publishing" inside the application sets a flag on your own record and sends nothing anywhere.
-**This section is written before the feature ships**, because the one thing a citizen must understand
-about federated publishing is something they need to know *before* they use it.
+**10.0 Not yet built.** Publishing to a federated network does not exist as of the last-modified date. Marking a value as
+"published" shows it to other people on our website (§21.1). It does not send it to another network. **This section is
+written before the feature ships**, so that you know the rules before you use it.
 
 **10.1 What publishing will do.** Content published to a federated network is copied to relays, media
 servers, and instances **operated by other people, not by us**. It propagates automatically and
@@ -693,60 +580,53 @@ publishing, not a policy of ours.
 
 ## 11. AI Processing
 
-**11.1 THE AI IS OFF UNLESS SOMEONE TURNS IT ON — AND OUT OF THE BOX IT IS OFF TWICE OVER.** Verified
-against the source on 2026-08-19. The reasoning feature has two engines: a **deterministic, offline
-engine that runs entirely on your own machine**, and a live engine that calls an outside provider.
+**11.1 WHEN AI IS USED.** On our website there are two AI features that send your data to an outside company:
 
-Reaching the outside provider requires **two separate deliberate acts** by whoever installed the
-application: an API key must be supplied, **and** the provider's software component must be installed,
-because **it is not part of the application as distributed.** Neither has happened in a standard
-installation. **With either one missing, no AI call is ever made and your text never leaves your
-computer.** Every failure of the live engine — no key, no component, no network, an error, an
-unusable answer — falls back to the local engine.
+* **The AI chat.** It is switched on. It sends data when you write to it.
+* **The AI reasoning check** on a decision. It sends data when you press the button to run it.
 
-**11.2 Which provider, and what is sent.** Where the live engine is enabled, the provider is
-**Anthropic** and the model is a Claude model. **What is sent is the text of the position or reasoning
-you asked to have checked** — which means your political opinions are the payload. A single request is
-sent; nothing else about you accompanies it.
+We may also use AI to summarise monthly karma scores, which are already public. If the AI company does not answer, the
+reasoning check uses a simple program on our own server.
 
-**11.3 What WE keep of it.** We record **the name of the model that answered** in your own decision
-record, on your own machine. **We do not store the request or the response** anywhere else.
+**If you run the application yourself**, no AI company is contacted unless the person who installed it added an AI key.
+*(Versions 0.4 and earlier said that AI was off by default and named Anthropic. For our website both were wrong.)*
+
+**11.2 Which company, and what is sent.** The company is **BytePlus**. The model is made by DeepSeek and runs on
+BytePlus servers in the Asia-Pacific region, outside the United States.
+
+* **The AI chat sends:** your message and recent messages in the conversation; the page and record you are looking at; your
+  saved city, state, ZIP code and districts, but never your street; topics you have been reading about; politicians you
+  follow; topics you asked not to hear about; how many positions, votes and ratings you have recorded; whether you are a
+  paying supporter; and your identity level. It may also use a list of your recent actions.
+* **The reasoning check sends:** the question, your evidence statements, how sure you want to be, and public facts and laws.
+* **The monthly summary sends:** the public actions that earned karma, and the account identifier of the person who did
+  them, **which today is their email address**.
+
+**In the chat and the reasoning check we do not send your name, email address or IP address**, unless you type them.
+**Do not type anything into the AI that you do not want an outside company to receive.**
+
+**11.3 What WE keep of it.** Chat messages stay in our server's memory for up to 12 hours, and in your own browser until you
+clear them. We keep a record of chat use for 90 days, without your name or your words. We keep the pages, topics and searches
+in your chat profile until you clear them. **You can turn that off, and clear it, in your chat settings.** For the
+reasoning check, we keep what was sent and the answer, with your decision.
 
 **11.4 AI output about other people.** A reasoning chain may conclude something about a named official
 or public figure. **That output is personal data about that person**, and they have rights in it even
 though they never signed up. §18.9 says how they exercise them. Nearly every AI product's policy
 ignores this; ours does not.
 
-**11.5 What the PROVIDER keeps, and this is not ours to promise away.** Everything we can truthfully
-say about the provider is bounded by the provider's own contract, and here is what it says today:
-
-* **The PROVIDER does not train on inputs — but WE DO. Read those two facts together.** The commercial
-  terms we would operate under state that **the provider** may not train models on customer content.
-  That is a contract term, not a policy statement, which is why we are willing to repeat it — **and it
-  is a fact about the provider, not about us. We train. See §11.6.** Neither sentence is complete
-  without the other.
-* **This depends on being on the commercial surface.** The same provider's **consumer** service trains
-  on inputs **unless the user opts out**. An opt-out default is not valid consent for special-category
-  data. **This is the single most important fact for you to be able to rely on, and the one we must
-  verify per deployment.**
-* **Retention: 30 days by default.** Inputs and outputs are deleted from the provider's systems within
-  **30 days**.
-* **THE LONGER TAIL, WHICH YOU SHOULD KNOW ABOUT.** If the provider's automated safety systems flag a
-  request, the provider retains **the inputs and outputs for up to 2 years** and **a safety
-  classification score for up to 7 years**. **Political content is exactly the sort of content most
-  likely to trip such a classifier.** That classification is an inference about your political speech,
-  held by a third party, triggered by a system neither you nor we can see, and **it survives any
-  deletion we perform.** We are telling you because you cannot find it out any other way.
-* **We cannot guarantee deletion at the provider.** We can ask. We cannot promise.
+**11.5 What BYTEPLUS keeps, and this is not ours to promise.** BytePlus handles what we send under its own terms. **We
+do not have a zero-retention arrangement for these features, so BytePlus may keep your messages for a time.** We cannot
+promise how long, and we cannot promise that they are deleted there when you delete something here. *(Earlier versions
+described the terms of a different company, Anthropic. They do not apply.)*
 
 **11.6 WE TRAIN AI ON YOUR DATA — OURS, AND OTHER COMPANIES'. Read this section twice.**
 
 This is the most consequential disclosure in this policy, and it is also in the summary at the top
 (§The Short Version) because it is too important to be found only here.
 
-*(**Not yet in operation** — see §2.3. No training has taken place, because nothing you write reaches
-us today (§3.2, §11.1). We are publishing this **before** the practice starts rather than after, so
-that you can decide with it in front of you. Everything below is what we will do.)*
+*(**Not yet in operation.** We are publishing this **before** it starts, so that you can decide with it in front of you.
+Everything below is what we will do.)*
 
 **(a) We will train our own models.** Data that reaches us will be used to develop, train, fine-tune,
 and improve **our own** AI and machine-learning models.
@@ -759,17 +639,13 @@ no such agreement exists.** Before any of that changes we will name the recipien
 notice at §23.2, and ask you for consent 3 (§6.1).
 
 **(c) WHAT IS AND IS NOT INCLUDED — published content only.** **Nothing else.** Not the text you type into
-an AI feature, not positions held privately on a hosted service, not community contributions, and not
+an AI feature, not positions held privately on our website, not community contributions, and not
 support correspondence. If we ever widen this list we will name the new category here and give the notice
 at §23.2 first — we will not describe it as "your data" and leave you to guess.
 
-**(d) WHAT IS NEVER TRAINED ON, BY ANYONE — and this is the part to hold on to.** **Data that never
-leaves your computer cannot be trained on by us or by anybody else, because we never receive it.**
-Your local positions, values, evidence, reasoning chains, drafts, and private notes are outside all of
-this **by construction, not by promise** (§3.1–§3.2). It is not a policy we could reverse. **If you
-want certainty that something is never used to train an AI, do not publish it and do not submit it to
-an AI feature — and then nothing else you do matters.** The local-first split was always this
-product's best privacy feature. It is now its most important one.
+**(d) WHAT IS NEVER TRAINED ON.** If you run the application on your own computer, what you write there never reaches us,
+so nobody can train on it through us. On our website, unpublished content is not used for training under this policy. That is
+a promise and not a technical barrier, because we do hold that content.
 
 **(e) It will be consented, separately, and you can refuse.** Training will require **consent 2**
 under §6.1, and training outside our company will require **consent 3**. Each will be asked on its
@@ -778,10 +654,8 @@ consents exist and are given, no training happens at all.** The Terms of Service
 licence to do this at their §7.2A, and say expressly at their §7.2C that **the licence is not the
 consent** and that where the consent is absent or withdrawn the licence is not exercised.
 
-**(f) Do not confuse our AI vendor's promise with ours.** §11.5 says our AI vendor's commercial terms
-state that **the vendor** may not train on what we send it. **That is a fact about them. It is not a
-fact about us. We do train.** Both sentences are true at the same time and we are putting them next to
-each other so that neither can be read alone.
+**(f) The AI company is a separate question.** This section is about training by us and by the parties we choose. What
+BytePlus may do with what we send it is governed by its own terms (§11.5).
 
 **11.7 TRAINING IS IRREVERSIBLE — THE SAME ONE-WAY DOOR AS PUBLISHING.** Once data has been used to
 train a model, **it cannot reliably be removed from that model.** This is not a limitation of our
@@ -797,7 +671,8 @@ Terms of Service say the same at their §18.6A.
 
 **This product now has three one-way doors, and you should know all three before you use it:**
 publishing to a federated network (§10.2), anything already inside an AI vendor's systems (§11.5), and
-**training** (this section). **Everything you keep local passes through none of them.**
+**training** (this section). **If you run the application on your own computer and use no
+AI feature, your content passes through none of them.**
 
 **11.8 No provider protects the sensitivity — only we do, and now the same applies to whoever we train
 with.** We read the published terms of five major AI providers. **Not one of them mentions Article 9,
@@ -807,16 +682,12 @@ belief.** Choosing a careful vendor does not discharge that obligation, and **ne
 careful training partner.** Any party outside our company that receives data for training is bound by
 contract to training only, may not re-share it, and may not use it to identify or contact you — the
 Terms of Service impose that at their §7.2B. **That is a contractual protection, and we are telling you
-plainly that it is a weaker guarantee than the architectural one at §11.6(d).**
+plainly that a contract is a weaker protection than never sharing the data.**
 
-**11.9 The chain runs two levels deep.** Our AI provider has its own sub-processors — cloud and network
-infrastructure across many countries. We name them in the sub-processor list (§8.5) and subscribe to
-the provider's change notifications so that list stays true.
+**11.9 The chain runs two levels deep.** BytePlus has service providers of its own.
 
-**11.10 Human review at the provider.** Where a provider's safety systems flag content, a reviewer may
-see it. We disclose the controls the provider publishes — flagged-content-only access, per-request
-queries, hardened workstations, and approval by a manager — and, where available, **which jurisdiction
-those reviewers sit in.**
+**11.10 Human review at the provider.** BytePlus may have people or automated systems review content for safety, under its
+own terms.
 
 **11.11 The AI can be wrong, and the correction route is a rights route.** AI output may be incorrect,
 incomplete, or fabricated. **Your right to rectification applies to inferences, not just to facts** —
@@ -832,81 +703,67 @@ is ever introduced, **this section changes before it launches.**
 
 ## 12. Payments
 
-**12.0 Not yet built.** There is no payment processing in the product as of the last-modified date — no
-processor is integrated and no billing data exists. This section is written in advance and takes
-effect when payments launch.
+**12.0 Payments are live.** We offer paid memberships. *(Versions 0.4 and earlier said that payments were not built. That was
+out of date.)*
 
-**12.1 What the processor gets and what we get.** **Your full card number goes to the payment processor
-and never to us.** We receive and store: a **processor token**, the **last four digits**, the **card
-brand**, the **expiry date**, and your **billing address**. We say exactly that rather than "we do not
-store payment information," which is usually not quite true. **That is the same list, field for field,
-as the Terms of Service §15.14** — deliberately, because a card-field list that differs between two of
-our own documents is the tell that one of them was not checked.
+**12.1 What the payment company gets and what we get.** Your payment goes through **Stripe**, or **Airwallex** if we use it in
+place of Stripe. **You type your card number on their page, and it never reaches us.** We send them your email address and an
+identifier for your account. We store: their customer and subscription identifiers, your membership status, the
+amount, the dates, and the **card brand, last four digits and expiry date**. We do not store your billing address.
 
-**12.2 The processor is its own controller.** It processes your payment data for its own purposes under
-its own privacy policy, and those purposes are not ours to control.
+**12.2 The payment company is its own controller.** It uses your payment data under its own privacy policy.
 
-**12.3 One record per subscription.** Where you hold several concurrent subscriptions, each has its own
-billing record. **Cancelling one does not cancel the others, and deleting your account does not cancel
-any of them** — each is cancelled separately. That means a billing record can outlive an
-account-deletion request; the Terms of Service says the same thing at its §15.
+**12.3 Each subscription is separate.** **Cancelling one does not cancel the others, and deleting your account does not cancel
+any of them.** Cancel your membership before you delete your account. The Terms of Service say the same at their §15.
 
-**12.4 TAX RECORDS OVERRIDE YOUR DELETION REQUEST, AND YOU SHOULD KNOW THAT UP FRONT.** We are required to retain
-invoices and accounting records after you delete your account, and **we set our retention period at seven
-years** — long enough to cover every ordinary statutory window that can apply to us, rather than the
-shortest one. This is a genuine conflict between your erasure right and a legal obligation, and
-the obligation wins. **What it means in practice: those records are locked away and are not accessed or
-used by anyone during that period**, except to meet the legal obligation itself or in a dispute — and
-when the period expires they are permanently deleted.
+**12.4 PAYMENT RECORDS CAN OUTLIVE A DELETION REQUEST.** We must keep invoices and accounting records for tax. **We set that
+period at seven years.** During that time we use them only for that legal duty or in a dispute.
 
-**12.5 Chargebacks.** A dispute creates a record shared with your card network and the processor.
+**12.5 Chargebacks.** A dispute creates a record shared with your card network and the payment company.
 
-**12.6 Donations.** We do not currently take donations. **If we ever do, and if any donation is
-politically reportable, disclosure of your identity may be legally mandatory** — that is a privacy
-consequence you must be told about **before donating, not after**, and we will surface it at that
-point. We claim no nonprofit or tax-exempt status, so a donation record is a commercial record retained
-on the basis at §12.4 and never presented as a charitable-giving record.
+**12.6 Donations.** A membership is a purchase and not a donation. **If we ever take donations that must be reported by law, we
+will tell you before you donate that your identity may be disclosed.** We claim no nonprofit or tax-exempt status.
 
-**12.7 We remove payment details we no longer need.** Where a stored card is no longer valid or no
-longer needed, we delete it rather than holding it until someone asks.
+**12.7 Old card details.** You can ask us to remove the card details that we hold (§18.6), except where §12.4 applies.
 
 ---
 
 ## 13. Cookies, Tracking, and Analytics
 
-**13.1 What we set.** A **session cookie**, so that you stay signed in. On a hosted service it is
-marked `Secure`. **That is the only cookie the application sets, and it is strictly necessary.** There
-are no non-essential cookies, so there is no consent banner to click through — because there is nothing
-to consent to.
+**13.1 Cookies we set.**
 
-**13.2 Analytics: NONE. We run no analytics product of any kind.** Verified against the source on
-2026-08-19, and against all 559 software packages the application depends on — **no analytics library
-of any kind is present in either.** If we ever adopt one it will be a **self-hosted, IP-anonymising**
-installation, we will **name the product here**, and §23.2 notice applies first.
+| Cookie | What for | How long |
+| --- | --- | --- |
+| Session cookie | keeps you signed in | up to 30 days |
+| Sign-in cookie | protects the sign-in step | a few minutes |
+| Location cookie (`wtc_loc`) | remembers the state, city, ZIP code and districts that you entered | 180 days |
 
-**13.3 No third-party or social pixels.** None. No advertising pixel, no social widget, no tracking
-beacon, no third-party script that reports on you.
+We set no advertising or analytics cookies. Companies whose content we show, such as YouTube, may set their own.
+*(Versions 0.4 and earlier said that there was only one cookie. That was wrong.)*
 
-**13.4 No advertising.** **We do not show advertising anywhere in this product**, which is why most of
-the machinery a privacy policy usually needs — ad identifiers, targeting opt-outs, interest categories,
-cross-context behavioural advertising disclosures — has nothing to describe.
+**13.2 Analytics: no outside company.** We use no analytics company. We do keep our own record of the last 200 pages you spent
+15 seconds or more on, if you are signed in (§4.1). It is on by default. **You can turn it off and clear it in your chat
+settings.** If we ever use an analytics company, we will **name it here** first, and §23.2 applies.
 
-**13.5 Global Privacy Control and Do Not Track.** *(Not built yet — see §2.3. No handler for either
-signal exists in the application today.)* **We will honour the Global Privacy Control signal** as an
-opt-out. We run no advertising and no analytics, so there is nothing there for it to switch off today —
-**but it will not be a decorative commitment.** Because we treat providing data to outside parties for
-AI training as a "share" pending counsel (§8.1), **a GPC signal will be honoured as an opt-out of
-consent 3** (§6.1, §11.6) from the moment consent 3 exists. We state our Do Not Track position rather
-than dismissing it: we will honour it the same way.
+**13.3 No third-party or social pixels.** No advertising pixel, no social widget, no tracking beacon.
 
-**13.6 No pixel anywhere near video.** When WeTheCitizens.tv exists, **no advertising or analytics pixel
-goes on any page where video plays.** This is a legal landmine, not a preference — §16.
+**13.4 Advertising.** **We show no advertising in this product.** We do advertise it elsewhere. If you arrive from one of our
+advertisements, the link carries a click number. We keep it, link it to your account if you sign up, and may report the
+sign-up or a payment to **WeTheCitizens Ads**, an ad network that we also run. That report carries no name and no email address.
 
-**13.7 Local storage on your device.** The application stores your session and interface preferences
-locally in your browser. It is on your machine, it is not transmitted, and clearing your browser storage
-removes it.
+**13.5 Global Privacy Control and Do Not Track.** If your browser sends the Global Privacy Control signal, we keep the
+click number in §13.4 only until you close the tab. When the consents in §6.1 exist, **the signal will also count as a "no"
+to consent 3.** We do not respond to the older Do Not Track signal yet.
 
-**13.8 Email tracking.** **We do not use open tracking or click tracking** in email.
+**13.6 Video pages.** We place no advertising or analytics pixel on a page where video plays. Videos from YouTube are
+delivered by YouTube, which can see that you watched (§3.5).
+
+**13.7 Storage in your browser.** The application also keeps things in your browser: your settings, the party side you chose
+before signing in, the click number from an ad, unfinished drafts, and your recent AI chat. Some of it is sent to us when you
+use the feature or sign in. **On a shared computer, clear the chat and your browser storage when you finish**, because
+signing out may not remove it.
+
+**13.8 Email tracking.** **We turn off click tracking** in our emails. Our email provider may record that an email was opened.
 
 ---
 
@@ -924,23 +781,19 @@ contact us at ContactUs@ACT3ai.com (subject line: "privacy request") to ask abou
 **14.4 COPPA and the children's codes.** We comply with the Children's Online Privacy Protection Act.
 Where we serve minors at all, the UK Age Appropriate Design Code and equivalent EU requirements apply.
 
-**14.5 What age assurance we actually do.** **We currently do no age verification beyond asking.** We say
-what we do rather than what we wish we did.
+**14.5 What age assurance we actually do.** **We do not check your age, and today the sign-up page does not ask for it.** You
+must be at least 18 to agree to the Terms. If we learn that an account belongs to someone younger, §14.3 applies.
 
 ---
 
 ## 15. Security
 
-**15.1 What we actually do.** Data in transit to a hosted service is encrypted with TLS, and `Secure`
-cookies and strict transport security are enforced in hosted mode. **The session signing secret is
-generated per installation from cryptographically random bytes and written with owner-only file
-permissions, as is every session record.** Access to any production system is limited to people who
-need it. Application input that reaches a log is sanitised against injection, length-capped, and
-rate-limited.
+**15.1 What we actually do.** Connections to our website are encrypted. The session cookie is protected so that scripts on
+the page cannot read it. Passwords are stored only in scrambled form. Access to production systems is limited to people who
+need it. Text that reaches a log is cleaned and limited in length.
 
-**15.2 The strongest security control in this product is that we do not hold your data.** Data we never
-receive cannot be breached at our end. **The second strongest is that we keep no access log** (§9.2a):
-a record that does not exist cannot leak. Local-first is a privacy design, but it is a security one too.
+**15.2 We hold sensitive data, and we say so.** Because your positions and votes on our website are on our servers, a breach
+could reach them. If you do not want that, you can run the application on your own computer, where we receive none of it.
 
 **15.3 We claim no certification.** **We do not hold SOC 2, ISO 27001, or any other security
 certification**, and we will not imply one. If we ever obtain one we will name the auditor and the scope.
@@ -949,14 +802,12 @@ certification**, and we will not imply one. If we ever obtain one we will name t
 otherwise.** We use reasonable technical and organisational measures. That is a real commitment and it is
 not a guarantee.
 
-**15.5 Your side of it.** Your account is only as secure as your login. Use multi-factor authentication
-with your identity provider. **And note the local-first consequence: the security of your positions is
-the security of your own computer** — its disk encryption, its screen lock, its backups, and the
-permissions on your own files. We cannot protect files we never receive.
+**15.5 Your side of it.** Your account is only as secure as your login. Use multi-factor authentication with your identity
+provider. If you run the application yourself, the security of your files is the security of your own computer.
 
-**15.6 Who can see special-category data.** Access to any system holding political opinions is restricted
-to named people for a named purpose, and reviewed. Where a third party can ever see such content — the AI
-provider's safety review is the only case today — §11.10 says under what controls.
+**15.6 Who can see special-category data.** Our administrators can see account records, and people who run our servers can
+reach stored data. We limit this to people who need it. BytePlus receives what §11.2 lists. The public can see what §21.1
+lists.
 
 **15.7 Breach notification, with real deadlines.** If a breach affects your personal data we will notify
 the relevant supervisory authority **within 72 hours** of becoming aware of it, where GDPR requires, and
@@ -977,13 +828,12 @@ further processing** until the backup rotates. It is not used for anything in th
 
 ## 16. WeTheCitizens.tv and the Video Privacy Protection Act
 
-**16.0 Not yet built.** There is no video service, no viewing data, and no `.tv` surface in the product
-as of the last-modified date — verified against the source on 2026-08-19. This section states the rules that will
-govern it before it is built, deliberately, because the statute below makes retrofitting expensive.
+**16.0 This product and video.** WeTheCitizens.tv is a separate service with its own privacy policy (§2.2). This application
+shows videos from YouTube and other hosts. It keeps no list of the videos you watched, but a video page can appear in your page
+record (§4.1). The rest of this section is the rule for any video service of our own under this policy.
 
-**16.1 What we intend to keep: nothing that leaves your machine.** Designed local-first, **your viewing
-history need never reach us at all.** Where that holds, the honest answer to "who gets your viewing data"
-is **nobody**, and the disclosure trigger of the statute below is never pulled.
+**16.1 The rule.** For any video service of our own under this policy, we will keep no viewing history that we do not need,
+and we will share none of it.
 
 **16.2 THE VIDEO PRIVACY PROTECTION ACT — 18 U.S.C. §2710.** The VPPA restricts disclosing a consumer's
 video-viewing history. It carries **statutory damages of $2,500 per violation** and a **private right of
@@ -1010,73 +860,51 @@ and is retained on that basis — **separately from viewing behaviour**, which i
 
 ## 17. Retention and Deletion
 
-**17.1 The table.** Organised by **where the data lives**, because for this product that is the fact that
-matters most.
+**17.1 The table.** The periods for each kind of data are in the table at §4.1. The main ones:
 
 | Where | Data | How long |
 | --- | --- | --- |
-| **Your machine** | positions, values, evidence, reasoning, drafts, laws, ledger | **Never transmitted. Yours indefinitely, and yours to delete.** We hold nothing and can delete nothing. |
-| **Your machine** | application and error logs | **5 MB per file, 5 rotations kept**, then overwritten automatically. Delete them yourself at any time. §17.6. |
-| **Your machine / hosted** | **session records** | **Retained after sign-out, marked revoked — not deleted.** No automatic cleanup exists. §4.4, §17.6. |
-| **Hosted** | account identity | life of the account, then §17.3 |
-| **Hosted** | *access log* | **none is created** — §9.2a |
-| **Hosted** | support correspondence | **not yet established** |
-| **Hosted** | moderation and abuse records *(not built)* | **not yet established** |
-| **Hosted** | billing and tax records *(not built)* | **7 years** — overrides deletion (§12.4) |
-| **Processor** | AI request and response | **30 days**; **2 years** if flagged; **7 years** for a safety classification score (§11.5) |
-| **Federated** | published content *(not built)* | **permanent and beyond our reach** (§10.2) |
-| **Inside a trained model** | whatever was trained on | **permanent — cannot be untrained** (§11.7) |
-
-**We would rather show you an UNVERIFIED row than invent a number.** A retention period we made up
-because it sounded reasonable would be a false statement about our own practices, and those rows are
-exactly the rows we are working to close.
+| **Our servers** | what you save: positions, values, evidence, votes, profile | **until you delete it or ask us to.** We have no automatic deletion yet. |
+| **Our servers** | sign-in sessions | up to 30 days, then deleted about 7 days after they end |
+| **Our servers** | IP addresses that an account connects from | **400 days after the last use** (§9.2a) |
+| **Our servers** | pages you spent time on | the last 200 |
+| **Our servers** | AI chat messages | up to 12 hours, in memory |
+| **Our servers** | record of AI chat use, without your name or words | 90 days |
+| **Our servers** | server logs | overwritten when full (§17.6) |
+| **Our servers** | payment and tax records | **7 years** (§12.4) |
+| **BytePlus** | what you sent to the AI | **not ours to promise** (§11.5) |
+| **Inside a trained model** *(not started)* | whatever was trained on | **permanent** (§11.7) |
+| **Your computer** | everything, if you run the application yourself | yours to keep or delete |
 
 **17.2 The outer bound.** No purpose described in this policy requires us to keep personal information
 about you for longer than you have an account, **except** the specific survivals listed at §17.3.
 
-**17.3 What account deletion removes, and what survives it.** Deleting your account removes your account
-identity, your sessions, and your hosted content. **It does not remove:**
+**17.3 Deleting your account.** The website has a **Deactivate** button. It hides your profile and can be undone. **It does not
+delete your data, and there is no button that deletes everything yet.** To have your account and data deleted, write to
+**ContactUs@ACT3ai.com (subject line: "privacy request")** and we will do it by hand. **After deletion, these can remain:**
 
-* content already published and propagated to a federated network — **we cannot recall it** (§10.2);
-* records we must keep for tax and accounting — locked and unused until they expire (§12.4);
-* moderation and abuse-prevention records, including identifiers kept to prevent ban evasion, which we
-  disclose here **before** we do it rather than afterwards;
-* backups, until they rotate — with the data isolated from further processing in the meantime (§15.9);
-* **a safety classification score held by our AI provider for up to 7 years, if one of your requests was
-  flagged** (§11.5). This is not ours to delete.
-* **anything a model was trained on**, which cannot be untrained — **ours or an outside party's**.
-  Deleting your account stops future training; it does not reach a model already trained on your data,
-  and we cannot recall data an outside party has already used (§11.6, §11.7).
+* payment and tax records (§12.4);
+* records we need to stop abuse, such as the scrambled code of an ID document;
+* the record that you agreed to the Terms;
+* totals that no longer identify you;
+* backups, until they are replaced;
+* copies that other people made of what was public, including in our public data repository;
+* what BytePlus still holds (§11.5);
+* **anything a model was trained on**, once training starts (§11.7).
 
-The Terms of Service list the same survivals at their §20.5, and say the same thing about retention
-obligations overriding a deletion request.
+The Terms of Service cover the same subject at their §20.5.
 
 **17.4 What "deleted" means, named store by store.** When we say we delete something, we mean it is
 removed from the live database, from any cache, and from the working stores that serve it — and from
 backups when they next rotate. We name the stores rather than leaving "deleted" as an unqualified verb.
-**Where something is kept rather than deleted, we say "retained", and §4.4 is the case where that
-distinction actually bites.**
+**Where something is kept rather than deleted, we say so** (§17.3).
 
-**17.5 Post-closure deletion timing.** *(Not yet established.)* Where a number is published
-it will be in days, not "promptly."
+**17.5 How long deletion takes.** We answer a deletion request within the times in §18.5.
 
-**17.6 Your local files, and the three of them that are ours to explain.**
+**17.6 Log files.** Each log file is limited to **5 megabytes, with 5 older copies kept**, and then the oldest is overwritten. On
+our website these logs are on our servers. If you run the application yourself, they are on your own disk.
 
-* **The application's own two log files** — everything, and the fault trail — are capped by the
-  application at **5 megabytes each with 5 rotations kept**, then the oldest is overwritten.
-* **The launcher's console log** is capped the same way, at the same numbers — but **by the start-up
-  script rather than by the application**, and its limits can be changed by whoever starts it. If you
-  launch the application some other way, you get the application's two caps and not this third one. We
-  are separating them because "all logs are capped at 5 MB" would be one sentence covering two different
-  mechanisms.
-* **Your session files** are not capped and not cleaned up (§4.4).
-
-All of these are files on your disk. **We never see any of them**, and you can delete any of them at any
-time without affecting anything but your own sign-in state.
-
-**17.7 Local data is not ours to retain or delete.** We do not retain your local files because we do not
-have them, and **we cannot delete them for you** — you delete them yourself, with your own file manager,
-without asking us and without us knowing.
+**17.7 Local data is not ours to delete.** If you run the application yourself, you delete your own files. We do not have them.
 
 **17.8 Inactive accounts.** *(No policy set. Where one is set it will be a stated period
 after which an unused account is deleted automatically.)*
@@ -1102,8 +930,8 @@ right to know, delete, and correct**; the right to limit the use of sensitive pe
 **non-discrimination** — using a right never costs you service, price, or quality.
 
 **On "Do Not Sell or Share My Personal Information": we will offer the control, and we are not resting
-on an argument that we do not need to.** *(The control is not built yet — see §2.3. Nothing is being
-sold or shared today, because nothing reaches us; §3.2.)* As §8.1 explains, whether providing data to an outside party for AI
+on an argument that we do not need to.** *(The control is not built yet — see §2.3. No data has been given to an
+outside party for AI training.)* As §8.1 explains, whether providing data to an outside party for AI
 training is a "sale" or a "share" in the statute's technical sense is an open question we have referred to
 counsel. **Rather than assume the favourable answer, we behave as though the answer were yes** — the
 opt-out will be available, it will be honoured, a Global Privacy Control signal will trigger it (§13.5),
@@ -1130,7 +958,7 @@ extendable once by a further 45 days. **These are the statutory deadlines and we
 the day the Service accepts a request.** We would rather tell you plainly that the queue and the named
 owner behind them are still being put in place than let you assume a rota exists that does not.
 
-**18.6 How to make a request.** *(In-product request buttons are not built yet — see §2.3.)* Today a
+**18.6 How to make a request.** *(There are no request buttons in the application yet — see §2.3.)* Today a
 rights request is made by writing to ContactUs@ACT3ai.com (subject line: "privacy request"), and that route works now and will keep working.
 Request buttons will be added **in the application**, so that no right ever depends on knowing an email
 address. We verify that a
@@ -1144,10 +972,9 @@ decision-maker review their own refusal.)* Virginia, Colorado, Connecticut, Minn
 Tennessee and Texas require this route; **to use it, send us your full name and a copy of the denial.** If we deny the
 appeal, **you may contact your state Attorney General**, and we will tell you how.
 
-**18.8 Export, and what it contains.** Most of your data is already an export: **your positions and evidence
-are readable files on your own disk, in an open format, right now.** For hosted data we provide a
-self-service export of your account information and your published content. *(The self-service endpoint is not
-built yet — see §2.3. Until it is, ask at ContactUs@ACT3ai.com (subject line: "privacy request") and we will produce the export by hand.)*
+**18.8 Export, and what it contains.** On our website there is no export button yet. Ask at ContactUs@ACT3ai.com (subject line:
+"privacy request") and we will send you a copy of your data, made by hand. If you run the application yourself, your data is
+already in readable files on your own disk.
 
 **18.9 If you are not a user but you appear in someone's evidence.** Public figures, officials, and anyone
 named in a citizen's reasoning **have the same rights as everyone else**, including rectification of an
@@ -1155,11 +982,8 @@ inference the AI drew (§11.4, §11.11). Contact us at ContactUs@ACT3ai.com (sub
 account is a data subject like any other**, and nothing in the Terms of Service — including its covenant not
 to sue at §23.2 — waives a statutory privacy right.
 
-**18.10 Article 11 — where we genuinely cannot identify you.** For data that never left your machine, **we
-cannot link it to you, because we do not have it.** Where we cannot identify a data subject from the
-information we hold, Article 11 of the GDPR applies: we are not required to acquire additional information
-purely to enable identification, and we will tell you so rather than asking you to prove an identity we have
-no way to check.
+**18.10 Where we cannot identify you.** If you run the application yourself, we cannot find your data, because we do not have
+it. Where we cannot tell who a person is from the information we hold, we will say so.
 
 **18.11 When we may refuse.** A legal retention obligation; an open security or abuse investigation; another
 person's privacy or free-speech rights (§17.9); or a request that is manifestly unfounded, excessive,
@@ -1176,8 +1000,8 @@ talk to us first"* — and we state it affirmatively here so the two documents c
 
 ## 19. International Transfers and Regional Terms
 
-**19.1 Where data is hosted.** For the local application, **on your own computer, in your own country.** For
-hosted services, Amazon Web Services, region `us-east-2`, located in Ohio, United States.
+**19.1 Where data is hosted.** For our website, Amazon Web Services, region `us-east-2`, in Ohio, United States. If you run
+the application yourself, on your own computer.
 
 **19.2 Transfer mechanism.** Where personal data is transferred out of the EEA or the UK, we rely on the
 European Commission's **Standard Contractual Clauses**, as amended by the UK Addendum for UK data, or on an
@@ -1187,10 +1011,7 @@ European Commission's **Standard Contractual Clauses**, as amended by the UK Add
 request to Google's servers (§3.5a). Google is a separate controller for its own purposes under its own
 policy, and it operates internationally.
 
-**19.4 Our AI provider transfers data internationally.** Where the AI feature is enabled, the provider
-processes data on servers that may be outside the EEA and the UK. **The provider's deployment configuration —
-not merely its identity — determines where processing happens**, and we state the configuration we actually
-use rather than the one that is theoretically available.
+**19.4 The AI features send data abroad.** BytePlus processes what we send on servers in the Asia-Pacific region (§11.2).
 
 **19.5 EU and UK representatives.** Not applicable - we do not offer the Service to people in the European Economic Area or the United Kingdom, and we do not monitor their behaviour, so Article 27 does not require us to appoint a representative. **If we ever do offer the Service there, we will
 appoint both an EU and a UK Article 27 representative**, each with a postal address and a request route,
@@ -1223,7 +1044,7 @@ billing notices, legally required notifications — you cannot opt out of while 
 **20.3 CAN-SPAM and ePrivacy.** We comply with CAN-SPAM, and with the ePrivacy consent requirement where it
 applies.
 
-**20.4 Push and in-app notifications.** Controlled in settings and in your operating system.
+**20.4 Push notifications.** If we offer them, you control them in your settings and in your operating system.
 
 **20.5 WE NEVER SHARE YOUR EMAIL ADDRESS WITH A CAMPAIGN, A PARTY, OR A COMMITTEE.** For a political product
 this promise matters more than most, and there is no exception to it. See §8.4.
@@ -1237,13 +1058,26 @@ they are at §6.1.
 
 ## 21. Community Mode and Publishing
 
-**21.1 What becomes visible, and when.** In [individual mode](/how_it_works/individual_vs_community_mode/), **nothing is visible to anyone** — that is the
-default and it needs no action from you. In community mode, what you contribute to a community is visible to
-that community, and you are told what will be shared before you share it.
+**21.1 WHAT IS PUBLIC, AND WHAT IS NOT.** On our website, **some things are public from the start**, also to people who are not
+signed in. *(Versions 0.4 and earlier said that nothing is visible to anyone by default. For our website that was wrong.)*
 
-**21.2 What a community steward can see.** A steward can see the membership of their community and what
-members contribute to it. **They cannot see your local files**, your unpublished positions, or anything you
-did not contribute.
+| Public | Not shown to the public |
+| --- | --- |
+| Your profile, under an anonymous name unless you choose your real name | Your email address and your private location |
+| Bio, pronouns, public location, languages, links and social accounts, if you fill them in | Social accounts that you mark as private |
+| A photo that you upload | Your street address, party side, groups and bookmarks |
+| Positions that are not drafts | Values that you have not published |
+| **The titles of your evidence**, and how complete each one is | The full content of your evidence |
+| Your proposals and comments, also if a proposal is declined | Your identity check, unless you choose to show a badge |
+| Your karma, and the actions that earned it. **This includes the first rating you give each person or subject, with the number of stars** | Your phone number |
+
+**What you can change.** You can set your profile to unlisted or private, and you can choose which name is shown. **A private
+profile hides your profile page. It does not hide everything: your karma actions, proposals and comments can still appear
+elsewhere on the website.** Search engines are asked not to list your profile unless you allow it.
+
+**Communities.** What you add to a community can be seen by that community. If the community is public, that can include drafts.
+
+**21.2 What a community steward can see.** A steward can see who is in their community and what members add to it.
 
 **21.3 The steward is a controller in their own right.** Where a community steward collects data about their
 members, **they are the controller of it and we are their processor**, bound by a data processing agreement.
@@ -1257,8 +1091,7 @@ answer, **we will tell you who to ask** rather than leaving you stuck.
 stated in the Terms of Service as well as here, so neither document can be read alone and give the wrong
 answer.
 
-**21.6 Public profiles.** What is public by default and what is public only by your choice will be itemised
-here when community publishing ships (§4.8).
+**21.6 Public profiles.** See §21.1.
 
 **21.7 Search engines and archives.** Anything public can be indexed, cached, archived, and scraped by third
 parties **we do not control and cannot compel.** Removal from our service does not remove it from their copies.
@@ -1270,19 +1103,14 @@ infer that they were blocked from the behaviour of the service.
 
 ## 22. Governance and Accountability
 
-**22.1 Records of processing.** We maintain the Article 30 record of processing activities.
+**22.1 Records of processing.** The table at §4.1 describes what we process and why.
 
-**22.2 Agreements with processors.** Every processor is under a written data processing agreement with
-obligations at least equivalent to ours.
+**22.2 Agreements with processors.** We use the companies in §8.3 under their written terms.
 
-**22.3 Training and access review.** Staff with access to personal data are trained on handling
-special-category data, and access is reviewed.
+**22.3 Access.** Access to personal data is limited to people who need it (§15.6).
 
-**22.4 Privacy by design — and the strongest evidence for it is the architecture itself.** The best proof that
-a product minimises data is that it never receives it. **Local-first is our Article 25 answer**, and it is a
-stronger one than any process document. The second-best proof is that the parts which could have collected
-data — an access log, an analytics package, a crash-reporting service — **are simply not there** (§9.2a,
-§13.2).
+**22.4 Privacy by design.** You can run the application on your own computer, and then we receive none of what you write. On
+our website, we use no outside analytics or crash-reporting company (§13.2).
 
 **22.5 Data Protection Officer.** Not applicable - we have not appointed a Data Protection Officer, because we do not offer the Service in the EEA or the UK and Article 37 therefore does not require one. **We record the reasoning and not only the conclusion, because the
 reasoning is the part that changes:** our core activity **is** large-scale processing of special-category
@@ -1292,23 +1120,16 @@ the UK, a DPO becomes a real obligation and not a formality.
 **22.6 Data Protection Impact Assessment.** None has been carried out yet, and one is in preparation. A DPIA is required for large-scale processing of
 special-category data, **which is exactly what this product is.**
 
-**22.7 Vendor due diligence.** Especially for the AI provider, where — as §11.5 shows — **the privacy-relevant
-facts are configuration settings, not the vendor's name.** We record which configuration we run, dated, and
-re-check it.
+**22.7 The AI provider.** What we know about how BytePlus handles data is in §11.5, including what we cannot promise.
 
-**22.8 Verifiable artefacts, not adjectives.** **The source code of this product is public.** Every claim in
-§3.5, §3.5a, §3.5b, §4.2, §9.2a, §13.2 and §13.3 is checkable by anyone who wants to read it, and we would
-rather be checked than believed. We also intend to publish the sub-processor list with a change history and the
-transparency counters at §9.9.
+**22.8 Checked, and corrected when wrong.** We check this policy against the source code. **Earlier versions said that the
+source code is public. It is not public today.** If you think that something here is not accurate, tell us (§24.6).
 
 **22.9 The advisory group.** The product refers to a "board of advisors," which is **a guide and advisor
 group, not a corporate board.** Its members are not staff and not a processor. **They do not have access to
 personal data**, and if that ever changes it will be stated here with the access controls that apply.
 
-**22.10 Third-party components and forks.** Community-contributed components and anything a self-hosted fork
-ships are bound by a published developer policy: **client-side telemetry is prohibited, and any network use
-must be disclosed.** This is how the §3.5 guarantee survives contact with an extension ecosystem — and it is
-also the answer to §3.5b's honest limit, that a dependency scan matches names rather than behaviour.
+**22.10 Copies run by others.** We do not control what someone else adds to their own copy of the application (§2.4).
 
 ---
 
@@ -1324,10 +1145,12 @@ how we process political opinions, **we ask you again.** We do not treat continu
 not roll a new purpose in under a notice banner. This is the distinction most privacy policies get wrong, and
 it is the one that matters most here.
 
-**23.4 Version history.** Every version is published with its date and a summary of what changed, and previous
-versions stay available. **Where a later version corrects an earlier one, we say so rather than editing
-quietly** — §4.4 and §18.2 in this version are corrections of statements in version 0.3, and they are marked as
-such.
+**23.4 Version history.** Every version is published with its date and a summary of what changed. **Where a later version corrects
+an earlier one, we say so.** **Version 0.5** corrects versions 0.4 and earlier, which described the application as run on
+your own computer and not our website. The main corrections: what you save on our website is stored on our servers (§3), and
+legal process can reach it (§9); some of it is public (§21.1); the AI chat is on and uses BytePlus (§11); payments are live (§12);
+the party front doors exist (§7.4); there is more than one cookie, and we keep a record of the pages you spend time on (§13); and we
+store the IP addresses an account connects from (§9.2a).
 
 **23.5 No retroactive application.** A new basis or purpose applies to data collected **after** it takes
 effect. Data collected under a narrower basis stays under that basis.
@@ -1355,9 +1178,9 @@ your state Attorney General. **You may do this at any time and you never have to
 **is also the rectification channel** under this policy — for you, and for anyone the AI wrote about (§11.11).
 
 **Related documents:** the **Terms of Service** (the contract; this policy controls on any question of what we
-do with personal data) · the **Cookie Policy** · the **DMCA policy** · the **sub-processor list** (§8.5) · the
+do with personal data) · cookies (§13) · the **DMCA policy** · the **sub-processor list** (§8.5) · the
 **transparency report** (§9.9, when it exists).
 
 ---
 
-**Last modified:** 2026-08-19 · **Version:** 0.4 · **Change log and previous versions:** [Version history](#23-changes-to-this-policy)
+**Last modified:** 2026-12-23 · **Version:** 0.5 · **Change log and previous versions:** [Version history](#23-changes-to-this-policy)
