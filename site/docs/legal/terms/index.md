@@ -350,8 +350,6 @@ person's conduct.
 > * **WeTheCitizens.tv runs under its own Terms of Service**, and §16 applies only to a video service that we offer
 >   under these Terms.
 > * **Publishing to a federated network (§19) is not live.**
-> * **Self-service export (§20.4) is not built.** The right is real and stated; the button is not
->   there yet. Our Privacy Policy §18.8 says the same thing.
 > * **The transparency report and the enforcement counters (§13.6, §13.11) are not published yet.**
 > * **The public change log (§28.4) does not exist yet.** Until it does, the last-modified date at
 >   the bottom of this document is the only version marker.
@@ -1374,9 +1372,9 @@ Dates, separate cancellations, and separate consequences. If you have purchased 
 several things, you may have several renewal dates.
 
 **15.20 Deleting your Account does not cancel your Subscriptions.** **Cancel each Subscription
-first, then delete your Account.** If you delete an Account with a live Subscription, billing may
-continue under §15.19. §27.9 says you may leave at any time without telling us; **this is the one
-thing you should do before you go.**
+first, then delete your Account.** If you ask us to delete an Account with a live Subscription, **billing
+continues, and the deletion waits until you are no longer being charged.** §27.9 says you may leave at any
+time; **this is the one thing you should do before you go.**
 
 **15.21 Mandatory local law prevails.** Some states and countries give you mandatory cancellation
 and refund rights. **Nothing in this section overrides those rights**, and where they conflict
@@ -1834,14 +1832,15 @@ your machine, cannot disclose them, and cannot produce them under legal process 
 Read that together with §5.3: it is a statement about **your content**, not a claim that the
 Local App never communicates with us at all.
 
-**20.4 Export.** You will be able to export your Account data and your published User Content at
-any time, in a portable format. **The self-service export endpoint is not built yet** (§3.7); until
-it is, ask at the privacy address in §30 and we will produce the export by hand. The Privacy Policy
-states the same thing at its §18.8, and where the two ever differ on what exists today, **the
-Privacy Policy is the accurate one.**
+**20.4 Export.** On our website, you can download a copy of your data in Settings, under "Your data". You can also
+ask at the privacy address in §30. The Privacy Policy describes this at its §18.8, and where the two ever differ on
+what exists today, **the Privacy Policy is the accurate one.**
 
-**20.5 Deletion.** Deleting your Account removes it and your published User Content from the
-Hosted Service, **except** for: content already propagated to the Federated Network (§19.3,
+**20.5 Deletion.** You can ask us to delete your Account in Settings. There is a wait of at least 30 days, and you
+can change your mind during it. If you are still being charged, the deletion waits until that stops (§15.20). Deleting
+your Account removes it from the Hosted Service, **except** for: **what you published that became part of the public
+record, such as approved proposals and comments, where you choose what happens to your name and your words; the votes
+you cast, without your name;** content already propagated to the Federated Network (§19.3,
 §5.7); records we must keep for tax, accounting, or legal compliance — **and those retention
 obligations override a deletion request, which the Privacy Policy explains**; moderation and
 abuse-prevention records; and backups until they rotate in the ordinary course, subject to §7.10.
@@ -2576,9 +2575,8 @@ Donations** (§17.11) or to One-Time Purchases you have already substantially us
 Account. You do not need to notify us, ask our permission, give a reason, or speak to anyone.**
 
 > **The one thing to do first:** cancel each Subscription (§15.2, §15.4). **Deleting your Account
-> does not cancel your Subscriptions, and billing can continue after you are gone** (§15.20). We
-> put those two sentences next to each other on purpose — a user who assumed deletion ended the
-> billing is exactly how a chargeback happens, and neither of us wants that.
+> does not cancel your Subscriptions. Billing continues, and the deletion waits, until you cancel**
+> (§15.20).
 >
 > Some things survive your departure: §27.7 lists them, your published content on the Federated
 > Network is beyond recall (§5.7), and content in our backups is governed by §7.10.
@@ -2739,4 +2737,4 @@ risk, so we state the carve-out rather than rely on it being implied (§22.6, §
 
 ---
 
-**Last modified:** 2026-12-24 · **Version:** 0.7 · **Change log:** see §28.4 · **Previous versions:** 0.6 · 0.5 · 0.4 · 0.3 · 0.2 (all 2026-08-19) · 0.1 (2026-08-18)
+**Last modified:** 2026-12-27 · **Version:** 2.1.0 · **Change log:** see §28.4 · **Previous versions:** 2.0.2 (the same text as 0.6) · 0.6 · 0.5 · 0.4 · 0.3 · 0.2 (all 2026-08-19) · 0.1 (2026-08-18)
