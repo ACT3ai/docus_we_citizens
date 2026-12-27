@@ -1,0 +1,15 @@
+# Version of our Terms of Service (terms/index.md, beside this file). The app at app.WeTheCitizens.io reads this file.
+# Raise it in the SAME commit as every change to the text, and set last_modified:
+#   node scripts/legal-version.js bump terms material|urgent|non-material
+#
+# version: {material}.{urgent}.{non-material}
+#   material      changes people's rights, duties, money, privacy or how disputes are settled.
+#                 Raise the first number, set the other two to 0. Everybody must press Agree again.
+#   urgent        must be agreed to now although it is not material (a legal, safety or security need).
+#                 Raise the second number, set the third to 0. Everybody must press Agree again.
+#   non-material  wording, typos, links, clearer explanations with the same meaning.
+#                 Raise the third number. People see a short notice and do not have to agree.
+# In doubt between two, take the bigger one.
+document: terms_of_service
+version: "2.0.2"
+last_modified: "2026-10-20T09:23:24-07:00"

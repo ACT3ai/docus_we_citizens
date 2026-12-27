@@ -1,0 +1,15 @@
+# Version of our Privacy Policy (privacy/index.md, beside this file). The app at app.WeTheCitizens.io reads this file.
+# Raise it in the SAME commit as every change to the text, and set last_modified:
+#   node scripts/legal-version.js bump privacy material|urgent|non-material
+#
+# version: {material}.{urgent}.{non-material}
+#   material      changes people's rights, duties, money, privacy or how disputes are settled.
+#                 Raise the first number, set the other two to 0. Everybody must press Agree again.
+#   urgent        must be agreed to now although it is not material (a legal, safety or security need).
+#                 Raise the second number, set the third to 0. Everybody must press Agree again.
+#   non-material  wording, typos, links, clearer explanations with the same meaning.
+#                 Raise the third number. People see a short notice and do not have to agree.
+# In doubt between two, take the bigger one.
+document: privacy_policy
+version: "2.0.2"
+last_modified: "2026-12-23T16:38:06+05:45"
