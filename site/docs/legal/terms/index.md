@@ -48,15 +48,14 @@ section below also opens with its own one-line summary, on the same footing (§1
 * **AI can be false, incomplete, misleading, or simply out of date about recent events.**
   Check anything that matters before you rely on it. (§18.3, §18.13)
 * We do not promise any political or legislative outcome. (§21.5)
-* We **cannot recover your local files**. They live on your computer, not ours. Keep your
+* If you run the application on your own computer, we **cannot recover your local files**. Keep your
   own backups. (§5.2)
 * We **cannot un-publish** what you send to a federated network. Once it has spread to
   machines we do not run, deleting our copy does not delete theirs — and neither you nor we
   can call it back. (§5.4, §5.7, §19.3)
 * **We are not a nonprofit, and nothing you pay us is tax-deductible.** (§17.12)
-* **Some of what these Terms describe is not built yet.** Payments, WeTheCitizens.tv, and
-  publishing to a federated network are written here in advance so the rules exist before the
-  feature does. **We are not promising to build any of them.** (§3.7)
+* **Some of what these Terms describe is not built yet**, such as publishing to a federated network. The
+  rules are written in advance. **We are not promising to build any of it.** (§3.7)
 
 **Free speech, and moderation**
 
@@ -347,25 +346,23 @@ person's conduct.
 > These Terms describe the Service as it is designed, including parts of it **we have not built
 > yet.** As of the last-modified date at the bottom of this document:
 >
-> * **Payments and Subscriptions (§15) are not live.** No payment processor is integrated and we
->   hold no billing data.
-> * **WeTheCitizens.tv (§16) does not exist.** There is no video service and no viewing data.
+> * **Payments are live for memberships.** Other paid features in §15 may not be available yet.
+> * **WeTheCitizens.tv runs under its own Terms of Service**, and §16 applies only to a video service that we offer
+>   under these Terms.
 > * **Publishing to a federated network (§19) is not live.**
-> * **The four front doors in §3.2 do not yet operate as separate hostnames.**
-> * **Self-service export (§20.4) is not built.** The right is real and stated; the button is not
->   there yet. Our Privacy Policy §18.8 says the same thing.
 > * **The transparency report and the enforcement counters (§13.6, §13.11) are not published yet.**
 > * **The public change log (§28.4) does not exist yet.** Until it does, the last-modified date at
 >   the bottom of this document is the only version marker.
+> * **The Content Moderation Policy, the Community Guidelines, the DMCA and Copyright Policy, and the Accuracy and
+>   Corrections Policy (§1.5) are not published as separate documents yet.** Until they are, only what these Terms say
+>   about those subjects applies.
 > * **The DMCA designated agent (§12.8) is not yet registered with the Copyright Office**, so the
 >   safe-harbor description at §14.4 states what we are putting in place rather than what is already
 >   in place. **We will not assert §512 protection we have not established.**
 >
 > **Why the terms for them are here anyway.** Rules that arrive after a feature does are rules
-> nobody agreed to. Writing them in advance means that on the day payments launch, the
-> auto-renewal disclosure, the cancellation right, and the refund position already exist and were
-> already visible to you — which is the whole point of §15.7. **Our Privacy Policy takes the same
-> approach and says the same thing about the same features**, in its own sections 2.3, 12 and 16.
+> nobody agreed to. **Our Privacy Policy takes the same
+> approach and says the same thing about the same features**, in its own section 2.3.
 >
 > **What that does and does not mean.** A section describing a feature that does not exist
 > **imposes no obligation on you and confers no right on you until that feature is available to
@@ -435,8 +432,8 @@ particular Account may reach a particular thing (§8.4, §16.9, §26.5).
 
 ## 5. The Local-First Split — What Lives Where
 
-> **In short:** Files on your machine are yours and we cannot see, restore, or hand them
-> over. Anything you publish is a different story, and publishing to the federated network
+> **In short:** If you run the application on your own computer, those files stay with you and we cannot
+> see, restore, or hand them over. **What you save on our website is stored on our servers.** Anything you publish is a different story, and publishing to the federated network
 > cannot be undone — by us or by you.
 
 *This section describes the most important structural fact about the Service. Read it before
@@ -446,6 +443,10 @@ particular Account may reach a particular thing (§8.4, §16.9, §26.5).
 private notes created in the Local App are stored as files **on your own computer**. We do not
 receive them, we cannot read them, and we claim no rights in them. They are yours in every
 sense.
+
+**5.1a What you save on our website is on our servers.** When you use the Hosted Service, your Positions, values,
+Evidence, votes, and other content are stored by us. §5.1 and §5.2 do not apply to them. The Privacy Policy says who
+can see them and how to have them deleted.
 
 **5.2 We cannot back up, restore, or recover local data.** We have **no backup obligation** for
 anything on your machine, and no technical ability to restore it. If your disk fails, if you
@@ -1138,9 +1139,9 @@ disclosure is necessary to prevent imminent physical harm.
 
 **13.6 Government and law-enforcement requests.** We require valid legal process. We will
 resist requests we consider overbroad or improper. Where we are lawfully permitted to do so, we
-will notify the affected Citizen. We publish a periodic transparency report. **Note what we
-cannot produce: we do not hold your local files and cannot hand them over, because we never
-received them** (§5.1).
+will notify the affected Citizen. We publish a periodic transparency report. **What you save on
+our website is stored on our servers (§5.1a), so valid legal process can reach it.** If you run the
+Local App on your own computer, we do not hold those files and cannot hand them over (§5.1).
 
 **13.7 No refund on termination for breach.** If we terminate an Account for breach of these
 Terms or under §9, **paid time is forfeited and is not refunded** (§15.10).
@@ -1342,8 +1343,8 @@ recover the disputed amount together with the processor's dispute fees.
 
 **15.14 Payment processor, and exactly what card data we hold.** Payments are handled by a
 third-party processor. **We do not receive or store your full card number.** What we do receive
-and hold is a **payment token from the processor, the last four digits, the card brand, the
-expiry date, and the billing address** — we say that specifically rather than claiming we "do
+and hold is a **customer and subscription identifier from the processor, the last four digits, the card
+brand, and the expiry date** — we say that specifically rather than claiming we "do
 not store payment information", which would not be quite true. The Privacy Policy is the
 controlling statement of it (§20.1). The processor's own terms and privacy policy apply to
 you in addition to these Terms, it is a separate controller for its own purposes, and we are
@@ -1371,9 +1372,9 @@ Dates, separate cancellations, and separate consequences. If you have purchased 
 several things, you may have several renewal dates.
 
 **15.20 Deleting your Account does not cancel your Subscriptions.** **Cancel each Subscription
-first, then delete your Account.** If you delete an Account with a live Subscription, billing may
-continue under §15.19. §27.9 says you may leave at any time without telling us; **this is the one
-thing you should do before you go.**
+first, then delete your Account.** If you ask us to delete an Account with a live Subscription, **billing
+continues, and the deletion waits until you are no longer being charged.** §27.9 says you may leave at any
+time; **this is the one thing you should do before you go.**
 
 **15.21 Mandatory local law prevails.** Some states and countries give you mandatory cancellation
 and refund rights. **Nothing in this section overrides those rights**, and where they conflict
@@ -1681,11 +1682,7 @@ it — including responsibility for verifying it before you publish (§18.3).
 > not reflective of recent events or information.** Where we operate on those terms, that
 > notification is an obligation we owe our provider, not a courtesy we extend to you.
 >
-> **We are stating it that way on purpose.** Which provider we use, and on which commercial
-> surface, is a fact about our own arrangements that we have not yet confirmed, and the Privacy
-> Policy says the same. **We are not going to
-> assert a vendor contract we have not confirmed in order to make a disclaimer sound more
-> official.** So read §18.3 as standing on three independent legs, any one of which is enough:
+> **The Privacy Policy names the provider we use** (its §11.2). So read §18.3 as standing on three independent legs, any one of which is enough:
 > it is required of us where those terms apply; the enumeration is a better description of how
 > these models actually fail than anything we would have written; and **it is our own position
 > regardless** (§18.12, §21.9). **You are entitled to the warning either way.**
@@ -1824,23 +1821,26 @@ we do with personal data**. This section is a signpost, not a restatement. **Tha
 question about what the Local App transmits to us** — diagnostics, error reports, update checks,
 usage data — which the Privacy Policy answers and this document does not (§5.3).
 
-**20.2 What the Hosted Service collects.** Account information, subscription and billing records
+**20.2 What the Hosted Service collects.** Account information, the Positions, values, Evidence and votes that you
+save there, subscription and billing records
 (§15.14), published User Content, social graph, technical and log data, and support
 correspondence. Detail is in the Privacy Policy.
 
 **20.3 Local data is not ours.** We do not collect the Positions, values, Evidence, and notes on
 your machine, cannot disclose them, and cannot produce them under legal process (§5.1, §13.6).
+**This is only about the Local App.** What you save on our website is stored by us (§5.1a).
 Read that together with §5.3: it is a statement about **your content**, not a claim that the
 Local App never communicates with us at all.
 
-**20.4 Export.** You will be able to export your Account data and your published User Content at
-any time, in a portable format. **The self-service export endpoint is not built yet** (§3.7); until
-it is, ask at the privacy address in §30 and we will produce the export by hand. The Privacy Policy
-states the same thing at its §18.8, and where the two ever differ on what exists today, **the
-Privacy Policy is the accurate one.**
+**20.4 Export.** On our website, you can download a copy of your data in Settings, under "Your data". You can also
+ask at the privacy address in §30. The Privacy Policy describes this at its §18.8, and where the two ever differ on
+what exists today, **the Privacy Policy is the accurate one.**
 
-**20.5 Deletion.** Deleting your Account removes it and your published User Content from the
-Hosted Service, **except** for: content already propagated to the Federated Network (§19.3,
+**20.5 Deletion.** You can ask us to delete your Account in Settings. There is a wait of at least 30 days, and you
+can change your mind during it. If you are still being charged, the deletion waits until that stops (§15.20). Deleting
+your Account removes it from the Hosted Service, **except** for: **what you published that became part of the public
+record, such as approved proposals and comments, where you choose what happens to your name and your words; the votes
+you cast, without your name;** content already propagated to the Federated Network (§19.3,
 §5.7); records we must keep for tax, accounting, or legal compliance — **and those retention
 obligations override a deletion request, which the Privacy Policy explains**; moderation and
 abuse-prevention records; and backups until they rotate in the ordinary course, subject to §7.10.
@@ -1854,7 +1854,7 @@ compromised.**
 relevant authorities as and when the law requires.
 
 **20.8 Cookies and analytics.** Our use of cookies and analytics on the hosted properties is
-described in the Privacy Policy and the Cookie Policy.
+described in the Privacy Policy.
 
 ---
 
@@ -2575,9 +2575,8 @@ Donations** (§17.11) or to One-Time Purchases you have already substantially us
 Account. You do not need to notify us, ask our permission, give a reason, or speak to anyone.**
 
 > **The one thing to do first:** cancel each Subscription (§15.2, §15.4). **Deleting your Account
-> does not cancel your Subscriptions, and billing can continue after you are gone** (§15.20). We
-> put those two sentences next to each other on purpose — a user who assumed deletion ended the
-> billing is exactly how a chargeback happens, and neither of us wants that.
+> does not cancel your Subscriptions. Billing continues, and the deletion waits, until you cancel**
+> (§15.20).
 >
 > Some things survive your departure: §27.7 lists them, your published content on the Federated
 > Network is beyond recall (§5.7), and content in our backups is governed by §7.10.
@@ -2738,4 +2737,4 @@ risk, so we state the carve-out rather than rely on it being implied (§22.6, §
 
 ---
 
-**Last modified:** 2026-08-19 · **Version:** 0.6 · **Change log:** see §28.4 · **Previous versions:** 0.5 · 0.4 · 0.3 · 0.2 (all 2026-08-19) · 0.1 (2026-08-18)
+**Last modified:** 2026-12-27 · **Version:** 2.1.0 · **Change log:** see §28.4 · **Previous versions:** 2.0.2 (the same text as 0.6) · 0.6 · 0.5 · 0.4 · 0.3 · 0.2 (all 2026-08-19) · 0.1 (2026-08-18)
