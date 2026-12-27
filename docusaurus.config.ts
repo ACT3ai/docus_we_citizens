@@ -251,6 +251,9 @@ const config: Config = {
         },
       },
     ],
+    // /legal/{terms,privacy}.{md,yaml}: the legal documents and their version numbers as plain
+    // files. The app reads them to know when people must agree again.
+    './src/plugins/legal-files.js',
   ],
 
   presets: [
