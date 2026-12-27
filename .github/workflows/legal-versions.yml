@@ -1,0 +1,20 @@
+# A change to the Terms of Service or Privacy Policy needs a new number in terms.yaml / privacy.yaml: the app decides
+# from it who must agree again. It only reports; it never holds back the site.
+name: Legal document versions
+on:
+  push:
+    branches: [main]
+    paths: ['site/docs/legal/**', 'scripts/legal-version.js', 'src/plugins/legal-files.js', 'tests/unit/legalVersion.test.mjs', '.github/workflows/legal-versions.yml']
+  pull_request:
+    paths: ['site/docs/legal/**', 'scripts/legal-version.js', 'src/plugins/legal-files.js', 'tests/unit/legalVersion.test.mjs']
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: node scripts/legal-version.js check
+      - run: node --test tests/unit/legalVersion.test.mjs
