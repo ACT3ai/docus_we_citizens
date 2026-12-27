@@ -881,11 +881,15 @@ about you for longer than you have an account, **except** the specific survivals
 
 **17.3 Deleting your account.** You can delete your account on the website, or write to **ContactUs@ACT3ai.com (subject line:
 "privacy request")**. **If you have a paid membership, cancel it first. Deletion waits until you are no longer being charged.** After
-you ask, there is a 30-day wait, and you can change your mind during it. Then we delete your data, and it cannot be undone. The
+you ask, there is a wait of at least 30 days, and you can change your mind during it. We write to you at least 7 days before we delete. Then we delete your data, and it cannot be undone. The
 **Deactivate** button is different: it hides your profile, can be undone, and does not delete your data. **After deletion, these can remain:**
 
 * payment and tax records, with your email address (§12.4);
-* records we need to stop abuse, such as the scrambled code of an ID document;
+* records we need to stop abuse: your email address and handle, so that nobody can use them again; your confirmed phone number in
+  scrambled form, with its last four digits; the scrambled code of an ID document; and the record of what was done on your account;
+* what you published that became part of the public record: approved proposals, comments and reports about censorship, facts you
+  reported, and communities and decisions. You choose what happens: it stays without your name, your approved proposals keep your
+  handle, or we remove the words of your comments and the reasons in your proposals;
 * the record that you agreed to the Terms, with your email address. Because we keep it, you cannot sign up again with the same address;
 * the IP addresses that your account connected from, until 400 days after each was last used (§9.2a);
 * the votes you cast, without your name or email address, and with only the day you voted, not the time, so that public
@@ -1151,8 +1155,9 @@ an earlier one, we say so.** **Version 0.5** corrects versions 0.4 and earlier, 
 your own computer and not our website. The main corrections: what you save on our website is stored on our servers (§3), and
 legal process can reach it (§9); some of it is public (§21.1); the AI chat is on and uses BytePlus (§11); payments are live (§12);
 the party front doors exist (§7.4); there is more than one cookie, and we keep a record of the pages you spend time on (§13); and we
-store the IP addresses an account connects from (§9.2a). **Version 0.6** adds the export and delete buttons, and says what we
-keep after you delete your account (§17.3).
+store the IP addresses an account connects from (§9.2a). **Version 3.0.0** follows version 2.0.2, which was
+the same text as 0.5 under a new way of numbering. It adds the export and delete buttons, and says what we keep after you delete
+your account (§17.3).
 
 **23.5 No retroactive application.** A new basis or purpose applies to data collected **after** it takes
 effect. Data collected under a narrower basis stays under that basis.
@@ -1185,4 +1190,4 @@ do with personal data) · cookies (§13) · the **DMCA policy** · the **sub-pro
 
 ---
 
-**Last modified:** 2026-12-23 · **Version:** 0.6 · **Change log and previous versions:** [Version history](#23-changes-to-this-policy)
+**Last modified:** 2026-12-27 · **Version:** 3.0.0 · **Change log and previous versions:** [Version history](#23-changes-to-this-policy)
