@@ -888,7 +888,8 @@ you ask, there is a 30-day wait, and you can change your mind during it. Then we
 * records we need to stop abuse, such as the scrambled code of an ID document;
 * the record that you agreed to the Terms, with your email address. Because we keep it, you cannot sign up again with the same address;
 * the IP addresses that your account connected from, until 400 days after each was last used (§9.2a);
-* the votes you cast, without your name or anything else that links them to you, so that public totals stay correct;
+* the votes you cast, without your name or email address, and with only the day you voted, not the time, so that public
+  totals stay correct;
 * backups, until they are replaced;
 * copies that other people made of what was public, including in our public data repository;
 * what BytePlus still holds (§11.5);
