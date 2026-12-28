@@ -13,3 +13,7 @@
 document: terms_of_service
 version: "2.1.2"
 last_modified: "2026-12-28T12:47:27Z"
+# The newest version that raised the material or the urgent number, and when: for 4 months after it the homepage tells
+# visitors that this document changed. The bump command writes both; a non-material change leaves them alone.
+agree_version: "2.1.0"
+agree_modified: "2026-12-27T15:48:51Z"

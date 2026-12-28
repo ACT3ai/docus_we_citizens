@@ -11,10 +11,10 @@ import { test } from 'node:test'
 
 const require = createRequire(import.meta.url)
 const { DIR, bump, check, legalText } = require('../../scripts/legal-version.js')
-const { legalFiles } = require('../../src/plugins/legal-files.js')
+const { homeDocs, legalFiles } = require('../../src/plugins/legal-files.js')
 const ROOT = path.join(import.meta.dirname, '../..')
 
-const yaml = (document, version = '2.0.2') => `# comment\ndocument: ${document}\nversion: "${version}"\nlast_modified: "2026-12-01T00:00:00Z"\n`
+const yaml = (document, version = '2.0.2') => `# comment\ndocument: ${document}\nversion: "${version}"\nlast_modified: "2026-12-01T00:00:00Z"\nagree_version: "2.0.0"\nagree_modified: "2026-11-01T00:00:00Z"\n`
 const page = (text, title = 'T') => `---\nid: x\ntitle: ${title}\n---\n\n${text}\n`
 
 /** A repository whose first commit numbers both documents 2.0.2. */
@@ -74,6 +74,22 @@ test('material and urgent set the numbers after them to zero', () => {
   assert.match(bump(root, 'terms', 'non-material'), /terms: 2\.1\.1/)
   assert.match(bump(root, 'terms', 'material'), /terms: 3\.0\.0/)
   assert.throws(() => bump(root, 'terms', 'big'), /material, urgent or non-material/)
+})
+
+test('a material or urgent change moves the date the homepage box counts from, a small one does not', () => {
+  const { root, write } = repo()
+  const changed = () => homeDocs(root).terms.changed
+  bump(root, 'terms', 'non-material')
+  assert.equal(changed(), '2026-11-01T00:00:00Z')
+  for (const kind of ['urgent', 'material']) {
+    write('terms.yaml', yaml('terms_of_service'))
+    bump(root, 'terms', kind)
+    assert.ok(Date.now() - Date.parse(changed()) < 60_000, kind)
+    assert.equal(homeDocs(root).terms.url, '/legal/terms/')
+  }
+  write('terms.yaml', yaml('terms_of_service', '3.0.0'))
+  assert.throws(changed, /agree_version/)
+  assert.match(check(root).join(), /agree_version/)
 })
 
 test('what is published: the text without front matter, and the yaml with the hash of that text', () => {
