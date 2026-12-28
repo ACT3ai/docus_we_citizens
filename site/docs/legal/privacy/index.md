@@ -1157,7 +1157,7 @@ legal process can reach it (§9); some of it is public (§21.1); the AI chat is 
 the party front doors exist (§7.4); there is more than one cookie, and we keep a record of the pages you spend time on (§13); and we
 store the IP addresses an account connects from (§9.2a). **Version 3.0.0** follows version 2.0.2, which was
 the same text as 0.5 under a new way of numbering. It adds the export and delete buttons, and says what we keep after you delete
-your account (§17.3).
+your account (§17.3). **Version 3.0.1** (2026-12-28) names safety@act3ai.com for reports of unsafe or illegal content (§24.1).
 
 **23.5 No retroactive application.** A new basis or purpose applies to data collected **after** it takes
 effect. Data collected under a narrower basis stays under that basis.
@@ -1174,7 +1174,7 @@ inaccurate detail is worse than no summary** — a regulator reads the body.
 ## 24. Contact
 
 **24.1 How to reach us.** The company's general address is **ContactUs@ACT3ai.com**. The dedicated privacy and
-data-rights channel is **ContactUs@ACT3ai.com (subject line: "privacy request")** — the same mailbox, routed by subject line (§2.9). Our registered postal address is 16430 NE 50th Street, Redmond, WA 98052, United States of America.
+data-rights channel is **ContactUs@ACT3ai.com (subject line: "privacy request")** — the same mailbox, routed by subject line (§2.9). Reports of unsafe or illegal content: **safety@act3ai.com**. We use your report, and the email address you send it from, to look into it and answer you. Our registered postal address is 16430 NE 50th Street, Redmond, WA 98052, United States of America.
 **24.2 Data Protection Officer.** Not applicable - we have not appointed a Data Protection Officer, because we do not offer the Service in the EEA or the UK and Article 37 therefore does not require one.
 **24.3 EU and UK representatives.** Not applicable - we do not offer the Service to people in the European Economic Area or the United Kingdom, and we do not monitor their behaviour, so Article 27 does not require us to appoint a representative.
 **24.4 Your supervisory authority.** You may complain to your national data protection authority —
@@ -1190,4 +1190,4 @@ do with personal data) · cookies (§13) · the **DMCA policy** · the **sub-pro
 
 ---
 
-**Last modified:** 2026-12-27 · **Version:** 3.0.0 · **Change log and previous versions:** [Version history](#23-changes-to-this-policy)
+**Last modified:** 2026-12-28 · **Version:** 3.0.1 · **Change log and previous versions:** [Version history](#23-changes-to-this-policy)
