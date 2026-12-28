@@ -704,7 +704,7 @@ export default function Home(): ReactNode {
     <Layout
       title="Ethics First. Citizens First. Truth First."
       description="We The Citizens is a non-partisan, citizen-powered platform: twenty-one commitments, computed from the public record, with the arithmetic beside every claim.">
-      <LegalHomeBox docs={legal} bar='.navbar' inset='var(--ifm-navbar-padding-horizontal)' />
+      <LegalHomeBox docs={legal} bar='.navbar' />
       <div className={styles.page}>
         <main>
           <HeroSection />
