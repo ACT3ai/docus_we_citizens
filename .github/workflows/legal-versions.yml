@@ -17,4 +17,4 @@ jobs:
         with:
           fetch-depth: 0
       - run: node scripts/legal-version.js check
-      - run: node --test tests/unit/legalVersion.test.mjs
+      - run: node --test tests/unit/legalVersion.test.mjs tests/unit/legalHomeBox.test.mjs

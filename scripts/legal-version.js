@@ -14,6 +14,8 @@ const DOCS = {
 }
 const LINE = /^version:\s*"?(\d+)\.(\d+)\.(\d+)"?\s*$/m
 const DATE = /^last_modified:\s*"?([^"\n]+?)"?\s*$/m
+const AGREE_LINE = /^agree_version:\s*"?(\d+)\.(\d+)\.(\d+)"?\s*$/m
+const AGREE_DATE = /^agree_modified:\s*"?([^"\n]+?)"?\s*$/m
 
 /** What a person agrees to: the document without the page's front matter (its search title is not legal text). */
 const legalText = (raw) => raw.replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n\s*/, '')
@@ -26,6 +28,17 @@ function parse(body, name, document) {
   if (!version) throw new Error(`${name}: no version "1.2.3"`)
   if (!date || Number.isNaN(Date.parse(date[1]))) throw new Error(`${name}: last_modified is not a date`)
   return version.slice(1, 4).map(Number)
+}
+
+/** When people last had to agree to the document; the homepage box shows for 4 months after it. Throws when it does not fit. */
+const agreeModified = (body, name) => {
+  const version = parse(body, name)
+  const agree = AGREE_LINE.exec(body)?.slice(1, 4).map(Number)
+  const date = AGREE_DATE.exec(body)?.[1]
+  if (!agree || agree[0] !== version[0] || agree[1] !== version[1] || agree[2] > version[2])
+    throw new Error(`${name}: agree_version must be the version that last raised the material or urgent number`)
+  if (!date || Number.isNaN(Date.parse(date))) throw new Error(`${name}: agree_modified is not a date`)
+  return date
 }
 
 const next = ([material, urgent, small], kind) => {
@@ -44,7 +57,9 @@ function check(root) {
   for (const [name, { text, document }] of Object.entries(DOCS)) {
     const file = `${DIR}/${name}.yaml`
     try {
-      const now = parse(fs.readFileSync(path.join(root, file), 'utf8'), file, document)
+      const body = fs.readFileSync(path.join(root, file), 'utf8')
+      const now = parse(body, file, document)
+      agreeModified(body, file)
       // the newest commit that changed the version line, and the text as it was then
       const [numbered] = git('log', '--format=%H', '-G^version:', '--', file).split('\n').filter(Boolean)
       if (!numbered) continue // not committed yet
@@ -67,11 +82,13 @@ function bump(root, name, kind) {
   const body = fs.readFileSync(file, 'utf8')
   const version = next(parse(body, name), kind).join('.')
   const now = new Date().toISOString().replace(/\.\d+Z$/, 'Z')
-  fs.writeFileSync(file, body.replace(LINE, `version: "${version}"`).replace(DATE, `last_modified: "${now}"`))
+  let out = body.replace(LINE, `version: "${version}"`).replace(DATE, `last_modified: "${now}"`)
+  if (kind !== 'non-material') out = out.replace(AGREE_LINE, `agree_version: "${version}"`).replace(AGREE_DATE, `agree_modified: "${now}"`)
+  fs.writeFileSync(file, out)
   return `${name}: ${version}, ${now}. Commit it together with ${DIR}/${DOCS[name].text}.`
 }
 
-module.exports = { DIR, DOCS, legalText, parse, check, bump }
+module.exports = { DIR, DOCS, legalText, parse, agreeModified, check, bump }
 
 if (require.main === module) {
   const root = process.cwd()

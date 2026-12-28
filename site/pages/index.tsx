@@ -3,6 +3,9 @@ import clsx from 'clsx';
 import Link from '@docusaurus/Link';
 import Layout from '@theme/Layout';
 import useBaseUrl from '@docusaurus/useBaseUrl';
+import {usePluginData} from '@docusaurus/useGlobalData';
+import LegalHomeBox from '@site/src/components/LegalHomeBox';
+import type {HomeDocs} from '@site/src/components/LegalHomeBox/rule.mjs';
 
 import styles from './index.module.css';
 
@@ -696,10 +699,12 @@ function FinalCtaSection() {
 
 /* ──────────────────────── PAGE ──────────────────────── */
 export default function Home(): ReactNode {
+  const legal = usePluginData('legal-files') as HomeDocs;
   return (
     <Layout
       title="Ethics First. Citizens First. Truth First."
       description="We The Citizens is a non-partisan, citizen-powered platform: twenty-one commitments, computed from the public record, with the arithmetic beside every claim.">
+      <LegalHomeBox docs={legal} bar='.navbar' inset='var(--ifm-navbar-padding-horizontal)' />
       <div className={styles.page}>
         <main>
           <HeroSection />
