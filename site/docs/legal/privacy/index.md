@@ -1140,8 +1140,9 @@ personal data**, and if that ever changes it will be stated here with the access
 
 ## 23. Changes to This Policy
 
-**23.1 How we notify.** We post the updated policy with a new version number and last-modified date, and notify
-account holders by email or in-product notice.
+**23.1 How we notify.** We post the updated policy with a new version number and last-modified date, and give
+account holders a notice in the product, for example by showing them the new version and asking them to agree to it. We may also
+email them about a change, but we are not required to, unless the law requires it.
 
 **23.2 Material changes get advance notice**, before they take effect — not after.
 
@@ -1158,6 +1159,7 @@ the party front doors exist (§7.4); there is more than one cookie, and we keep 
 store the IP addresses an account connects from (§9.2a). **Version 3.0.0** follows version 2.0.2, which was
 the same text as 0.5 under a new way of numbering. It adds the export and delete buttons, and says what we keep after you delete
 your account (§17.3). **Version 3.0.1** (2026-12-28) names safety@act3ai.com for reports of unsafe or illegal content (§24.1).
+**Version 3.0.2** (2026-12-28) says that we give notice of a change in the product, and are not required to email it (§23.1).
 
 **23.5 No retroactive application.** A new basis or purpose applies to data collected **after** it takes
 effect. Data collected under a narrower basis stays under that basis.
@@ -1190,4 +1192,4 @@ do with personal data) · cookies (§13) · the **DMCA policy** · the **sub-pro
 
 ---
 
-**Last modified:** 2026-12-28 · **Version:** 3.0.1 · **Change log and previous versions:** [Version history](#23-changes-to-this-policy)
+**Last modified:** 2026-12-28 · **Version:** 3.0.2 · **Change log and previous versions:** [Version history](#23-changes-to-this-policy)
