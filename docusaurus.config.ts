@@ -239,6 +239,18 @@ const config: Config = {
         // /docs/..., so every doc page also gets a redirect page at its old
         // /docs/ address. GitHub Pages cannot send HTTP 301s, so these are HTML
         // pages carrying a meta refresh and a canonical link to the new address.
+        // Pages about the influencer revenue share, which is being discontinued.
+        redirects: [
+          {
+            from: [
+              '/influencers/influencer_revenue_share',
+              '/influencers/rev_share_vs_demonetization',
+              '/docs/influencers/influencer_revenue_share',
+              '/docs/influencers/rev_share_vs_demonetization',
+            ],
+            to: '/influencers/overview/',
+          },
+        ],
         createRedirects(existingPath: string) {
           if (
             existingPath === '/' ||
