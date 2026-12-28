@@ -1125,7 +1125,10 @@ notice. We are not generally obliged to explain a decision — **except** where 
 Services Act) or other applicable law requires a statement of reasons, in which case we will
 provide one.
 
-**13.3 Reporting abuse.** Any Citizen may report content or conduct that breaks §8. We review
+**13.3 Reporting abuse.** Any Citizen may report content or conduct that breaks §8. You can also
+report unsafe or illegal content by email to **safety@act3ai.com**, with or without an Account.
+Send the address (link) of the page. Do not attach the picture or video itself. If someone is in
+immediate danger, contact the police first. We review
 reports and act on them in good faith (§8.17). We do not commit to a specific outcome or
 timeline. Reports about a **mistake** rather than about abuse go to §13.12.
 
@@ -2726,7 +2729,7 @@ risk, so we state the carve-out rather than rely on it being implied (§22.6, §
 | **Legal notices, Notice of Dispute (§25.1), mediation notice (§25.10), arbitration opt-out (§25.8)** | ContactUs@ACT3ai.com (subject line: "Legal notice") |
 | **Complaints about us — the internal complaint process (§13.13, §25.11)** | ContactUs@ACT3ai.com (subject line: "Complaint") |
 | **Report a mistake — corrections in content or AI Output (§13.12, §18.12, §21.9)** | ContactUs@ACT3ai.com (subject line: "Correction") |
-| **Abuse, harassment, and safety reports (§13.3)** | ContactUs@ACT3ai.com (subject line: "Abuse") |
+| **Abuse, harassment, and safety reports, including anything that harms children (§13.3)** | **safety@act3ai.com** |
 | **Reports of false statements about you (§11.6) — no Account required** | ContactUs@ACT3ai.com (subject line: "Abuse") |
 | **DMCA designated agent (§12.7–§12.9)** | ContactUs@ACT3ai.com (subject line: "DMCA") — or by post to ACT 3 AI, Inc., Attn: Copyright Agent, 16430 NE 50th Street, Redmond, WA 98052, United States of America. **Not yet registered with the U.S. Copyright Office (§3.7, §14.4).** |
 | **Trademark complaints (§12.12) — NOT the DMCA agent; the DMCA does not cover trademark** | ContactUs@ACT3ai.com (subject line: "Legal notice") |
@@ -2737,4 +2740,4 @@ risk, so we state the carve-out rather than rely on it being implied (§22.6, §
 
 ---
 
-**Last modified:** 2026-12-27 · **Version:** 2.1.0 · **Change log:** see §28.4 · **Previous versions:** 2.0.2 (the same text as 0.6) · 0.6 · 0.5 · 0.4 · 0.3 · 0.2 (all 2026-08-19) · 0.1 (2026-08-18)
+**Last modified:** 2026-12-28 · **Version:** 2.1.1 · **Change log:** see §28.4 · **Previous versions:** 2.1.0 · 2.0.2 (the same text as 0.6) · 0.6 · 0.5 · 0.4 · 0.3 · 0.2 (all 2026-08-19) · 0.1 (2026-08-18)
