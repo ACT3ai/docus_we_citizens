@@ -143,9 +143,10 @@ things are files on your own disk. We do not receive them. We cannot read, resto
 | 7 | **You verify your identity** | your ID document a selfie, and in the US your Social Security number | Stripe, not us (§4.2) |
 | 8 | **You join a community** | your membership and what you add | us, and that community (§21) |
 | 9 | **You write to us** | what you wrote | us |
+| 10 | **You upload a photo** | the photo | us, and Microsoft and OpenAI, which check it for child sexual abuse material (§9.6) |
 
 If you run the application yourself, numbers 2, 8 and 9 stay with you unless you send them to us. Numbers 1, 4 and 5
-still contact those companies. Number 3 does so only if the person who installed it added an AI key.
+still contact those companies. Numbers 3 and 10 do so only if the person who installed it added a key for those services.
 
 **3.5 OTHER COMPANIES THAT YOUR BROWSER CONTACTS.** Some pages load content directly from another company. That
 company sees your IP address, your browser details, and which of our websites you came from:
@@ -219,6 +220,7 @@ we have no automatic deletion for it yet: we keep it until you delete it or ask 
 | **Record of actions on your account** | for example, changes to roles | security | not automatically deleted | our administrators |
 | **Server logs** | errors, and steps taken on voting pages, with your email address | to find and fix faults | overwritten when full (§17.6) | our administrators |
 | **Letters to us** | what you wrote | to answer you | until you ask | nobody |
+| **Photos that we refused** | a photo that may show child sexual abuse material, when it was sent, and the account that sent it | for review by our team, and to report it where the law requires (§9.6) | not automatically deleted, also if you delete your account | the reviewers on our team; NCMEC, if we report it |
 
 **4.1a Legal basis.** Where the law requires a legal basis: your account, what you save, and payments rest on our
 contract with you. Security, abuse prevention and faults rest on our legitimate interests. §6 has the detail, and §6.1
@@ -430,6 +432,8 @@ stays anyway.
 | **ipapi.co** | an approximate place from an IP address (§3.5c) |
 | **OpenFreeMap and IPFS gateways** | maps, and some photos and videos (§3.5) |
 | **Jina** | reading your public X page, if you ask us to confirm that the account is yours |
+| **Microsoft** (PhotoDNA) | checking photos that you upload for child sexual abuse material (§9.6) |
+| **OpenAI** | the same check of the photos that you upload (§9.6) |
 | **WeTheCitizens Ads** | our own ad network, if you came from an ad (§13.4) |
 
 *(Versions 0.4 and earlier named only Google and an AI provider. That list was not complete.)*
@@ -523,6 +527,12 @@ information relevant to preventing it.
 **9.6 Mandatory reporting we cannot refuse.** Child sexual abuse material must be reported to the
 National Center for Missing and Exploited Children under 18 U.S.C. §2258A. **We comply and we do not
 notify the account.**
+
+**How we look for it.** We may send photos that you upload to **Microsoft (PhotoDNA)** and **OpenAI**, which check them for child
+sexual abuse material. This check starts after version 4.0.0 of this policy was published, for photos uploaded from then on. We
+do not send your name, username, or email address with the photo, and we use the check only for this purpose. If a photo may show
+such material, we do not publish it. We keep it in private, with the account that sent it, so that a person on our team can review
+it. **We keep it even if you delete your account.**
 
 **9.7 Foreign and cross-border requests.** We require a recognised route — a mutual legal assistance
 treaty, letters rogatory, or an equivalent — and do not treat a foreign request as self-executing.
@@ -891,6 +901,7 @@ you ask, there is a wait of at least 30 days, and you can change your mind durin
   reported, and communities and decisions. You choose what happens: it stays without your name, your approved proposals keep your
   handle, or we remove the words of your comments and the reasons in your proposals;
 * the record that you agreed to the Terms, with your email address. Because we keep it, you cannot sign up again with the same address;
+* a photo that we refused because it may show child sexual abuse material, and which account sent it (§9.6);
 * the IP addresses that your account connected from, until 400 days after each was last used (§9.2a);
 * the votes you cast, without your name or email address, and with only the day you voted, not the time, so that public
   totals stay correct;
@@ -1160,6 +1171,8 @@ store the IP addresses an account connects from (§9.2a). **Version 3.0.0** foll
 the same text as 0.5 under a new way of numbering. It adds the export and delete buttons, and says what we keep after you delete
 your account (§17.3). **Version 3.0.1** (2026-12-28) names safety@act3ai.com for reports of unsafe or illegal content (§24.1).
 **Version 3.0.2** (2026-12-28) says that we give notice of a change in the product, and are not required to email it (§23.1).
+**Version 4.0.0** (2026-12-28) names Microsoft and OpenAI, which check uploaded photos for child sexual abuse material, and says what we
+keep of a photo that we refuse (§3.4, §4.1, §8.3, §9.6, §17.3).
 
 **23.5 No retroactive application.** A new basis or purpose applies to data collected **after** it takes
 effect. Data collected under a narrower basis stays under that basis.
@@ -1192,4 +1205,4 @@ do with personal data) · cookies (§13) · the **DMCA policy** · the **sub-pro
 
 ---
 
-**Last modified:** 2026-12-28 · **Version:** 3.0.2 · **Change log and previous versions:** [Version history](#23-changes-to-this-policy)
+**Last modified:** 2026-12-28 · **Version:** 4.0.0 · **Change log and previous versions:** [Version history](#23-changes-to-this-policy)

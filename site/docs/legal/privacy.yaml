@@ -11,9 +11,9 @@
 #                 Raise the third number. People see a short notice and do not have to agree.
 # In doubt between two, take the bigger one.
 document: privacy_policy
-version: "3.0.2"
-last_modified: "2026-12-28T12:47:28Z"
+version: "4.0.0"
+last_modified: "2026-12-28T17:48:42Z"
 # The newest version that raised the material or the urgent number, and when: for 4 months after it the homepage tells
 # visitors that this document changed. The bump command writes both; a non-material change leaves them alone.
-agree_version: "3.0.0"
-agree_modified: "2026-12-27T15:48:55Z"
+agree_version: "4.0.0"
+agree_modified: "2026-12-28T17:48:42Z"
