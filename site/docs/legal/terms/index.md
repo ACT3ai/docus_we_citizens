@@ -2592,7 +2592,9 @@ Account. You do not need to notify us, ask our permission, give a reason, or spe
 > paid subscriber and you do not accept, you get the unused part of your money back.
 
 **28.1 We may change these Terms — within limits we accept now.** We will post the updated version
-with a new effective date and version number, and notify you in the Service or by email. **We will
+with a new effective date and version number, and give you a notice in the Service, for example by showing you
+the new version and asking you to agree to it. We may also email you about a change, but we are not
+required to, unless the law requires it. **We will
 make changes only where these Terms have become inappropriate or incomplete for the Service as it
 actually is, or where a change is required for security or to comply with law, and only where the
 change is reasonable for you, taking your interests into account.** We will tell you what changed
@@ -2740,4 +2742,4 @@ risk, so we state the carve-out rather than rely on it being implied (§22.6, §
 
 ---
 
-**Last modified:** 2026-12-28 · **Version:** 2.1.1 · **Change log:** see §28.4 · **Previous versions:** 2.1.0 · 2.0.2 (the same text as 0.6) · 0.6 · 0.5 · 0.4 · 0.3 · 0.2 (all 2026-08-19) · 0.1 (2026-08-18)
+**Last modified:** 2026-12-28 · **Version:** 2.1.2 (§28.1: we give notice of a change in the Service, and are not required to email it) · **Change log:** see §28.4 · **Previous versions:** 2.1.1 · 2.1.0 · 2.0.2 (the same text as 0.6) · 0.6 · 0.5 · 0.4 · 0.3 · 0.2 (all 2026-08-19) · 0.1 (2026-08-18)
