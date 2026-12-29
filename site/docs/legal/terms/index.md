@@ -187,7 +187,7 @@ license is not ranked in this list because it governs a different subject matter
 (§6.6).
 
 **1.7 Last modified and versions.** These Terms take effect on the last-modified date shown at
-the bottom. We keep a public version history and change log (§28.4).
+the bottom; §28.2 says when a material change applies to you if you already had an Account. We keep a public version history and change log (§28.4).
 
 **1.8 Every section has a summary, and none of them is binding.** Each section of these
 Terms opens with a short **"In short"** line. We do that because a contract nobody reads is
@@ -2193,7 +2193,7 @@ require arbitration and do waive class actions. **You keep your right to a court
 jury where one is available, and your right to participate in a class or representative
 proceeding.** We do not ask you to give any of those up as a condition of using the Service.
 
-If we ever decide otherwise, it takes a published amendment under §28.2 with its notice period —
+If we ever decide otherwise, it takes a published amendment with notice under §28.2 —
 never a silent change — and §25.3, §25.8, §25.9 and §25.19 are reserved against that possibility
 and are **not in force** today.
 
@@ -2588,8 +2588,9 @@ Account. You do not need to notify us, ask our permission, give a reason, or spe
 
 ## 28. Changes to These Terms
 
-> **In short:** We give 30 days' notice of material changes, we explain why, and if you are a
-> paid subscriber and you do not accept, you get the unused part of your money back.
+> **In short:** We tell you about a material change in the Service, and it applies from then on. We
+> explain why, and if you are a paid subscriber and you do not accept, you get the unused part of
+> your money back.
 
 **28.1 We may change these Terms — within limits we accept now.** We will post the updated version
 with a new effective date and version number, and give you a notice in the Service, for example by showing you
@@ -2600,10 +2601,14 @@ actually is, or where a change is required for security or to comply with law, a
 change is reasonable for you, taking your interests into account.** We will tell you what changed
 and why (§28.6).
 
-**28.2 Material changes get advance notice.** For material changes we will give at least **30 days'
-notice** before they take effect, together with an explanation of the change and the reason for
-it. **If you hold a paid Subscription, you may cancel before the change takes effect and receive a
-refund of the unused prepaid portion** if you do not accept it (§27.8). This is a refund we commit
+**28.2 Material changes apply when we tell you about them.** For material changes we will give you a
+notice in the Service, together with an explanation of the change and the reason for it. **The change
+applies to you as soon as you agree to it or we give you that notice, whichever comes first. There is
+no waiting period**, unless the law requires a longer notice or your consent first, or another section
+gives its own notice period, such as §15.9 for prices. A material change made in version 3.0.0 or an
+earlier version, including this one, applies to you 30 days after the date of that version if you have
+not agreed to it sooner. **If you hold a paid Subscription, you may cancel within 30 days after the
+notice and receive a refund of the unused prepaid portion** if you do not accept the change (§27.8). This is a refund we commit
 to, and §15.24 does not switch it off.
 
 **28.3 Continued use is acceptance.** Continuing to use the Service after the effective date of a
@@ -2742,4 +2747,4 @@ risk, so we state the carve-out rather than rely on it being implied (§22.6, §
 
 ---
 
-**Last modified:** 2026-12-28 · **Version:** 2.1.2 (§28.1: we give notice of a change in the Service, and are not required to email it) · **Change log:** see §28.4 · **Previous versions:** 2.1.1 · 2.1.0 · 2.0.2 (the same text as 0.6) · 0.6 · 0.5 · 0.4 · 0.3 · 0.2 (all 2026-08-19) · 0.1 (2026-08-18)
+**Last modified:** 2026-12-29 · **Version:** 3.0.0 (§28.2: a material change applies when we give you notice of it in the Service, instead of 30 days later) · **Change log:** see §28.4 · **Previous versions:** 2.1.2 · 2.1.1 · 2.1.0 · 2.0.2 (the same text as 0.6) · 0.6 · 0.5 · 0.4 · 0.3 · 0.2 (all 2026-08-19) · 0.1 (2026-08-18)
