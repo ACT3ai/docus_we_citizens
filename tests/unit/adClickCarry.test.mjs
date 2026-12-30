@@ -161,22 +161,31 @@ test('INERT: no params and nothing stored writes nothing and changes no link', (
   }
 });
 
+test('cref: the Ad Center\'s tracked link lands with it; it is kept as the click id, wins over wtc_clid and leaves the address', () => {
+  assert.deepEqual(parseLanding(`?a=1&cref=${CLID}`), {clid: CLID, ref: '', cleaned: '?a=1'});
+  assert.equal(parseLanding(`?wtc_clid=${CLID2}&cref=${CLID}`).clid, CLID);
+  assert.equal(parseLanding(`?wtc_clid=${CLID2}&cref=short`).clid, CLID2);
+  const env = fakeEnv({url: `https://wethecitizens.io/?cref=${CLID}#x`});
+  assert.deepEqual(carryOnLoad(env), {clid: CLID, ref: ''});
+  assert.equal(decorateHref('https://app.WeTheCitizens.io/', readRecord(env), null), `https://app.wethecitizens.io/?wtc_clid=${CLID}&cref=${CLID}`);
+});
+
 test('decorateHref: adds params, keeps query and hash, never duplicates', () => {
   const rec = {clid: CLID, ref: 'pod_07'};
-  assert.equal(decorateHref('https://app.WeTheCitizens.io/plan', rec, null), `https://app.wethecitizens.io/plan?wtc_clid=${CLID}&wtc_ref=pod_07`);
+  assert.equal(decorateHref('https://app.WeTheCitizens.io/plan', rec, null), `https://app.wethecitizens.io/plan?wtc_clid=${CLID}&cref=${CLID}&wtc_ref=pod_07`);
   assert.equal(
     decorateHref('https://app.wethecitizens.io/game?mode=a#play', rec, null),
-    `https://app.wethecitizens.io/game?mode=a&wtc_clid=${CLID}&wtc_ref=pod_07#play`,
+    `https://app.wethecitizens.io/game?mode=a&wtc_clid=${CLID}&cref=${CLID}&wtc_ref=pod_07#play`,
   );
   const once = decorateHref('https://app.WeTheCitizens.io/', rec, null);
   assert.equal(decorateHref(once, rec, null), once);
-  assert.equal(decorateHref(`https://app.wethecitizens.io/?wtc_clid=${CLID2}`, {clid: CLID, ref: ''}, null), `https://app.wethecitizens.io/?wtc_clid=${CLID}`);
+  assert.equal(decorateHref(`https://app.wethecitizens.io/?wtc_clid=${CLID2}`, {clid: CLID, ref: ''}, null), `https://app.wethecitizens.io/?wtc_clid=${CLID}&cref=${CLID}`);
 });
 
 test('decorateHref: party-door app editions are decorated, non-app hosts untouched', () => {
   const rec = {clid: CLID, ref: ''};
-  assert.equal(decorateHref('https://wecitizensr.com', rec, null), `https://wecitizensr.com/?wtc_clid=${CLID}`);
-  assert.equal(decorateHref('https://www.WeCitizensSocialism.com/x', rec, null), `https://www.wecitizenssocialism.com/x?wtc_clid=${CLID}`);
+  assert.equal(decorateHref('https://wecitizensr.com', rec, null), `https://wecitizensr.com/?wtc_clid=${CLID}&cref=${CLID}`);
+  assert.equal(decorateHref('https://www.WeCitizensSocialism.com/x', rec, null), `https://www.wecitizenssocialism.com/x?wtc_clid=${CLID}&cref=${CLID}`);
   for (const href of ['https://wethecitizens.io/plan', '/r/overview/', 'https://github.com/ACT3ai', 'mailto:a@b.c', '#top', 'https://notapp.wethecitizens.io/']) {
     assert.equal(decorateHref(href, rec, null), href);
   }
@@ -188,8 +197,8 @@ test('base URL: rewrites the production app origin, keeps path, decorates the te
   const base = normalizeBase('http://app.io.localhost:4444');
   assert.deepEqual(base, {origin: 'http://app.io.localhost:4444', host: 'app.io.localhost:4444', path: ''});
   assert.equal(decorateHref('https://app.WeTheCitizens.io/plan?a=1#h', null, base), 'http://app.io.localhost:4444/plan?a=1#h');
-  assert.equal(decorateHref('https://app.WeTheCitizens.io/game', {clid: CLID, ref: 'pod_07'}, base), `http://app.io.localhost:4444/game?wtc_clid=${CLID}&wtc_ref=pod_07`);
-  assert.equal(decorateHref('http://app.io.localhost:4444/signup', {clid: CLID, ref: ''}, base), `http://app.io.localhost:4444/signup?wtc_clid=${CLID}`);
+  assert.equal(decorateHref('https://app.WeTheCitizens.io/game', {clid: CLID, ref: 'pod_07'}, base), `http://app.io.localhost:4444/game?wtc_clid=${CLID}&cref=${CLID}&wtc_ref=pod_07`);
+  assert.equal(decorateHref('http://app.io.localhost:4444/signup', {clid: CLID, ref: ''}, base), `http://app.io.localhost:4444/signup?wtc_clid=${CLID}&cref=${CLID}`);
   assert.equal(decorateHref('https://wecitizensr.com/', null, base), 'https://wecitizensr.com/');
   assert.equal(decorateHref('https://app.WeTheCitizens.io/', null, normalizeBase('https://t.example/app/')), 'https://t.example/app/');
   assert.equal(normalizeBase(''), null);

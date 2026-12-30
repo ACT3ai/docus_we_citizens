@@ -13,6 +13,8 @@ Hop H4 of ~/BGit/all/tv/test/unit_test/sign_up_cpa/wecitizens_cpa_signup/p_run.m
 
 ## 1. What is kept, where, for how long
 
+* The Ad Center's tracked links (/ads/cpa/r/…) name the click id `cref`. It is kept as the click id, wins over
+  `wtc_clid` when both are there, and goes out on every app link under both names.
 * Accepted formats: `wtc_clid` must match `/^[A-Za-z0-9_-]{16,64}$/`; `wtc_ref` must match
   `/^[A-Za-z0-9_-]{2,64}$/`. A malformed value is dropped (never stored, never carried) but still
   removed from the address bar.

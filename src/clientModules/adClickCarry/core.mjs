@@ -13,7 +13,8 @@ export const COOKIE_CLID = 'wtc_clid';
 export const COOKIE_REF = 'wtc_ref';
 export const STORE_KEY = 'wtc_ad_click';
 export const MAX_AGE_S = 30 * 24 * 60 * 60;
-const PARAMS = ['wtc_clid', 'wtc_ref'];
+// cref: the Ad Center's name for the click id (its tracked links land with ?cref=).
+const PARAMS = ['cref', 'wtc_clid', 'wtc_ref'];
 
 /** The production app host, rewritten to the test base when one is configured. */
 export const PROD_APP_HOST = 'app.wethecitizens.io';
@@ -60,7 +61,8 @@ export function parseLanding(search) {
   try {
     const p = new URLSearchParams(search || '');
     if (!PARAMS.some((k) => p.has(k))) return null;
-    const clid = p.get('wtc_clid') || '';
+    const cref = p.get('cref') || '';
+    const clid = CLID_RE.test(cref) ? cref : p.get('wtc_clid') || '';
     const ref = p.get('wtc_ref') || '';
     PARAMS.forEach((k) => p.delete(k));
     const s = p.toString();
@@ -222,8 +224,10 @@ export function decorateHref(href, rec, base, pageUrl) {
       out = new URL(base.origin + base.path + u.pathname + u.search + u.hash);
     }
     if (r) {
-      if (r.clid) out.searchParams.set('wtc_clid', r.clid);
-      else out.searchParams.delete('wtc_clid');
+      for (const k of ['wtc_clid', 'cref']) {
+        if (r.clid) out.searchParams.set(k, r.clid);
+        else out.searchParams.delete(k);
+      }
       if (r.ref) out.searchParams.set('wtc_ref', r.ref);
       else out.searchParams.delete('wtc_ref');
     }
