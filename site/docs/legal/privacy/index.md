@@ -66,12 +66,13 @@ the personal data described in this policy. In this document, "we", "us" and "We
 that company. Our general contact address is **ContactUs@ACT3ai.com**; our registered postal
 address is 16430 NE 50th Street, Redmond, WA 98052, United States of America.
 
-**2.1a THE SAME COMPANY OPERATES JFK SOCIAL, AND WE WOULD RATHER TELL YOU THAN LET YOU ASSUME
-OTHERWISE.** ACT 3 AI, Inc. is the same legal entity behind **JFK Social**. "We the Citizens" is a
-brand and assumed name of that one company, **not a second or separate corporation**. Two brands
-does not mean two companies, and it does not mean two separate sets of records held by two separate
-controllers — **one company is accountable to you for both**, under this policy for this product and
-under JFK Social's own policy for that one. We say this because you are entitled to know which legal
+**2.1a THE SAME COMPANY OPERATES WETHECITIZENS.SOCIAL AND WETHECITIZENS.TV, AND WE WOULD RATHER TELL YOU
+THAN LET YOU ASSUME OTHERWISE.** ACT 3 AI, Inc. is the same legal entity behind **WeTheCitizens.social**
+(earlier versions of this policy called it by its former name, JFK Social) and **WeTheCitizens.tv**. "We the Citizens" is a
+brand and assumed name of that one company, **not a second or separate corporation**. Several
+brands does not mean several companies, and it does not mean separate sets of records held by separate
+controllers — **one company is accountable to you for all of them**, under this policy for this product and
+under the social network's and video service's own policy for those. We say this because you are entitled to know which legal
 person holds your data, and because a reader who worked it out later would be right to wonder why we
 did not say it here.
 
@@ -140,7 +141,7 @@ things are files on your own disk. We do not receive them. We cannot read, resto
 | 4 | **You connect to our website** | your IP address | us, and ipapi.co (§3.5c) |
 | 5 | **You open a map or a video** | your IP address and browser details | the map or video company (§3.5) |
 | 6 | **You pay us** | your card details | the payment company, not us (§12) |
-| 7 | **You verify your identity** | your ID document a selfie, and in the US your Social Security number | Stripe, not us (§4.2) |
+| 7 | **You verify your identity** | your ID document, a selfie, and in the US your Social Security number | Stripe, not us (§4.2) |
 | 8 | **You join a community** | your membership and what you add | us, and that community (§21) |
 | 9 | **You write to us** | what you wrote | us |
 | 10 | **You upload a photo** | the photo | us, and Microsoft and OpenAI, which check it for child sexual abuse material (§9.6) |
@@ -216,7 +217,7 @@ we have no automatic deletion for it yet: we keep it until you delete it or ask 
 | **Sign-in session** | session identifier, account, roles, times | to keep you signed in | up to 30 days, then deleted about 7 days after it ends (§4.4) | nobody |
 | **Where an account connects from** | IP address, approximate country, region and city, browser, first and last time, number of requests | to find accounts that take part in a US ballot from outside the United States | **400 days after the address was last used** | our administrators; ipapi.co receives the IP address |
 | **Arrival from an advertisement** | a click number, the page and time, a link to your account, and scrambled codes of your network, browser and email | to credit the ad, and to find fake sign-ups | until you ask | our own ad network, which can receive the click number, what happened (such as a sign-up or payment amount), and codes, but not your name or email address |
-| **Your agreement to the Terms** | the version, the date, and how you agreed | to prove which Terms apply | for as long as we may need that proof | nobody |
+| **Your agreement to the Terms and to this policy** | the version, the date, and how you agreed; and, for a smaller change, that we showed you the notice | to prove which version applies, and what we told you | for as long as we may need that proof | nobody |
 | **Record of actions on your account** | for example, changes to roles | security | not automatically deleted | our administrators |
 | **Server logs** | errors, and steps taken on voting pages, with your email address | to find and fix faults | overwritten when full (§17.6) | our administrators |
 | **Letters to us** | what you wrote | to answer you | until you ask | nobody |
@@ -399,8 +400,8 @@ back their copies. §21.1 lists what is public.
 information **as a mailing list, a contact list, a voter file, or a marketing audience**, to anyone,
 ever. We take no money for access to you.
 
-**The question we are not going to pretend is settled.** We provide data to parties **outside our
-company for AI training** (§11.6). The CCPA and CPRA define **"sell"** and **"share"** broadly — they
+**The question we are not going to pretend is settled.** We intend to provide data to parties **outside our
+company for AI training**, and we have not done so yet (§11.6). The CCPA and CPRA define **"sell"** and **"share"** broadly — they
 reach disclosure for *valuable consideration* and for *cross-context* use, and money need not change
 hands. **Whether that arrangement is a "sale" or a "share" in that technical sense is a question we
 have referred to counsel and have not yet resolved.** Until it is resolved we are **not** making the
@@ -900,7 +901,7 @@ you ask, there is a wait of at least 30 days, and you can change your mind durin
 * what you published that became part of the public record: approved proposals, comments and reports about censorship, facts you
   reported, and communities and decisions. You choose what happens: it stays without your name, your approved proposals keep your
   handle, or we remove the words of your comments and the reasons in your proposals;
-* the record that you agreed to the Terms, with your email address. Because we keep it, you cannot sign up again with the same address;
+* the record that you agreed to the Terms and to this policy, and which change notices we showed you, with your email address. Because we keep it, you cannot sign up again with the same address;
 * a photo that we refused because it may show child sexual abuse material, and which account sent it (§9.6);
 * the IP addresses that your account connected from, until 400 days after each was last used (§9.2a);
 * the votes you cast, without your name or email address, and with only the day you voted, not the time, so that public
@@ -1172,7 +1173,9 @@ the same text as 0.5 under a new way of numbering. It adds the export and delete
 your account (§17.3). **Version 3.0.1** (2026-12-28) names safety@act3ai.com for reports of unsafe or illegal content (§24.1).
 **Version 3.0.2** (2026-12-28) says that we give notice of a change in the product, and are not required to email it (§23.1).
 **Version 4.0.0** (2026-12-28) names Microsoft and OpenAI, which check uploaded photos for child sexual abuse material, and says what we
-keep of a photo that we refuse (§3.4, §4.1, §8.3, §9.6, §17.3).
+keep of a photo that we refuse (§3.4, §4.1, §8.3, §9.6, §17.3). **Version 4.0.1** (2026-12-31) corrects wording: our social network is
+now named WeTheCitizens.social (§2.1a), no data has gone outside our company for AI training (§8.1), and the record of your agreement
+also covers this policy and the change notices we showed you (§4.1, §17.3).
 
 **23.5 No retroactive application.** A new basis or purpose applies to data collected **after** it takes
 effect. Data collected under a narrower basis stays under that basis.
@@ -1205,4 +1208,4 @@ do with personal data) · cookies (§13) · the **DMCA policy** · the **sub-pro
 
 ---
 
-**Last modified:** 2026-12-28 · **Version:** 4.0.0 · **Change log and previous versions:** [Version history](#23-changes-to-this-policy)
+**Last modified:** 2026-12-31 · **Version:** 4.0.1 · **Change log and previous versions:** [Version history](#23-changes-to-this-policy)

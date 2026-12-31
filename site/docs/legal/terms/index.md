@@ -15,7 +15,7 @@ format: md
 
 *This summary is not part of the contract and does not change anything below it. Where the
 summary and the full terms differ, the full terms control. We wrote it because a movement
-built on honesty should not hide its own contract behind twelve thousand words. Each
+built on honesty should not hide its own contract behind a very long document. Each
 section below also opens with its own one-line summary, on the same footing (§1.8).*
 
 **What you're agreeing to**
@@ -40,8 +40,8 @@ section below also opens with its own one-line summary, on the same footing (§1
 * **We work to make content accurate, we use AI, AI makes mistakes, and we take no
   liability for the result.** Please tell us when we get something wrong — there is a real
   address for it at §30. (§18.12, §21.9, §13.12)
-* **WE TRAIN AI ON WHAT YOU PUBLISH — ours, and other companies' models.** You grant that licence
-  at §7.2A, it runs only while your **separate consent** under the Privacy Policy stands, and it is
+* **WE PLAN TO TRAIN AI ON WHAT YOU PUBLISH — ours, and other companies' models. This has not
+  started (§3.7).** You grant that licence at §7.2A, it runs only while your **separate consent** under the Privacy Policy stands, and it is
   **permanent for anything already trained**, because a model cannot be untrained. Withdrawing
   consent stops future training. **Content that never leaves your own machine is never trained on
   by anyone.** (§7.2A, §18.6, Privacy Policy §11)
@@ -79,7 +79,9 @@ deadline that runs against **us** as well as you. (§8, §9, §13)
 * **We do not give money back just because you ask**, and a donation is a gift to support
   the work rather than money we hold for you — but the refund rights your own law gives you
   still stand, and nothing here switches them off. (§15.10, §15.24, §17.11, §15.21)
-* If you **buy** a film on WeTheCitizens.tv, you are buying a licence to watch it, not a
+* **You pay us for our own service.** We are the seller. We do not offer a way to send a gift or a
+  payment through us to an influencer or to anyone else. (§15.25)
+* If you ever **buy** a film from us under these Terms, you are buying a licence to watch it, not a
   copy — and it can go away if our rights to it end. (§16.2, §16.11)
 
 **If you have a problem with us**
@@ -149,7 +151,7 @@ separate corporation, and **you are contracting with ACT 3 AI, Inc. whichever of
 a person is entitled to know which legal person holds their data (Privacy Policy §2.1a).
 
 **1.2 Acceptance.** You accept these Terms by doing any of the following: creating an
-account; running the Local App in a way that connects to the Hosted Service; purchasing any
+account; pressing **Agree** when the Service shows you these Terms; running the Local App in a way that connects to the Hosted Service; purchasing any
 paid item; or accessing any of the properties listed in §3.1. **Purely local use of the
 Local App, with no connection to the Hosted Service, requires no acceptance of these Terms**
 — that use is governed only by the open-source license on the code (§6.6).
@@ -187,7 +189,8 @@ license is not ranked in this list because it governs a different subject matter
 (§6.6).
 
 **1.7 Last modified and versions.** These Terms take effect on the last-modified date shown at
-the bottom; §28.2 says when a material change applies to you if you already had an Account. We keep a public version history and change log (§28.4).
+the bottom; §28.2 says when a material change applies to you if you already had an Account. The line at the
+bottom lists the versions (§28.4).
 
 **1.8 Every section has a summary, and none of them is binding.** Each section of these
 Terms opens with a short **"In short"** line. We do that because a contract nobody reads is
@@ -196,9 +199,8 @@ actually is rather than only at the top. **Those lines are a reading aid. They a
 of the operative terms**, they cannot create, enlarge, or reduce any right or obligation,
 and where one differs from the section it heads, **the section controls** (§1.4).
 
-**1.9 The Accuracy and Corrections Policy.** *(Folded into §1.5.)* Because `needs.txt`
-requires us both to ask you to report mistakes and to take no liability for them, we split
-the two: **these Terms carry the disclaimer, the no-liability statement, and the address**
+**1.9 The Accuracy and Corrections Policy.** *(Folded into §1.5.)* We ask you to report
+mistakes, and we take no liability for them, so we split the two: **these Terms carry the disclaimer, the no-liability statement, and the address**
 (§18.12, §21.9, §30), and the separate **Accuracy and Corrections Policy** carries whatever
 we commit to doing about a report. Keeping the commitment out of the contract is deliberate
 — it lets us improve the process without amending your contract, and it stops a process
@@ -242,8 +244,8 @@ support a claim.
 "**Plan**" means a level of Subscription. There are no named tiers, and no tier buys a different product. Supporter membership is a single monthly Subscription whose level is the amount you choose: $40, $100, $200, $400 or $1,000 per month, or any other amount you enter. Every Supporter receives the same benefits at $40 per month or more.
 "**Billing Period**" means the interval between charges.
 "**Renewal Date**" means the date a Subscription automatically renews.
-"**One-Time Purchase**" means a non-recurring paid item, including a purchased title on
-WeTheCitizens.tv.
+"**One-Time Purchase**" means a non-recurring paid item, including a purchased title on a
+video service that we offer under these Terms (§16).
 "**Rental**" means a time-limited right to view a title.
 "**Donation**" means a voluntary contribution that is not a purchase of anything (§17.1).
 
@@ -288,12 +290,12 @@ have a statutory board of directors, we will call it that and say so plainly.
 
 **3.1 What these Terms cover.** These Terms govern **all** of the following, which are one
 product operated by one company: **WeTheCitizens.io** (the movement application);
-**WeTheCitizens.tv** (streaming and pay-per-view); the **Local App**; and any related
-application, API, or mobile app we publish.
+the **Local App**; and any related application, API, or mobile app we publish for it.
 
-**3.1a Our sibling social network is *not* covered by these Terms.** It is operated by the same
-company (§1.1), but under **its own Terms of Service and its own Privacy Policy** — and those
-documents, not these, govern your use of it. One company, two products, two contracts: **the
+**3.1a Our sibling social network and video service are *not* covered by these Terms.**
+**WeTheCitizens.social** and **WeTheCitizens.tv** are operated by the same company (§1.1), but under
+**their own Terms of Service and their own Privacy Policy** — and those documents, not these, govern
+your use of them. One company, separate products, separate contracts: **the
 contract that applies is the one published on the property you are actually using.** We say it
 here because two overlapping contracts over one service would be a gap dressed up as
 thoroughness, and because our Privacy Policy already says the same thing about your data
@@ -345,14 +347,20 @@ person's conduct.
 
 > These Terms describe the Service as it is designed, including parts of it **we have not built
 > yet.** As of the last-modified date at the bottom of this document:
->
-> * **Payments are live for memberships.** Other paid features in §15 may not be available yet.
+> * **Payments are live for Supporter memberships.** Other paid features in §15 may not be available yet.
+> * **We do not take Donations today.** §17 applies if we start.
+> * **Paying for an influencer's uploaded content (being a "patron") is not open.** If we open it, you will buy
+>   access to that content from us. It will not be a gift that we pass on, and we will show you the terms for it
+>   before you pay (§15.25).
+> * **AI training on your content has not started** (§7.2A, §18.6).
+> * **Our source code is not public yet.** What these Terms say about the open-source license applies to code
+>   that we have published, from the day we publish it (§6.3).
 > * **WeTheCitizens.tv runs under its own Terms of Service**, and §16 applies only to a video service that we offer
 >   under these Terms.
 > * **Publishing to a federated network (§19) is not live.**
 > * **The transparency report and the enforcement counters (§13.6, §13.11) are not published yet.**
-> * **The public change log (§28.4) does not exist yet.** Until it does, the last-modified date at
->   the bottom of this document is the only version marker.
+> * **The public change log (§28.4) does not exist yet.** Until it does, the line at the bottom of this document
+>   gives the version number, the date, and what changed in the newest version.
 > * **The Content Moderation Policy, the Community Guidelines, the DMCA and Copyright Policy, and the Accuracy and
 >   Corrections Policy (§1.5) are not published as separate documents yet.** Until they are, only what these Terms say
 >   about those subjects applies.
@@ -475,8 +483,8 @@ matter most.
 App will keep working with future versions of the Hosted Service, or that file formats will
 remain unchanged.
 
-**5.6 Self-hosted and forked instances.** Our source code is open. If you or anyone else runs
-an independent instance from it, **that operator — not us — is responsible for it**, and these
+**5.6 Self-hosted and forked instances.** Once our source code is public (§3.7), others may run it.
+If you or anyone else runs an independent instance from it, **that operator — not us — is responsible for it**, and these
 Terms do not cover it. We make no representation about any instance we do not operate, and a
 Citizen using someone else's instance is contracting with that operator, not with us.
 
@@ -521,8 +529,8 @@ Service for its intended purpose: participating in the movement as a Citizen.
 or technical protection measures; resell or sublicense access; scrape or harvest data except
 as §12.13 permits; or interfere with the operation or security of the Service.
 
-**6.3 The code license is a different document.** Our source code is released under an
-open-source license. **That license governs the code and nothing else** — it grants you no
+**6.3 The code license is a different document.** Our source code is not public yet (§3.7). The code
+that we publish is released under an open-source license. **That license governs the code and nothing else** — it grants you no
 right to the Hosted Service, to our brand, to other Citizens' content, or to the data on our
 servers. Equally, these Terms grant you no rights in the code and take none away.
 
@@ -567,8 +575,8 @@ transliteration of them, in any of the following:
 * **any other use** that suggests we sponsor, endorse, operate, are affiliated with, or have
   approved you, your instance, your organization, or your content.
 
-**6.9 Why this clause carries more weight here than on an ordinary platform.** Our code is
-open source and **anyone may lawfully run a fork of it** — we want that. But a fork running
+**6.9 Why this clause carries more weight here than on an ordinary platform.** Once our code
+is public (§3.7), **anyone may lawfully run a fork of it** — we want that. But a fork running
 under **our name** is, to a citizen or a voter, indistinguishable from us, and everything this
 movement is worth depends on a person knowing **whose** position, whose ballot information,
 and whose proposed legislation they are reading. **The Marks are the only legal instrument
@@ -602,9 +610,9 @@ until a trademark office has actually registered the mark (§12.14).
 ## 7. User Content and the License You Grant Us
 
 > **In short:** You own what you write. We get a limited licence to run the Service with it, and
-> that licence ends when you delete it. **You also grant a SECOND, separate licence: we use what
-> you publish to train AI — our own models, and models of companies outside ours — and that one is
-> permanent, because a model cannot be untrained.** It runs only while your separate consent under
+> that licence ends when you delete it. **You also grant a SECOND, separate licence: we may use what
+> you publish to train AI — our own models, and models of companies outside ours. We have not started
+> (§3.7). That licence is permanent, because a model cannot be untrained.** It runs only while your separate consent under
 > the Privacy Policy stands, you can withdraw that consent to stop future training, and **anything
 > that never leaves your own machine is never trained on at all.** We will never sell your content
 > as a mailing list without asking you first.
@@ -684,7 +692,8 @@ you agree not to assert them against us for acts within the scope of §7.2.
 freely and without obligation or compensation. This includes reports you send us under §13.12.
 
 **7.7 No compensation.** We do not pay you for User Content unless a separate written agreement
-says otherwise.
+says otherwise. **These Terms also promise nobody a commission, a bounty, or a share of anyone's
+payment** for bringing in Users or Supporters.
 
 **7.8 Public means public.** Anything you publish may be seen, copied, quoted, screenshotted,
 archived, indexed by search engines, and republished by anyone. **Do not publish anything you
@@ -724,7 +733,7 @@ any third party for any purpose, **without getting your permission first**. This
 §7.2 and it is not narrowed by anything else in these Terms.
 
 **What it does not cover, stated plainly rather than left to inference:** the AI-training
-sublicense at **§7.2A(a)(ii)**, under which your User Content is provided to parties outside our
+sublicense at **§7.2A(a)(ii)**, under which your User Content may be provided to parties outside our
 company for **their AI training**. **That is authorized by §7.2A and by your separate consent
 under the Privacy Policy — it is not authorized by this clause, and this clause does not forbid
 it.** Whether that arrangement constitutes a "sale" or "share" in the technical sense used by the
@@ -795,7 +804,8 @@ dates, or eligibility rules, and voter intimidation. Arguing about elections is 
 lying to people about how to vote is not.
 
 **8.15 We may moderate; we are not obliged to monitor.** We have **no general obligation to
-monitor** User Content and we do not pre-screen it. Reviewing some content does not create a
+monitor** User Content and we do not pre-screen it, except that we may run uploaded photos through
+an automatic check for child sexual abuse material (Privacy Policy §9.6). Reviewing some content does not create a
 duty as to all content and does not make us responsible for what we did not review. §13.15
 describes work we choose to do; **choosing to do it does not convert this section into a
 duty of care**.
@@ -808,7 +818,7 @@ therefore reserve full discretion over our content moderation, exercised at our 
 judgment**, and we may remove content, limit its reach, label it, or suspend or terminate an
 Account. **We narrow that discretion in one respect that matters: termination is for
 violation of these Terms, for legal risk, or under §9** — not for holding a view we dislike.
-The constraints in §13 (strikes, notice, appeal windows, published counters) are how we make
+The constraints in §13 (strikes, notice, appeal windows, and the counters we plan to publish) are how we make
 that commitment checkable rather than merely stated.
 
 **8.17 We act on reports.** We **do** review reports we receive and act on them in good faith.
@@ -953,14 +963,7 @@ penalty**, through the correction tools in the Service, or by telling us at the 
 (§13.12). Prompt voluntary correction is evidence of good faith and weighs against any finding
 of Knowing Falsification.
 
-**10.11 Context for §10.6.** *(Research note, not an operative clause.)* Across the forty-six
-comparable consumer contracts read for this document, exactly one carries a liquidated-damages
-figure of its own. It is materially smaller than ours and is tied to a mechanically countable
-breach rather than to a contested state of mind. §10.6 is drafted the way it is — knowing
-conduct only, an express damages recital, an express "not a penalty" statement, a
-reduce-rather-than-void fallback, and an explicit carve-out for honest error — precisely
-because that is thin precedent to stand on. **This is flagged for outside counsel** (Appendix
-D.1).
+**10.11** *(Reserved.)* This number is held so that the other section numbers do not move.
 
 ---
 
@@ -1101,7 +1104,8 @@ system, including large language models and generative AI** — except (a) as ou
 terms permit, (b) as our robots.txt permits, or (c) with our prior written consent. **Nothing
 in this section restricts a Citizen from exporting their own data** (§20.4), and nothing here
 overrides rights granted by the open-source license on our code (§6.6). This prohibition binds
-**other people**; it is not a licence to us to do the same thing, which §7.11 forecloses.
+**other people**, and it gives us no licence. What we may do with your User Content is in §7.2 and
+§7.2A, and §7.11 limits it.
 
 **12.14 We hold ourselves to §12.2 as well.** §12.2 forbids *you* to infringe a trademark;
 this section states what we owe *you* in return on the same subject. **We will not describe any
@@ -1142,7 +1146,7 @@ disclosure is necessary to prevent imminent physical harm.
 
 **13.6 Government and law-enforcement requests.** We require valid legal process. We will
 resist requests we consider overbroad or improper. Where we are lawfully permitted to do so, we
-will notify the affected Citizen. We publish a periodic transparency report. **What you save on
+will notify the affected Citizen. We plan to publish a periodic transparency report (§3.7). **What you save on
 our website is stored on our servers (§5.1a), so valid legal process can reach it.** If you run the
 Local App on your own computer, we do not hold those files and cannot hand them over (§5.1).
 
@@ -1165,8 +1169,8 @@ as to that matter**. We state our own deadline as well as yours on purpose: a cl
 only against the user is the first thing anyone challenging this section would point at, and it
 would deserve to be pointed at.
 
-**13.11 We publish the counters.** We publish running totals of enforcement actions taken,
-appeals received, and appeals granted. A platform that asks Citizens to trust its discretion
+**13.11 The counters.** We plan to publish running totals of enforcement actions taken, appeals
+received, and appeals granted. They are not published yet (§3.7). A platform that asks Citizens to trust its discretion
 should be willing to be counted.
 
 **13.12 Tell us when we get something wrong — the corrections route.** We work to make content
@@ -1287,7 +1291,7 @@ you cancel.
 
 **15.2 You may hold more than one subscription, and cancelling one does not cancel the
 others.** You may hold several Subscriptions at the same time — more than one Plan, seats in
-more than one Community, and a WeTheCitizens.tv purchase or Rental alongside a movement Plan.
+more than one Community, and a video purchase or Rental (§16) alongside a movement Plan.
 **Each Subscription is billed on its own cycle and must be cancelled separately.**
 **Cancelling one Subscription does not cancel any other, and deleting your Account does not
 cancel any of them** (§15.20). If you want to stop paying entirely, cancel each Subscription.
@@ -1360,9 +1364,12 @@ for every charge.
 **15.16 Past-due amounts.** We may recover reasonable costs of collection on past-due amounts,
 and interest where permitted by law.
 
-**15.17 Plan changes mid-period.** On an upgrade, the change takes effect immediately and we
-charge a prorated amount for the remainder of the Billing Period. On a downgrade, the change
-takes effect at the next Renewal Date and no refund is due for the current period.
+**15.17 Plan changes mid-period.** You can raise or lower your Supporter amount at any time. **The
+new amount applies at once, in both directions.** We work out the difference for the days left in the
+Billing Period and put it on your next bill: an extra charge if you raised the amount, a credit if
+you lowered it. A credit lowers what you pay next; it is not paid out in money, except where the law
+requires it (§15.21). **If you had cancelled and then change the amount, your Subscription goes on
+and renews.** You can cancel it again (§15.4).
 
 **15.18 Seats paid for by an organization.** Where an organization pays for seats, that
 organization is responsible for the fees, and its administrator may add or remove seats. Losing
@@ -1408,12 +1415,21 @@ preserve your existing cycle or are disclosed to you before they take effect.
 >
 > If you think a charge was a mistake, use §13.13 before you use your card issuer (§15.13).
 
+**15.25 Who you pay, and what for.** **When you pay for a Subscription, you buy it from us, ACT 3 AI,
+Inc. We are the seller, and what you pay is the price of our own service.** The payment processor
+(§15.14) handles the payment for us. We answer for the Subscription, its cancellation, and any refund
+that is due. No influencer, Community, or other User is the seller. **We do not offer a way to send a
+gift or a payment through the Service to an influencer or to any other person.** If we ever sell access
+to content that an influencer uploaded, you will buy that access from us and pay us for it, under
+terms that we show you before you pay (§3.5).
+
 ---
 
 ## 16. Streaming, Pay-Per-View, and Rentals (WeTheCitizens.tv)
 
 > **In short:** "Buy" means a licence to watch, not a copy you own — and a title can go away
-> when our rights to it end. Rentals have a clock. We say all of this up front.
+> when our rights to it end. Rentals have a clock. We say all of this up front. This section applies
+> only to a video service that we offer under these Terms. WeTheCitizens.tv has its own (§3.1a).
 
 **16.1 Free and paid tiers.** Some titles are free to watch. Others require a Subscription, a
 Rental, or a One-Time Purchase.
@@ -1445,8 +1461,8 @@ connection, device, and location. We do not guarantee any resolution, bitrate, o
 playback.
 
 **16.8 Refunds for titles you cannot watch.** If a title you paid for is unwatchable because of
-a fault on our side, we will refund or replace it. **This is the one refund we commit to
-outright, and §15.24 does not switch it off.** Dissatisfaction with the content, a slow
+a fault on our side, we will refund or replace it. **We commit to this refund outright, and §15.24 does not switch it
+off.** Dissatisfaction with the content, a slow
 connection on your side, or an expired Rental window you did not use are not grounds for a
 refund.
 
@@ -1608,17 +1624,17 @@ substitute for a lawyer**. §18.17 sets out, in full, what that means and why.
 the AI, or from another Citizen — is legal, tax, accounting, financial, investment, medical,
 psychological, election-law, or safety advice.
 
-**18.6 Training — WE DO TRAIN, and the details are in the Privacy Policy.** Your User Content is
-used to train AI models — **ours, and those of parties outside our company** — under the license
-at §7.2A and subject to your separate consent under §7.2C. The categories covered, the recipients,
+**18.6 Training — WE PLAN TO TRAIN, and the details are in the Privacy Policy.** **We have not started
+(§3.7).** When we do, your User Content may be used to train AI models — **ours, and those of parties
+outside our company** — under the license at §7.2A and only with your separate consent under §7.2C. The categories covered, the recipients,
 the consents, and your controls are governed by the **Privacy Policy**, which controls on every
-question of what we do with personal data (§20.1). Where your Positions or other special-category
+question of what we do with personal data (§20.1). Before your Positions or other special-category
 information are used for training, **that requires your separate, explicit, opt-in consent, which
 is not given by accepting these Terms** (§7.2C).
 
 **Do not read §18.7 as a no-training promise.** Where a third-party model provider's own terms
 commit **that provider** not to train on what we send it, that is a commitment by **them**. **It
-is not a commitment by us, and we do train.** Both facts are true at once.
+is not a commitment by us, and we plan to train.** Both facts are true at once.
 
 **18.6A Training is irreversible.** A model cannot be untrained. **Withdrawing consent stops
 future training and does not remove your content from a model already trained on it**, ours or a
@@ -1772,8 +1788,9 @@ fact, of §11.1. This is the AI form of the same rule §17.13 states for content
 >
 > **AND THE HALF THAT MATTERS MOST: A PROVIDER'S PROMISE IS NOT OUR PROMISE.** Everything above
 > is about what an **AI Provider** does with content we send **it**. It says nothing about what
-> **we** do. **We train AI on your published User Content — our own models, and, by sublicense,
-> models of companies outside ours (§7.2A, §18.6).** Those two facts are true at the same time,
+> **we** do. **You give us a licence to train AI on your published User Content — our own models, and, by
+> sublicense, models of companies outside ours — and we plan to use it, with your separate consent
+> (§7.2A, §7.2C, §18.6). That has not started (§3.7).** Those two facts are true at the same time,
 > and we put them in the same clause so that neither can be read without the other. **If you read
 > "the provider does not train on it" and concluded that nobody does, that conclusion is wrong.**
 >
@@ -1980,14 +1997,7 @@ that jurisdiction, and to be given effect as so reduced — not struck out**, so
 of §22 continues to apply (§29.2). We would rather have a cap a court will enforce than a number
 a court will delete.
 
-**22.11 Where §22.3 sits among comparable services.** *(Context, not an operative clause.)* A cap
-measured by what the user actually paid, with **no fixed floor** — so that it resolves to nothing
-for a user who paid nothing — is the drafting used by at least one long-established
-non-commercial political advocacy organization, whose terms cap liability at *"the amount paid,
-**if any**"*. It is not an outlier confined to platforms nobody wishes to be compared with. **It
-is also not evidence that any such cap has survived a consumer challenge**, and §22.10 exists
-precisely because it may not. Whether to restore a fixed floor is a
-business decision rather than a drafting one; see §22.9.
+**22.11** *(Reserved.)* This number is held so that the other section numbers do not move.
 
 **22.12 WHAT IS NOT CAPPED AT ALL — read this before you read the cap.**
 
@@ -2200,8 +2210,7 @@ and are **not in force** today.
 ### 25.3 Class-action waiver
 
 *(Reserved — not in force.)* These Terms contain no arbitration agreement (§25.2). This
-number is held so that section numbering continues to match `important_terms.md`, which is how
-coverage is verified.
+number is held so that the other section numbers do not move.
 
 ### 25.4 Small claims
 
@@ -2231,14 +2240,12 @@ limitation period, in which case the shortest permitted period applies.
 ### 25.8 Opt-out, and it is mutual
 
 *(Reserved — not in force.)* These Terms contain no arbitration agreement (§25.2). This
-number is held so that section numbering continues to match `important_terms.md`, which is how
-coverage is verified.
+number is held so that the other section numbers do not move.
 
 ### 25.9 Mass-filing protocol
 
 *(Reserved — not in force.)* These Terms contain no arbitration agreement (§25.2). This
-number is held so that section numbering continues to match `important_terms.md`, which is how
-coverage is verified.
+number is held so that the other section numbers do not move.
 
 ### 25.10 Step three — mandatory mediation in King County, Washington
 
@@ -2411,7 +2418,8 @@ generally — **the entitlement to and extent of that relief must be litigated i
 competent jurisdiction and not in arbitration.** Litigation of any issue of public injunctive
 relief is stayed pending the outcome of the merits of any individual claim.
 
-**This section applies whether or not Alternative B is adopted, and it is not severable from it.**
+**These Terms contain no arbitration agreement (§25.2). If one is ever added, this section applies to
+it and is not severable from it.**
 An arbitration agreement that purports to waive public injunctive relief in all forums is
 unenforceable in at least one major jurisdiction, and a clause that takes the rest of §25 down
 with it is worth less than no clause at all.
@@ -2419,8 +2427,7 @@ with it is worth less than no clause at all.
 ### 25.19 If the class-action waiver fails, the arbitration agreement fails with it
 
 *(Reserved — not in force.)* These Terms contain no arbitration agreement (§25.2). This
-number is held so that section numbering continues to match `important_terms.md`, which is how
-coverage is verified.
+number is held so that the other section numbers do not move.
 
 ### 25.20 We do not recover our fees from you unless the claim was frivolous
 
@@ -2446,14 +2453,13 @@ conflict-of-laws rules** and excluding the UN Convention on Contracts for the In
 of Goods. **§26.11 is a real exception to this for consumers in the EU, EEA, UK, Switzerland,
 Norway and Iceland**, and §26.6 is a further one wherever mandatory consumer law says so.
 
-> **A note on why this says Washington, since it used to say nothing.** ACT 3 AI, Inc. is a
+> **Why Washington.** ACT 3 AI, Inc. is a
 > **Washington** corporation (§1.1), and the venue for both mediation and court proceedings is
 > **King County, Washington** (§25.10(b), §26.2). Electing Washington law is the only combination
 > of those three that is internally coherent — a Washington company, sued in Washington, under
 > some third state's law, is a document that makes work for lawyers and sense to nobody.
-> **Choosing the governing law is nonetheless a formally separate decision from where a company
-> is incorporated**, and we record it here as a decision that was made rather than one the
-> drafting performed quietly.
+> **Choosing the governing law is nonetheless a separate decision from where a company is
+> incorporated**, and we made it on purpose.
 
 **26.2 Venue.** Subject to §25 and to §26.11, **the state and federal courts located in King
 County, Washington, United States of America have exclusive jurisdiction** over any proceeding
@@ -2547,7 +2553,7 @@ person; or at our discretion under §8.16. Where we reasonably can, we will tell
 
 **27.4 Effects of termination.** On termination: your licence under §6.1 ends; access to paid
 features ends and **no refund is due if termination was for breach** (§13.7); **One-Time Purchases
-and Rentals on WeTheCitizens.tv end** (§16.10); **your local files are unaffected — they are on
+and Rentals of video titles under §16 end** (§16.10); **your local files are unaffected — they are on
 your machine and always were** (§5.1); and published content is handled under §20.5 and §7.10,
 subject to the federation limits in §5.7 and §19.3.
 
@@ -2605,9 +2611,9 @@ and why (§28.6).
 notice in the Service, together with an explanation of the change and the reason for it. **The change
 applies to you as soon as you agree to it or we give you that notice, whichever comes first. There is
 no waiting period**, unless the law requires a longer notice or your consent first, or another section
-gives its own notice period, such as §15.9 for prices. A material change made in version 3.0.0 or an
-earlier version, including this one, applies to you 30 days after the date of that version if you have
-not agreed to it sooner. **If you hold a paid Subscription, you may cancel within 30 days after the
+gives its own notice period, such as §15.9 for prices. A material change made in version 4.0.0 or an
+earlier version applies to you 30 days after the date of that version if you have not agreed to it
+sooner. **If you hold a paid Subscription, you may cancel within 30 days after the
 notice and receive a refund of the unused prepaid portion** if you do not accept the change (§27.8). This is a refund we commit
 to, and §15.24 does not switch it off.
 
@@ -2615,8 +2621,9 @@ to, and §15.24 does not switch it off.
 change is acceptance of the changed Terms. If you do not accept, stop using the Service and delete
 your Account (§27.2, §27.9).
 
-**28.4 Version history.** We keep a **public change log** showing what changed, when, and why, and
-we keep prior versions available.
+**28.4 Version history.** The line at the bottom of this document gives the version, the date, and what
+changed in the newest version. We keep prior versions. We plan to publish a **public change log**
+showing what changed, when, and why (§3.7).
 
 **28.5 No retroactive effect.** Changes do not apply retroactively to a dispute that arose before
 the change took effect.
@@ -2646,8 +2653,7 @@ section limits liability for fraudulent misrepresentation** (§22.6, §22.12, §
 parties intend that it be reduced or reformed to the minimum extent necessary to make it
 enforceable, rather than struck out**, and the remaining provisions continue in full force. This
 applies with particular force to §10.6 (see §10.6(d)), §22.3 (see §22.10), §22.13, §23.2, §23.6 and
-§25. **The one deliberate exception is §25.19**, which voids rather than reduces, for the reason
-stated there.
+§25.
 
 **29.3 No waiver.** Our failure or delay in enforcing any provision is not a waiver of it, and a
 waiver on one occasion is not a waiver on another.
@@ -2726,14 +2732,13 @@ risk, so we state the carve-out rather than rely on it being implied (§22.6, §
 
 ## 30. Contact and Legal Notices
 
-> **In short:** Where to send everything. Two of these addresses — complaints and corrections —
-> must be live before this document is published, because other sections point at them.
+> **In short:** Where to send everything. If no row fits, use the general address.
 
 | Purpose | Contact |
 | --- | --- |
 | **General contact — the address to use if none of the rows below fits** | **ContactUs@ACT3ai.com** |
 | **Legal entity and notice address** | **ACT 3 AI, Inc.**, a Washington corporation, doing business as We the Citizens — 16430 NE 50th Street, Redmond, WA 98052, United States of America |
-| **Legal notices, Notice of Dispute (§25.1), mediation notice (§25.10), arbitration opt-out (§25.8)** | ContactUs@ACT3ai.com (subject line: "Legal notice") |
+| **Legal notices, Notice of Dispute (§25.1), mediation notice (§25.10)** | ContactUs@ACT3ai.com (subject line: "Legal notice") |
 | **Complaints about us — the internal complaint process (§13.13, §25.11)** | ContactUs@ACT3ai.com (subject line: "Complaint") |
 | **Report a mistake — corrections in content or AI Output (§13.12, §18.12, §21.9)** | ContactUs@ACT3ai.com (subject line: "Correction") |
 | **Abuse, harassment, and safety reports, including anything that harms children (§13.3)** | **safety@act3ai.com** |
@@ -2747,4 +2752,4 @@ risk, so we state the carve-out rather than rely on it being implied (§22.6, §
 
 ---
 
-**Last modified:** 2026-12-29 · **Version:** 3.0.0 (§28.2: a material change applies when we give you notice of it in the Service, instead of 30 days later) · **Change log:** see §28.4 · **Previous versions:** 2.1.2 · 2.1.1 · 2.1.0 · 2.0.2 (the same text as 0.6) · 0.6 · 0.5 · 0.4 · 0.3 · 0.2 (all 2026-08-19) · 0.1 (2026-08-18)
+**Last modified:** 2026-12-31 · **Version:** 4.0.0 (§15.17: a new Supporter amount applies at once, up or down, and the difference goes on your next bill; new §15.25: you buy from us, and we do not pass payments on; §3.1a: WeTheCitizens.tv has its own Terms; §3.7: a fuller list of what does not exist yet, such as AI training) · **Change log:** see §28.4 · **Previous versions:** 3.0.0 (2026-12-29) · 2.1.2 · 2.1.1 · 2.1.0 · 2.0.2 (the same text as 0.6) · 0.6 · 0.5 · 0.4 · 0.3 · 0.2 (all 2026-08-19) · 0.1 (2026-08-18)
