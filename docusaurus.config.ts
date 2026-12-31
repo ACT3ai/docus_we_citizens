@@ -239,7 +239,7 @@ const config: Config = {
         // /docs/..., so every doc page also gets a redirect page at its old
         // /docs/ address. GitHub Pages cannot send HTTP 301s, so these are HTML
         // pages carrying a meta refresh and a canonical link to the new address.
-        // Pages about the influencer revenue share, which is being discontinued.
+        // Pages about the influencer revenue share, which ended 2026-12-31.
         redirects: [
           {
             from: [
